@@ -8,6 +8,7 @@ prep_time_min: 45
 cook_time_min: 30
 difficulty: কঠিন
 has_photos: false
+aliases: mocha, মোচা
 youtube:
 reviewed: false
 ---

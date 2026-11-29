@@ -8,6 +8,7 @@ prep_time_min: 40
 cook_time_min: 40
 difficulty: মাঝারি
 has_photos: false
+aliases: rezala, রেজালা, murgir rezala
 youtube:
 reviewed: false
 ---

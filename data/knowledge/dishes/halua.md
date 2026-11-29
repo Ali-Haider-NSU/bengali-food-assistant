@@ -8,6 +8,7 @@ prep_time_min: 5
 cook_time_min: 20
 difficulty: সহজ
 has_photos: false
+aliases: suji halua, suji, সুজি
 youtube:
 reviewed: false
 ---

@@ -8,6 +8,7 @@ prep_time_min: 15
 cook_time_min: 20
 difficulty: সহজ
 has_photos: false
+aliases: pabda, পাবদা, pabda mach
 youtube:
 reviewed: false
 ---

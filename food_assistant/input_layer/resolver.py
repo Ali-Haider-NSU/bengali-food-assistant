@@ -132,14 +132,28 @@ class Match:
     name_bn: str = ""
     name_en: str = ""
     span: str = ""                                  # the words that matched
+    has_photos: bool = False                        # False: text-only dish (recipe but no dataset photos)
     candidates: list = field(default_factory=list)  # [(task, id, score)] best first
 
 
 # ---------------------------------------------------------------- resolver
 class Resolver:
     def __init__(self, labels_path: Path = DATA / "labels.json",
-                 aliases_path: Path = DATA / "aliases.json"):
+                 aliases_path: Path = DATA / "aliases.json",
+                 dishes_path: Path = DATA / "knowledge" / "dishes.json"):
         self.labels = json.loads(Path(labels_path).read_text(encoding="utf-8"))
+        for classes in self.labels.values():              # every dataset class has photos
+            for info in classes.values():
+                info.setdefault("has_photos", True)
+        # text-only dishes: in the knowledge base but not (yet) in the image dataset
+        recipes = {}
+        if Path(dishes_path).exists():
+            recipes = json.loads(Path(dishes_path).read_text(encoding="utf-8"))
+            dish = self.labels.setdefault("dish", {})
+            for cid, rec in recipes.items():
+                if cid not in dish:
+                    dish[cid] = {"name_en": rec.get("name_en", ""), "name_bn": rec.get("name_bn", ""),
+                                 "photos": 0, "has_photos": False}
         extra = json.loads(Path(aliases_path).read_text(encoding="utf-8")) if Path(aliases_path).exists() else {}
         self.entries: list[Entry] = []
         for task, classes in self.labels.items():
@@ -153,6 +167,8 @@ class Resolver:
                             names.add(re.sub(r"\(.*?\)", "", part).strip())   # "Bhat (rice)" -> "Bhat"
                             names.update(re.findall(r"\((.*?)\)", part))      # ... and "rice"
                 names.update(extra.get(task, {}).get(cid, []))
+                if task == "dish":                                    # "aliases:" line in the recipe .md
+                    names.update(recipes.get(cid, {}).get("aliases", []))
                 for alias in names:
                     key = phonetic_key(alias)
                     if key:
@@ -186,7 +202,8 @@ class Resolver:
         (task, cid), (score, _, span) = ranked[0]
         info = self.info(task, cid)
         return Match(task, cid, round(score, 1), "accept" if score >= ACCEPT else "ask",
-                     info.get("name_bn", ""), info.get("name_en", ""), span, cands)
+                     info.get("name_bn", ""), info.get("name_en", ""), span,
+                     candidates=cands, has_photos=info.get("has_photos", False))
 
     # -- partial input -> suggestions while typing
     def suggest(self, text: str, k: int = 5, tasks: set[str] | None = None, min_score: float = 60) -> list[dict]:

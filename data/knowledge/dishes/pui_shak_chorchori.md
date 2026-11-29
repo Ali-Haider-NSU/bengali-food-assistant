@@ -8,6 +8,7 @@ prep_time_min: 20
 cook_time_min: 25
 difficulty: সহজ
 has_photos: false
+aliases: pui shak, পুঁই শাক, puishak
 youtube:
 reviewed: false
 ---

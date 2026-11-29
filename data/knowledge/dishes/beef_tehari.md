@@ -8,6 +8,7 @@ prep_time_min: 40
 cook_time_min: 90
 difficulty: মাঝারি
 has_photos: false
+aliases: tehari, তেহারি, tehri
 youtube:
 reviewed: false
 ---

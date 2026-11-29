@@ -8,6 +8,7 @@ prep_time_min: 60
 cook_time_min: 75
 difficulty: মাঝারি
 has_photos: false
+aliases: mutton rezala, খাসির রেজালা
 youtube:
 reviewed: false
 ---

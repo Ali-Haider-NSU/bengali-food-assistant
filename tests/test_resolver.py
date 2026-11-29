@@ -26,7 +26,7 @@ def r():
     ("mashed potato", "alu_bhorta"),
     ("gulab jamun", "kalojam"),
     # ASR-style errors from earlier tests
-    ("কসামাংস", None),            # kosha mangsho is not in the dataset: must not be forced onto a class
+    ("কসামাংস", "kosha_mangsho"),  # ASR spelling of কষা মাংস (text-only dish)
     ("রাশগুল্লাহ", "roshgolla"),
     ("Rosh Gulla", "roshgolla"),
     # ingredients
@@ -71,3 +71,30 @@ def test_phonetic_key_merges_scripts():
 @pytest.mark.parametrize("text", ["আজকে আবহাওয়া কেমন", "রেসিপি দাও", "what time is it"])
 def test_unrelated_is_none(r, text):
     assert r.resolve(text).zone == "none"
+
+
+# ---------------------------------------------------------------- text-only dishes (recipe, no photos)
+@pytest.mark.parametrize("text, expected", [
+    ("লুচি কিভাবে বানায়", "luchi"),
+    ("panta bhat recipe", "panta_bhat"),     # must beat the shorter "bhat"
+    ("মুগ ডাল", "mug_dal"),                    # must beat "dal"
+    ("begun bhorta", "begun_bhorta"),         # must beat "beguni"
+    ("ইলিশ ভাজা", "ilish_bhaja"),
+    ("chapati", "ruti"),
+    ("pui shak", "pui_shak_chorchori"),       # alias from the recipe .md
+    ("chicken curry", "murgir_jhol"),         # alias from the recipe .md
+    ("tehari", "beef_tehari"),
+])
+def test_text_only_dishes(r, text, expected):
+    m = r.resolve(text)
+    assert (m.id if m.zone == "accept" else None) == expected, (text, m)
+    assert m.has_photos is False
+
+
+def test_dataset_dish_has_photos(r):
+    assert r.resolve("আলু ভর্তা").has_photos is True
+
+
+@pytest.mark.parametrize("text", ["shutki", "polao"])
+def test_ambiguous_short_name_asks(r, text):
+    assert r.resolve(text).zone == "ask"

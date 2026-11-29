@@ -56,6 +56,8 @@ def parse_file(path: Path) -> dict:
             k, v = k.strip(), v.strip()
             meta[k] = int(v.translate(BN_DIGITS)) if k in INT_FIELDS and v else (v or None)
     meta["reviewed"] = str(meta.get("reviewed", "false")).lower() == "true"
+    # aliases: extra spellings for the resolver, comma separated ("pui shak, পুঁই শাক")
+    meta["aliases"] = [a.strip() for a in (meta.get("aliases") or "").split(",") if a.strip()]
 
     rec = {**meta, **{f: [] for f in SECTIONS.values()}}
     rec["intro"] = ""

@@ -10,6 +10,7 @@
     "difficulty": "সহজ",
     "youtube": null,
     "reviewed": false,
+    "aliases": [],
     "intro": "সেদ্ধ আলু চটকে সরিষার তেল, পেঁয়াজ ও কাঁচা মরিচ দিয়ে মাখানো সহজ একটি ভর্তা। গরম ভাত ও ডালের সাথে খাওয়া হয়।",
     "ingredients": [
       {
@@ -93,6 +94,7 @@
     "has_photos": false,
     "youtube": null,
     "reviewed": false,
+    "aliases": [],
     "intro": "মসলাদার আলুর পুর বেসনের গোলায় ডুবিয়ে ভাজা। ইফতার ও বিকেলের নাস্তায় মুড়ির সাথে জনপ্রিয়।",
     "ingredients": [
       {
@@ -212,6 +214,7 @@
     "difficulty": "কঠিন",
     "youtube": null,
     "reviewed": false,
+    "aliases": [],
     "intro": "পুরান ঢাকার ঐতিহ্যবাহী স্তরযুক্ত শুকনো মুচমুচে রুটি, তন্দুরে সেঁকা। চা বা মাংসের সাথে খাওয়া হয়।",
     "ingredients": [
       {
@@ -292,6 +295,11 @@
     "cook_time_min": 90,
     "difficulty": "মাঝারি",
     "has_photos": false,
+    "aliases": [
+      "tehari",
+      "তেহারি",
+      "tehri"
+    ],
     "youtube": null,
     "reviewed": false,
     "intro": "ছোট টুকরা গরুর মাংস সরিষার তেলে রান্না করে সুগন্ধি চালের সাথে মিশিয়ে তৈরি পুরান ঢাকার জনপ্রিয় তেহারি।",
@@ -415,6 +423,7 @@
     "has_photos": false,
     "youtube": null,
     "reviewed": false,
+    "aliases": [],
     "intro": "আগুনে পোড়ানো বেগুন চটকে সরিষার তেল, পেঁয়াজ ও মরিচ দিয়ে মাখানো ধোঁয়াটে স্বাদের ভর্তা।",
     "ingredients": [
       {
@@ -502,6 +511,7 @@
     "difficulty": "সহজ",
     "youtube": null,
     "reviewed": false,
+    "aliases": [],
     "intro": "বেসনের গোলায় ডুবিয়ে ভাজা পাতলা বেগুনের টুকরা। ইফতার ও বিকেলের নাস্তায় মুড়ি বা খিচুড়ির সাথে খুব জনপ্রিয়।",
     "ingredients": [
       {
@@ -608,6 +618,7 @@
     "difficulty": "মাঝারি",
     "youtube": null,
     "reviewed": false,
+    "aliases": [],
     "intro": "চালের গুঁড়ার ভেতরে খেজুরের গুড় ও নারকেল দিয়ে হাঁড়ির ভাপে সেদ্ধ করা শীতের জনপ্রিয় পিঠা।",
     "ingredients": [
       {
@@ -690,6 +701,7 @@
     "difficulty": "সহজ",
     "youtube": null,
     "reviewed": false,
+    "aliases": [],
     "intro": "বাঙালির প্রধান খাবার সাদা ভাত। ডাল, ভর্তা, মাছ বা মাংসের তরকারির সাথে প্রতিদিন খাওয়া হয়।",
     "ingredients": [
       {
@@ -747,6 +759,7 @@
     "difficulty": "কঠিন",
     "youtube": null,
     "reviewed": false,
+    "aliases": [],
     "intro": "কাঁচা মেরিনেট করা খাসির মাংস ও আধা সেদ্ধ চাল স্তরে স্তরে সাজিয়ে দমে রান্না করা পুরান ঢাকার বিখ্যাত বিরিয়ানি। সাথে আলু থাকে।",
     "ingredients": [
       {
@@ -901,6 +914,7 @@
     "difficulty": "সহজ",
     "youtube": null,
     "reviewed": false,
+    "aliases": [],
     "intro": "কড়া লিকারে দুধ ও চিনি দিয়ে বানানো বাঙালির প্রিয় চা। সকাল-বিকেলের আড্ডার সঙ্গী।",
     "ingredients": [
       {
@@ -972,6 +986,11 @@
     "cook_time_min": 40,
     "difficulty": "মাঝারি",
     "has_photos": false,
+    "aliases": [
+      "rezala",
+      "রেজালা",
+      "murgir rezala"
+    ],
     "youtube": null,
     "reviewed": false,
     "intro": "দই, পোস্ত-বাদাম বাটা ও গরম মসলায় রান্না সাদাটে, হালকা মিষ্টি-টক মোলায়েম মাংস। পোলাওয়ের সাথে পরিবেশন করা হয়।",
@@ -1102,6 +1121,7 @@
     "difficulty": "মাঝারি",
     "youtube": null,
     "reviewed": false,
+    "aliases": [],
     "intro": "দই, বেরেস্তা ও গরম মসলায় রান্না মিষ্টি-ঝাল স্বাদের বিয়েবাড়ির রোস্ট। পোলাওয়ের সাথে পরিবেশন করা হয়।",
     "ingredients": [
       {
@@ -1240,6 +1260,7 @@
     "difficulty": "সহজ",
     "youtube": null,
     "reviewed": false,
+    "aliases": [],
     "intro": "পেঁয়াজ, রসুন ও মসলায় ঘন করে ভুনা করা চিংড়ি। গরম ভাতের সাথে খুব জনপ্রিয়।",
     "ingredients": [
       {
@@ -1371,6 +1392,7 @@
     "has_photos": false,
     "youtube": null,
     "reviewed": false,
+    "aliases": [],
     "intro": "প্রচুর পেঁয়াজ, দুইবারে দিয়ে রান্না করা মাখা মাখা চিংড়ি। ভাত ও পরোটা দুটোর সাথেই চলে।",
     "ingredients": [
       {
@@ -1476,6 +1498,7 @@
     "has_photos": false,
     "youtube": null,
     "reviewed": false,
+    "aliases": [],
     "intro": "বড় গলদা চিংড়ি নারকেলের দুধ ও হালকা গরম মসলায় রান্না মোলায়েম, হালকা মিষ্টি ঝোল।",
     "ingredients": [
       {
@@ -1604,6 +1627,7 @@
     "difficulty": "সহজ",
     "youtube": null,
     "reviewed": false,
+    "aliases": [],
     "intro": "মসলায় ভুনা করা ছোলা, রমজানে ইফতারের অন্যতম প্রধান পদ। মুড়ি, পেঁয়াজু ও বেগুনির সাথে খাওয়া হয়।",
     "ingredients": [
       {
@@ -1750,6 +1774,7 @@
     "difficulty": "কঠিন",
     "youtube": null,
     "reviewed": false,
+    "aliases": [],
     "intro": "ছানা দিয়ে লম্বাটে আকারে বানিয়ে ঘন সিরায় রান্না করা মিষ্টি; ওপরে মাওয়া বা নারকেল দিয়ে সাজানো হয়। টাঙ্গাইলের পোড়াবাড়ির চমচম বিখ্যাত।",
     "ingredients": [
       {
@@ -1841,6 +1866,7 @@
     "has_photos": false,
     "youtube": null,
     "reviewed": false,
+    "aliases": [],
     "intro": "সেদ্ধ মটর, আলু, ডিম, তেঁতুলের টক ও ভাজা মসলায় তৈরি ঝাল-টক জনপ্রিয় স্ট্রিট ফুড।",
     "ingredients": [
       {
@@ -1952,6 +1978,7 @@
     "difficulty": "সহজ",
     "youtube": null,
     "reviewed": false,
+    "aliases": [],
     "intro": "প্রতিদিনের ভাতের সাথে সবচেয়ে প্রচলিত পাতলা মসুর ডাল। রসুন, পেঁয়াজ ও শুকনো মরিচের বাগারে এর আসল স্বাদ।",
     "ingredients": [
       {
@@ -2067,6 +2094,7 @@
     "has_photos": false,
     "youtube": null,
     "reviewed": false,
+    "aliases": [],
     "intro": "সেদ্ধ মসুর ডাল পানি শুকিয়ে ভাজা পেঁয়াজ, রসুন ও শুকনো মরিচ দিয়ে মাখানো ভর্তা।",
     "ingredients": [
       {
@@ -2155,6 +2183,7 @@
     "has_photos": false,
     "youtube": null,
     "reviewed": false,
+    "aliases": [],
     "intro": "মসলা মাখানো মসুর ডালের পুর ভরে বেলে ডুবো তেলে ভাজা পুরি। বিকেলের চা ও ইফতারে জনপ্রিয়।",
     "ingredients": [
       {
@@ -2267,6 +2296,7 @@
     "difficulty": "সহজ",
     "youtube": null,
     "reviewed": false,
+    "aliases": [],
     "intro": "পেঁয়াজ ও কাঁচা মরিচ দিয়ে ফেটানো ডিমের সহজ ভাজি বা অমলেট। ভাত, খিচুড়ি বা পরোটার সাথে চলে।",
     "ingredients": [
       {
@@ -2355,6 +2385,7 @@
     "difficulty": "সহজ",
     "youtube": null,
     "reviewed": false,
+    "aliases": [],
     "intro": "সেদ্ধ ডিম হালকা ভেজে পেঁয়াজ-মসলার ঘন ঝোলে ভুনা করা সহজ তরকারি। ভাত, পোলাও বা পরোটার সাথে চলে।",
     "ingredients": [
       {
@@ -2502,6 +2533,7 @@
     "difficulty": "মাঝারি",
     "youtube": null,
     "reviewed": false,
+    "aliases": [],
     "intro": "ঘন দুধ ও ক্যারামেল করা চিনি দিয়ে মাটির পাত্রে জমানো দই। বগুড়ার মিষ্টি দই বিশেষভাবে বিখ্যাত।",
     "ingredients": [
       {
@@ -2560,6 +2592,7 @@
     "difficulty": "সহজ",
     "youtube": null,
     "reviewed": false,
+    "aliases": [],
     "intro": "মুচমুচে ফাঁপা ফুচকার খোলে মসলাদার আলু-ডাবলির পুর ভরে টক তেঁতুলের পানির সাথে খাওয়া জনপ্রিয় রাস্তার খাবার।",
     "ingredients": [
       {
@@ -2689,6 +2722,7 @@
     "has_photos": false,
     "youtube": null,
     "reviewed": false,
+    "aliases": [],
     "intro": "গরুর মাংস বেরেস্তা ও গরম মসলায় ঘন, তেলতেলে লালচে ঝোলে রান্না দাওয়াতের পদ।",
     "ingredients": [
       {
@@ -2810,6 +2844,7 @@
     "has_photos": false,
     "youtube": null,
     "reviewed": false,
+    "aliases": [],
     "intro": "গরুর মাংস মসলায় ধীরে কষিয়ে তেল ছেড়ে দেওয়া পর্যন্ত ভুনা। ঈদ ও দাওয়াতের সাধারণ পদ।",
     "ingredients": [
       {
@@ -2930,6 +2965,7 @@
     "difficulty": "কঠিন",
     "youtube": null,
     "reviewed": false,
+    "aliases": [],
     "intro": "কয়েক রকম ডাল, গম ও মাংস দীর্ঘক্ষণ রান্না করে মিশিয়ে তৈরি ঘন, মসলাদার পদ। রমজানে ইফতারে খুব জনপ্রিয়।",
     "ingredients": [
       {
@@ -3059,6 +3095,11 @@
     "cook_time_min": 20,
     "difficulty": "সহজ",
     "has_photos": false,
+    "aliases": [
+      "suji halua",
+      "suji",
+      "সুজি"
+    ],
     "youtube": null,
     "reviewed": false,
     "intro": "ঘিতে ভাজা সুজি দুধ ও চিনিতে রান্না সুগন্ধি হালুয়া। শবে বরাত ও অতিথি আপ্যায়নে পরিচিত।",
@@ -3149,6 +3190,7 @@
     "has_photos": false,
     "youtube": null,
     "reviewed": false,
+    "aliases": [],
     "intro": "লবণ-হলুদ মাখিয়ে সরিষার তেলে ভাজা ইলিশ মাছ। ভাজার তেল ও কাঁচা মরিচ দিয়ে গরম ভাতের সাথে খাওয়া হয়।",
     "ingredients": [
       {
@@ -3227,6 +3269,10 @@
     "cook_time_min": 20,
     "difficulty": "সহজ",
     "has_photos": false,
+    "aliases": [
+      "ilish macher jhol",
+      "ইলিশ মাছের ঝোল"
+    ],
     "youtube": null,
     "reviewed": false,
     "intro": "বেগুন বা আলু দিয়ে কালোজিরা-কাঁচা মরিচের ফোড়নে রান্না পাতলা ইলিশের ঝোল।",
@@ -3333,6 +3379,7 @@
     "difficulty": "সহজ",
     "youtube": null,
     "reviewed": false,
+    "aliases": [],
     "intro": "মুড়ির সাথে সরিষার তেল, পেঁয়াজ, কাঁচা মরিচ, চানাচুর ও মসলা মাখানো জনপ্রিয় রাস্তার নাস্তা।",
     "ingredients": [
       {
@@ -3452,6 +3499,7 @@
     "difficulty": "মাঝারি",
     "youtube": null,
     "reviewed": false,
+    "aliases": [],
     "intro": "গাঁজানো গোলা প্যাঁচ দিয়ে তেলে ভেজে সিরায় ডোবানো মুচমুচে রসালো মিষ্টি। ইফতারে বিশেষ জনপ্রিয়।",
     "ingredients": [
       {
@@ -3557,6 +3605,7 @@
     "difficulty": "মাঝারি",
     "youtube": null,
     "reviewed": false,
+    "aliases": [],
     "intro": "মসলা মেশানো কিমা শিকে গেঁথে কয়লার আগুনে বা ওভেনে সেঁকা কাবাব। পরোটা বা নানের সাথে সালাদ দিয়ে খাওয়া হয়।",
     "ingredients": [
       {
@@ -3678,6 +3727,7 @@
     "difficulty": "মাঝারি",
     "youtube": null,
     "reviewed": false,
+    "aliases": [],
     "intro": "নাটোরের বিখ্যাত মিষ্টি, যাতে কাঁচা ছানার নরম ভাব প্রায় পুরোপুরি থাকে। চিনির সাথে অল্প জ্বালে তৈরি বলে নাম কাঁচাগোল্লা।",
     "ingredients": [
       {
@@ -3743,6 +3793,7 @@
     "difficulty": "কঠিন",
     "youtube": null,
     "reviewed": false,
+    "aliases": [],
     "intro": "চট্টগ্রামের বিখ্যাত গরুর মাংস, দীর্ঘক্ষণ ভুনে প্রায় কালো রং ও গাঢ় স্বাদে আনা হয়।",
     "ingredients": [
       {
@@ -3864,6 +3915,7 @@
     "difficulty": "মাঝারি",
     "youtube": null,
     "reviewed": false,
+    "aliases": [],
     "intro": "ছানা ও মাওয়ার মিশ্রণ গাঢ় বাদামি-কালো করে ভেজে সিরায় ডোবানো মিষ্টি। কম ভাজলে হালকা বাদামি গোলাপজাম হয়।",
     "ingredients": [
       {
@@ -3968,6 +4020,10 @@
     "cook_time_min": 75,
     "difficulty": "মাঝারি",
     "has_photos": false,
+    "aliases": [
+      "mutton rezala",
+      "খাসির রেজালা"
+    ],
     "youtube": null,
     "reviewed": false,
     "intro": "খাসির মাংস দই ও বাদাম বাটায় রান্না সাদাটে ঘন রেজালা। বিয়ে ও দাওয়াতে পোলাওয়ের সঙ্গী।",
@@ -4098,6 +4154,7 @@
     "difficulty": "মাঝারি",
     "youtube": null,
     "reviewed": false,
+    "aliases": [],
     "intro": "চাল ও ভাজা মুগ ডাল মসলায় ভুনে রান্না করা ঝরঝরে খিচুড়ি। বৃষ্টির দিনে ডিম ভাজা, বেগুন ভাজা বা মাংসের সাথে জনপ্রিয়।",
     "ingredients": [
       {
@@ -4254,6 +4311,10 @@
     "cook_time_min": 25,
     "difficulty": "মাঝারি",
     "has_photos": false,
+    "aliases": [
+      "koi mach",
+      "কৈ মাছ"
+    ],
     "youtube": null,
     "reviewed": false,
     "intro": "ভাজা কৈ মাছ ফুলকপি বা আলু দিয়ে মসলাদার ঝোলে রান্না। শীতের ফুলকপি দিয়ে কৈ খুব জনপ্রিয়।",
@@ -4351,6 +4412,12 @@
     "cook_time_min": 25,
     "difficulty": "সহজ",
     "has_photos": false,
+    "aliases": [
+      "kolija",
+      "কলিজা",
+      "kolija fry",
+      "liver bhuna"
+    ],
     "youtube": null,
     "reviewed": false,
     "intro": "গরু বা খাসির কলিজা পেঁয়াজ-মসলায় ভুনা। রুটি বা পরোটার সাথে নাস্তায় জনপ্রিয়।",
@@ -4466,6 +4533,7 @@
     "has_photos": false,
     "youtube": null,
     "reviewed": false,
+    "aliases": [],
     "intro": "খাসির মাংস দই ও মসলায় দীর্ঘক্ষণ কষিয়ে গাঢ় বাদামি রং ও ঘন মসলায় রান্না। লুচি বা পোলাওয়ের সাথে খাওয়া হয়।",
     "ingredients": [
       {
@@ -4586,6 +4654,7 @@
     "difficulty": "মাঝারি",
     "youtube": null,
     "reviewed": false,
+    "aliases": [],
     "intro": "ময়দার ছোট টুকরা ভেজে গুড় বা চিনির শিরায় মাখানো শক্ত, মুচমুচে মিষ্টি। বগুড়ার মহাস্থানগড়ের কটকটি বিখ্যাত।",
     "ingredients": [
       {
@@ -4684,6 +4753,7 @@
     "has_photos": false,
     "youtube": null,
     "reviewed": false,
+    "aliases": [],
     "intro": "কয়েক রকম সবজি পাঁচফোড়নে মিলিয়ে রান্না মাখা মাখা তরকারি। খিচুড়ির সাথে বিশেষ প্রিয়।",
     "ingredients": [
       {
@@ -4795,6 +4865,11 @@
     "cook_time_min": 10,
     "difficulty": "সহজ",
     "has_photos": false,
+    "aliases": [
+      "lal shak",
+      "লাল শাক",
+      "lalshak"
+    ],
     "youtube": null,
     "reviewed": false,
     "intro": "রসুন ও শুকনো মরিচের ফোড়নে দ্রুত ভাজা লাল শাক। রঙিন ঝোল ভাতে মেখে খাওয়ার জন্য প্রিয়।",
@@ -4875,6 +4950,10 @@
     "cook_time_min": 25,
     "difficulty": "সহজ",
     "has_photos": false,
+    "aliases": [
+      "lau diye chingri",
+      "লাউ দিয়ে চিংড়ি"
+    ],
     "youtube": null,
     "reviewed": false,
     "intro": "কুচি করা লাউ ও ছোট চিংড়ি দিয়ে রান্না হালকা মিষ্টি স্বাদের মাখা মাখা তরকারি।",
@@ -4990,6 +5069,7 @@
     "has_photos": false,
     "youtube": null,
     "reviewed": false,
+    "aliases": [],
     "intro": "নরম লইট্টা মাছ মসলা ও বেসনের আবরণে মুচমুচে করে ভাজা। কক্সবাজার ও চট্টগ্রামের জনপ্রিয় পদ।",
     "ingredients": [
       {
@@ -5095,6 +5175,7 @@
     "has_photos": false,
     "youtube": null,
     "reviewed": false,
+    "aliases": [],
     "intro": "ময়দা দিয়ে তৈরি ছোট গোল ডুবো তেলে ভাজা ফোলা লুচি। আলুর দম, ছোলার ডাল বা হালুয়ার সাথে খাওয়া হয়।",
     "ingredients": [
       {
@@ -5166,6 +5247,10 @@
     "cook_time_min": 30,
     "difficulty": "কঠিন",
     "has_photos": false,
+    "aliases": [
+      "mocha",
+      "মোচা"
+    ],
     "youtube": null,
     "reviewed": false,
     "intro": "কলার মোচা কুচি করে আলু ও নারকেল দিয়ে রান্না সুগন্ধি নিরামিষ ঘণ্ট।",
@@ -5280,6 +5365,7 @@
     "difficulty": "কঠিন",
     "youtube": null,
     "reviewed": false,
+    "aliases": [],
     "intro": "দই ও গরম মসলায় রান্না মুরগির সাথে দমে রান্না সুগন্ধি পোলাও। বিয়ে ও উৎসবের জনপ্রিয় পদ।",
     "ingredients": [
       {
@@ -5445,6 +5531,7 @@
     "has_photos": false,
     "youtube": null,
     "reviewed": false,
+    "aliases": [],
     "intro": "ভাজা মুগ ডাল মাছের মাথা ভেজে দিয়ে রান্না ঘন, সুগন্ধি ডাল। উৎসব ও দাওয়াতের পদ।",
     "ingredients": [
       {
@@ -5556,6 +5643,13 @@
     "cook_time_min": 40,
     "difficulty": "সহজ",
     "has_photos": false,
+    "aliases": [
+      "chicken curry",
+      "murgir mangsho",
+      "murgir torkari",
+      "মুরগির মাংস",
+      "মুরগির তরকারি"
+    ],
     "youtube": null,
     "reviewed": false,
     "intro": "আলু দিয়ে রান্না পাতলা মসলাদার মুরগির ঝোল, প্রতিদিনের ঘরোয়া পদ।",
@@ -5664,6 +5758,7 @@
     "has_photos": false,
     "youtube": null,
     "reviewed": false,
+    "aliases": [],
     "intro": "মাছের মাথা ভেজে সুগন্ধি চাল ও আলুর সাথে মসলায় রান্না ঝরঝরে ঘণ্ট। দাওয়াতের ভোজে বিশেষ পদ।",
     "ingredients": [
       {
@@ -5784,6 +5879,7 @@
     "difficulty": "কঠিন",
     "youtube": null,
     "reviewed": false,
+    "aliases": [],
     "intro": "আস্ত খাসির রান মসলায় সারারাত মেরিনেট করে ধীরে রান্না ও রোস্ট করা উৎসবের পদ।",
     "ingredients": [
       {
@@ -5907,6 +6003,7 @@
     "has_photos": false,
     "youtube": null,
     "reviewed": false,
+    "aliases": [],
     "intro": "খামির দেওয়া ময়দার নরম মোটা রুটি, মাখন মাখিয়ে কাবাব, তান্দুরি বা মাংসের ঝোলের সাথে খাওয়া হয়।",
     "ingredients": [
       {
@@ -6012,6 +6109,7 @@
     "difficulty": "কঠিন",
     "youtube": null,
     "reviewed": false,
+    "aliases": [],
     "intro": "গরু বা খাসির পায়া ও নলা দীর্ঘ সময় ধরে মসলায় জ্বাল দিয়ে তৈরি ঘন ঝোল। সকালে নান বা রুটির সাথে খাওয়া হয়।",
     "ingredients": [
       {
@@ -6158,6 +6256,7 @@
     "difficulty": "কঠিন",
     "youtube": null,
     "reviewed": false,
+    "aliases": [],
     "intro": "চালের গুঁড়ার খামির রুটির মতো বেলে কাঁটা বা খেজুর কাঁটা দিয়ে সূক্ষ্ম নকশা কেটে ভেজে গুড়ের শিরায় ডোবানো শীতের ঐতিহ্যবাহী পিঠা।",
     "ingredients": [
       {
@@ -6238,6 +6337,11 @@
     "cook_time_min": 20,
     "difficulty": "সহজ",
     "has_photos": false,
+    "aliases": [
+      "pabda",
+      "পাবদা",
+      "pabda mach"
+    ],
     "youtube": null,
     "reviewed": false,
     "intro": "নরম পাবদা মাছ কালোজিরা-কাঁচা মরিচের ফোড়নে টমেটো দিয়ে রান্না পাতলা ঝোল।",
@@ -6345,6 +6449,7 @@
     "has_photos": false,
     "youtube": null,
     "reviewed": false,
+    "aliases": [],
     "intro": "পাঁচ রকম ডাল একসাথে রান্না ঘন, পুষ্টিকর ডাল। ভাত বা রুটির সাথে খাওয়া হয়।",
     "ingredients": [
       {
@@ -6450,6 +6555,7 @@
     "has_photos": false,
     "youtube": null,
     "reviewed": false,
+    "aliases": [],
     "intro": "রাতভর পানিতে ভেজানো ভাত, পেঁয়াজ, কাঁচা মরিচ ও লবণ দিয়ে খাওয়া হয়। পহেলা বৈশাখে ইলিশ ভাজা ও ভর্তার সাথে ঐতিহ্যবাহী।",
     "ingredients": [
       {
@@ -6529,6 +6635,7 @@
     "difficulty": "সহজ",
     "youtube": null,
     "reviewed": false,
+    "aliases": [],
     "intro": "দুধ ঘন করে সুগন্ধি চাল দিয়ে রান্না করা মিষ্টি। জন্মদিন, উৎসব ও অতিথি আপ্যায়নে প্রচলিত।",
     "ingredients": [
       {
@@ -6611,6 +6718,7 @@
     "difficulty": "সহজ",
     "youtube": null,
     "reviewed": false,
+    "aliases": [],
     "intro": "মসুর ডাল বাটা ও পেঁয়াজ দিয়ে তৈরি মুচমুচে বড়া। ইফতার ও বিকেলের চায়ের সাথে প্রিয়।",
     "ingredients": [
       {
@@ -6708,6 +6816,7 @@
     "difficulty": "মাঝারি",
     "youtube": null,
     "reviewed": false,
+    "aliases": [],
     "intro": "তেল বা ঘি দিয়ে ভাঁজে ভাঁজে বেলে তাওয়ায় ভাজা স্তরযুক্ত রুটি। সকালের নাস্তায় ডিম, ভাজি বা মাংসের সাথে খাওয়া হয়।",
     "ingredients": [
       {
@@ -6788,6 +6897,11 @@
     "cook_time_min": 25,
     "difficulty": "সহজ",
     "has_photos": false,
+    "aliases": [
+      "pui shak",
+      "পুঁই শাক",
+      "puishak"
+    ],
     "youtube": null,
     "reviewed": false,
     "intro": "পুঁই শাক, মিষ্টি কুমড়া ও আলু দিয়ে পাঁচফোড়নে রান্না মাখা মাখা চচ্চড়ি। অনেকে চিংড়ি বা মাছের মাথাও দেন।",
@@ -6894,6 +7008,7 @@
     "difficulty": "মাঝারি",
     "youtube": null,
     "reviewed": false,
+    "aliases": [],
     "intro": "চালের গুঁড়ার খোলে গুড়-নারকেলের পুর ভরে অর্ধচন্দ্র আকারে বানানো পিঠা। ভাপে সেদ্ধ করে বা দুধে জ্বাল দিয়ে দুধ পুলি হিসেবে খাওয়া হয়।",
     "ingredients": [
       {
@@ -6991,6 +7106,7 @@
     "difficulty": "কঠিন",
     "youtube": null,
     "reviewed": false,
+    "aliases": [],
     "intro": "ছানা দিয়ে তৈরি নরম, স্পঞ্জি গোল মিষ্টি, পাতলা চিনির সিরায় ডোবানো। বাংলার সবচেয়ে পরিচিত মিষ্টি।",
     "ingredients": [
       {
@@ -7069,6 +7185,7 @@
     "difficulty": "কঠিন",
     "youtube": null,
     "reviewed": false,
+    "aliases": [],
     "intro": "ছোট চ্যাপ্টা ছানার মিষ্টি ঘন, এলাচ-সুগন্ধি দুধের মালাইয়ে ডোবানো। কুমিল্লার রসমালাই বিশেষ বিখ্যাত।",
     "ingredients": [
       {
@@ -7176,6 +7293,7 @@
     "has_photos": false,
     "youtube": null,
     "reviewed": false,
+    "aliases": [],
     "intro": "আলু ও সবজি দিয়ে রান্না পাতলা রুই বা কাতলা মাছের প্রতিদিনের ঝোল।",
     "ingredients": [
       {
@@ -7289,6 +7407,7 @@
     "has_photos": false,
     "youtube": null,
     "reviewed": false,
+    "aliases": [],
     "intro": "ভাজা রুই মাছ পেঁয়াজ, দই ও গরম মসলার ঘন ঝোলে রান্না করা দাওয়াতের পদ।",
     "ingredients": [
       {
@@ -7418,6 +7537,7 @@
     "difficulty": "সহজ",
     "youtube": null,
     "reviewed": false,
+    "aliases": [],
     "intro": "মসলা মাখিয়ে মুচমুচে করে ভাজা আস্ত রূপচাঁদা মাছ। সাদা ভাত ও ডালের সাথে জনপ্রিয়।",
     "ingredients": [
       {
@@ -7516,6 +7636,7 @@
     "has_photos": false,
     "youtube": null,
     "reviewed": false,
+    "aliases": [],
     "intro": "আটা দিয়ে তৈরি পাতলা সেঁকা রুটি। সকালের নাস্তায় সবজি, ডাল বা ডিমের সাথে খাওয়া হয়।",
     "ingredients": [
       {
@@ -7581,6 +7702,7 @@
     "has_photos": false,
     "youtube": null,
     "reviewed": false,
+    "aliases": [],
     "intro": "সুগন্ধি চিনিগুঁড়া চাল ঘি ও গরম মসলায় রান্না ঝরঝরে পোলাও। কোরমা, রোস্ট বা মাংসের সাথে পরিবেশন করা হয়।",
     "ingredients": [
       {
@@ -7701,6 +7823,7 @@
     "difficulty": "মাঝারি",
     "youtube": null,
     "reviewed": false,
+    "aliases": [],
     "intro": "চালের গুঁড়া ও গুড়ের খামির কাঠের নকশা করা সাঁচে (ছাঁচে) চেপে আকার দিয়ে ভাজা পিঠা। অঞ্চলভেদে নাম ও পদ্ধতিতে পার্থক্য আছে।",
     "ingredients": [
       {
@@ -7782,6 +7905,7 @@
     "difficulty": "মাঝারি",
     "youtube": null,
     "reviewed": false,
+    "aliases": [],
     "intro": "মাংস ও ছোলার ডাল মসলায় সেদ্ধ করে বেটে চ্যাপ্টা টিকিয়া বানিয়ে ভাজা কাবাব। পোলাও ও বিরিয়ানির সাথে পরিবেশন হয়।",
     "ingredients": [
       {
@@ -7903,6 +8027,7 @@
     "difficulty": "সহজ",
     "youtube": null,
     "reviewed": false,
+    "aliases": [],
     "intro": "ঘিয়ে ভাজা চিকন সেমাই দুধ ও চিনিতে রান্না করা মিষ্টি। ঈদের সকালের অবশ্যম্ভাবী পদ।",
     "ingredients": [
       {
@@ -7992,6 +8117,7 @@
     "difficulty": "মাঝারি",
     "youtube": null,
     "reviewed": false,
+    "aliases": [],
     "intro": "ইলিশ মাছ সরিষা বাটা ও কাঁচা মরিচের ঝাঁঝালো ঝোলে রান্না করা বাঙালির সবচেয়ে প্রিয় পদগুলোর একটি। গরম সাদা ভাতের সাথে খাওয়া হয়।",
     "ingredients": [
       {
@@ -8093,6 +8219,7 @@
     "has_photos": false,
     "youtube": null,
     "reviewed": false,
+    "aliases": [],
     "intro": "শুকনো মাছ ভেজে রসুন, পেঁয়াজ ও শুকনো মরিচের সাথে বেটে তৈরি খুব ঝাল ভর্তা।",
     "ingredients": [
       {
@@ -8173,6 +8300,7 @@
     "has_photos": false,
     "youtube": null,
     "reviewed": false,
+    "aliases": [],
     "intro": "শুকনো মাছ প্রচুর পেঁয়াজ, রসুন ও মরিচ দিয়ে ঝাল করে ভুনা। চট্টগ্রাম ও উপকূলীয় অঞ্চলে বিশেষ জনপ্রিয়।",
     "ingredients": [
       {
@@ -8285,6 +8413,7 @@
     "difficulty": "মাঝারি",
     "youtube": null,
     "reviewed": false,
+    "aliases": [],
     "intro": "মসলাদার আলুর পুর ভরে ত্রিকোণ আকারে ভাজা মুচমুচে নাস্তা। বিকেলের চায়ের সাথে খুব প্রিয়।",
     "ingredients": [
       {
@@ -8423,6 +8552,7 @@
     "has_photos": false,
     "youtube": null,
     "reviewed": false,
+    "aliases": [],
     "intro": "পাতলা ময়দার পাতে কিমা বা সবজির পুর ভরে তিনকোনা করে ভাজা মুচমুচে নাস্তা। ঢাকার ইফতারের অন্যতম পদ।",
     "ingredients": [
       {
@@ -8535,6 +8665,7 @@
     "difficulty": "মাঝারি",
     "youtube": null,
     "reviewed": false,
+    "aliases": [],
     "intro": "ছানা ও চিনি কম আঁচে নেড়ে তৈরি নরম, হালকা মিষ্টি। নকশা করা ছাঁচে বানানো হয়; প্যারা সন্দেশ নাটোর ও আশপাশে বিখ্যাত।",
     "ingredients": [
       {
@@ -8607,6 +8738,11 @@
     "cook_time_min": 20,
     "difficulty": "সহজ",
     "has_photos": false,
+    "aliases": [
+      "tengra",
+      "ট্যাংরা",
+      "tangra"
+    ],
     "youtube": null,
     "reviewed": false,
     "intro": "ছোট টেংরা মাছ আলু, বেগুন বা টমেটো দিয়ে রান্না পাতলা ঝাল ঝোল।",
@@ -8721,6 +8857,7 @@
     "difficulty": "মাঝারি",
     "youtube": null,
     "reviewed": false,
+    "aliases": [],
     "intro": "দই ও মসলায় মেরিনেট করা হাড় ছাড়া মুরগির টুকরা শিকে গেঁথে আগুনে বা ওভেনে সেঁকা কাবাব।",
     "ingredients": [
       {
@@ -8835,6 +8972,7 @@
     "has_photos": false,
     "youtube": null,
     "reviewed": false,
+    "aliases": [],
     "intro": "পোড়ানো টমেটো ধনেপাতা, পেঁয়াজ ও মরিচ দিয়ে মাখানো টক-ঝাল ভর্তা। শীতকালে বিশেষ জনপ্রিয়।",
     "ingredients": [
       {
