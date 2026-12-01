@@ -1,0 +1,2390 @@
+{
+  "ajwain": {
+    "id": "ajwain",
+    "name_bn": "আজওয়াইন",
+    "name_en": "Ajwain (carom seed)",
+    "category": "মসলা",
+    "form": "আস্ত দানা",
+    "related": [
+      "radhuni"
+    ],
+    "match": [
+      "আজওয়াইন",
+      "জোয়ান"
+    ],
+    "reviewed": false,
+    "aliases": [],
+    "part_of": [],
+    "description": "ছোট, ডিম্বাকার, খাঁজকাটা ধূসর-বাদামি দানা; জিরার চেয়ে অনেক ছোট।",
+    "taste": "থাইমের মতো তীব্র সুগন্ধ, জিভে হালকা ঝাঁঝ।",
+    "uses": [
+      "পরোটা, নিমকি ও সিঙ্গারার খামিরে।",
+      "বেসনের গোলায় (পেঁয়াজু, বেগুনি) অল্প।"
+    ],
+    "how_much": "২ কাপ ময়দায় ½ চা চামচ।",
+    "substitutes": [
+      "রাঁধুনি বা কালোজিরা; সুবাস আলাদা হবে।"
+    ],
+    "storage": "বায়ুরোধী পাত্রে এক বছর।",
+    "buying_tips": "হাতে ঘষলে তীব্র গন্ধ পেলে টাটকা।",
+    "common_mistakes": [
+      "বেশি দিলে খাবার তেতো ও ঝাঁঝালো হয়।"
+    ],
+    "has_photos": true,
+    "used_in": []
+  },
+  "akarkara": {
+    "id": "akarkara",
+    "name_bn": "আকরকরা",
+    "name_en": "Akarkara (pellitory root)",
+    "category": "ভেষজ",
+    "form": "শুকনো মূল",
+    "related": [],
+    "match": [
+      "আকরকরা",
+      "আকাঙ্গি"
+    ],
+    "reviewed": false,
+    "check": "labels.json name আকাঙ্গি; usual name আকরকরা. Verify.",
+    "aliases": [],
+    "part_of": [],
+    "description": "শুকনো, শক্ত, বাদামি রঙের মূলের টুকরা; গায়ে লম্বা খাঁজ। কিছু ক্ষেত্রে শুকনো ফুলের মাথাও বিক্রি হয়।",
+    "taste": "চিবালে জিভে ঝিনঝিন ও অবশ ভাব হয়, ঝাঁঝালো।",
+    "uses": [
+      "কিছু মসলা মিশ্রণ ও ভেষজ পানীয়তে খুব অল্প।",
+      "সাধারণ ঘরোয়া রান্নায় কম প্রচলিত।"
+    ],
+    "how_much": "খুব অল্প; এক চিমটির বেশি নয়।",
+    "substitutes": [
+      "রান্নায় এর বদলে লবঙ্গ বা গোলমরিচ ব্যবহার করা যায়।"
+    ],
+    "storage": "বায়ুরোধী পাত্রে।",
+    "buying_tips": "ভেষজ বা মসলার দোকানে পাওয়া যায়।",
+    "common_mistakes": [
+      "বেশি দিলে মুখ অবশ লাগে।"
+    ],
+    "has_photos": true,
+    "used_in": []
+  },
+  "allspice": {
+    "id": "allspice",
+    "name_bn": "কাবাব চিনি",
+    "name_en": "Allspice",
+    "category": "মসলা",
+    "form": "আস্ত দানা",
+    "related": [
+      "black_pepper"
+    ],
+    "match": [
+      "কাবাব চিনি",
+      "কবাব চিনি",
+      "অলস্পাইস"
+    ],
+    "reviewed": false,
+    "check": "CONFLICT - কাবাব চিনি is usually cubeb (tailed pepper), not allspice (smooth brown berry). Check photos: tail = cubeb, no tail = allspice; rename class accordingly.",
+    "aliases": [],
+    "part_of": [],
+    "description": "গোলমরিচের চেয়ে একটু বড়, গোল, বাদামি দানা। কাবাব চিনি হলে দানার গায়ে ছোট লেজের মতো বোঁটা থাকে।",
+    "taste": "লবঙ্গ, দারুচিনি ও গোলমরিচের মিশ্র সুগন্ধ; হালকা ঝাল।",
+    "uses": [
+      "কাবাব, হালিম ও কিছু মাংসের মসলা মিশ্রণে।"
+    ],
+    "how_much": "৪ জনের রান্নায় ২–৪টি দানা বা এক চিমটি গুঁড়া।",
+    "substitutes": [
+      "লবঙ্গ ও গোলমরিচ সমান ভাগে।"
+    ],
+    "storage": "বায়ুরোধী পাত্রে এক বছর।",
+    "buying_tips": "মসলার দোকানে নাম নিশ্চিত হয়ে কিনুন, কারণ নামের গোলমাল বেশি।",
+    "common_mistakes": [
+      "গোলমরিচের সাথে গুলিয়ে ফেলা।"
+    ],
+    "has_photos": true,
+    "used_in": []
+  },
+  "alu_bokhara": {
+    "id": "alu_bokhara",
+    "name_bn": "আলু বোখারা",
+    "name_en": "Dried Plum (Alu Bokhara)",
+    "category": "শুকনো ফল",
+    "form": "শুকনো ফল",
+    "related": [],
+    "match": [
+      "আলু বোখারা",
+      "আলুবোখারা"
+    ],
+    "reviewed": false,
+    "aliases": [],
+    "part_of": [],
+    "description": "ছোট, কুঁচকানো, গাঢ় লালচে-বাদামি থেকে কালচে শুকনো বরই জাতীয় ফল; ভেতরে বিচি থাকে।",
+    "taste": "টক-মিষ্টি।",
+    "uses": [
+      "কাচ্চি বিরিয়ানি, রোস্ট ও জর্দায়।",
+      "চাটনিতে।"
+    ],
+    "how_much": "৪ জনের বিরিয়ানিতে ৬–৮টি।",
+    "substitutes": [
+      "কিশমিশ ও এক চিমটি তেঁতুল; স্বাদ কিছুটা আলাদা।"
+    ],
+    "storage": "বায়ুরোধী পাত্রে ঠান্ডা জায়গায় কয়েক মাস।",
+    "buying_tips": "নরম, চকচকে ও ছত্রাকমুক্ত নিন।",
+    "common_mistakes": [
+      "বেশি দিলে টক স্বাদ রান্নাকে ছাপিয়ে যায়।"
+    ],
+    "has_photos": true,
+    "used_in": []
+  },
+  "bay_leaf": {
+    "id": "bay_leaf",
+    "name_bn": "তেজপাতা",
+    "name_en": "Bay Leaf (Indian)",
+    "category": "গরম মসলা",
+    "form": "শুকনো পাতা",
+    "related": [
+      "garam_masala"
+    ],
+    "part_of": [
+      "garam_masala"
+    ],
+    "match": [
+      "তেজপাতা"
+    ],
+    "reviewed": false,
+    "aliases": [],
+    "description": "লম্বাটে ডিম্বাকার, শক্ত, শুকনো জলপাই-সবুজ পাতা; পাতার দৈর্ঘ্য বরাবর তিনটি স্পষ্ট শিরা।",
+    "taste": "দারুচিনির মতো হালকা মিষ্টি সুগন্ধ।",
+    "uses": [
+      "পোলাও, বিরিয়ানি, খিচুড়ি, ডাল ও মাংসের ফোড়নে।",
+      "পায়েস ও সেমাইয়ে।"
+    ],
+    "how_much": "৪ জনের রান্নায় ১–২টি পাতা।",
+    "substitutes": [
+      "অল্প দারুচিনি।"
+    ],
+    "storage": "বায়ুরোধী পাত্রে এক বছর।",
+    "buying_tips": "সবুজাভ, অক্ষত ও সুগন্ধি পাতা নিন; বাদামি ও ভঙ্গুর হলে পুরানো।",
+    "common_mistakes": [
+      "ইউরোপীয় বে লিফ (লরেল) ব্যবহার করা; ওর স্বাদ আলাদা।"
+    ],
+    "has_photos": true,
+    "used_in": [
+      "beef_tehari",
+      "biriyani",
+      "chicken_rezala",
+      "chicken_roast",
+      "chingri_malaikari",
+      "chola_bhuna",
+      "dim_curry",
+      "gorur_kalia",
+      "gorur_mangsho_bhuna",
+      "kabab",
+      "kala_bhuna",
+      "khasir_rezala",
+      "khichuri",
+      "kolija_bhuna",
+      "kosha_mangsho",
+      "mochar_ghonto",
+      "morog_polao",
+      "mug_dal",
+      "murgir_jhol",
+      "muri_ghonto",
+      "mutton_leg_roast",
+      "payesh",
+      "rui_kalia",
+      "sada_polao",
+      "shami_kabab",
+      "somucha",
+      "tikka"
+    ]
+  },
+  "black_cardamom": {
+    "id": "black_cardamom",
+    "name_bn": "বড় এলাচ",
+    "name_en": "Black Cardamom",
+    "category": "গরম মসলা",
+    "form": "আস্ত শুঁটি",
+    "related": [
+      "green_cardamom",
+      "garam_masala"
+    ],
+    "part_of": [
+      "garam_masala"
+    ],
+    "match": [
+      "বড় এলাচ"
+    ],
+    "reviewed": false,
+    "aliases": [],
+    "description": "বড়, লম্বাটে, গাঢ় বাদামি-কালো শুঁটি; গায়ে খসখসে ভাঁজ ও শিরা।",
+    "taste": "ধোঁয়াটে, কর্পূরের মতো তীব্র সুগন্ধ।",
+    "uses": [
+      "মাংসের ভুনা, নেহারি, হালিম ও বিরিয়ানিতে।",
+      "গরম মসলা গুঁড়ায়।"
+    ],
+    "how_much": "৪ জনের মাংসে ১টি।",
+    "substitutes": [
+      "সবুজ এলাচ; ধোঁয়াটে স্বাদ আসবে না।"
+    ],
+    "storage": "বায়ুরোধী পাত্রে এক বছর।",
+    "buying_tips": "শুঁটি ভারী ও অক্ষত নিন।",
+    "common_mistakes": [
+      "মিষ্টি খাবারে দেওয়া; এর ধোঁয়াটে স্বাদ মিষ্টিতে মানায় না।"
+    ],
+    "has_photos": true,
+    "used_in": [
+      "beef_tehari",
+      "chicken_rezala",
+      "chola_bhuna",
+      "gorur_kalia",
+      "gorur_mangsho_bhuna",
+      "kabab",
+      "kala_bhuna",
+      "khasir_rezala",
+      "kolija_bhuna",
+      "kosha_mangsho",
+      "muri_ghonto",
+      "mutton_leg_roast",
+      "rui_kalia",
+      "somucha",
+      "tikka"
+    ]
+  },
+  "black_catechu": {
+    "id": "black_catechu",
+    "name_bn": "বড় কাতিলা",
+    "name_en": "Large Katila",
+    "category": "খাদ্য আঠা",
+    "form": "শুকনো আঠার টুকরা",
+    "related": [
+      "small_catechu"
+    ],
+    "match": [
+      "বড় কাতিলা"
+    ],
+    "reviewed": false,
+    "check": "CONFLICT - label says Black Catechu (খয়ের, dark brown blocks used with paan) but Bengali says কাতিলা. Check photos and rename.",
+    "aliases": [],
+    "part_of": [],
+    "description": "ছোট কাতিলার চেয়ে বড়, চ্যাপ্টা বা অসমান শক্ত টুকরা; রং হলদে থেকে বাদামি।",
+    "taste": "নিজস্ব স্বাদ প্রায় নেই।",
+    "uses": [
+      "পানিতে ভিজিয়ে শরবত ও ঠান্ডা পানীয়তে।"
+    ],
+    "how_much": "এক গ্লাস শরবতে ১ চা চামচ ভেজানো কাতিলা।",
+    "substitutes": [
+      "ছোট কাতিলা বা তোকমা দানা।"
+    ],
+    "storage": "বায়ুরোধী পাত্রে।",
+    "buying_tips": "পরিষ্কার ও ময়লামুক্ত টুকরা নিন।",
+    "common_mistakes": [
+      "না ভিজিয়ে সরাসরি দেওয়া।"
+    ],
+    "has_photos": true,
+    "used_in": []
+  },
+  "black_pepper": {
+    "id": "black_pepper",
+    "name_bn": "কালো গোলমরিচ",
+    "name_en": "Black Pepper",
+    "category": "মসলা",
+    "form": "আস্ত দানা",
+    "related": [
+      "black_pepper_powder",
+      "white_pepper"
+    ],
+    "part_of": [
+      "garam_masala"
+    ],
+    "match": [
+      "গোলমরিচ",
+      "গোল মরিচ"
+    ],
+    "reviewed": false,
+    "aliases": [],
+    "description": "ছোট গোল, কুঁচকানো খোসার কালো দানা।",
+    "taste": "ঝাঁঝালো ঝাল ও উষ্ণ সুগন্ধ।",
+    "uses": [
+      "পোলাও, বিরিয়ানি ও কোরমায় আস্ত গরম মসলার সাথে।",
+      "গরম মসলা গুঁড়ার একটি উপাদান।"
+    ],
+    "how_much": "৪ জনের পোলাওয়ে ৬–৮টি দানা।",
+    "substitutes": [
+      "গোলমরিচ গুঁড়া; সাদা গোলমরিচ।"
+    ],
+    "storage": "বায়ুরোধী পাত্রে কয়েক বছর পর্যন্ত ভালো থাকে।",
+    "buying_tips": "ভারী, সমান আকারের দানা নিন; পেঁপের বীজ মেশানো ভেজাল হালকা ও মসৃণ হয়।",
+    "common_mistakes": [
+      "আস্ত দানা খাবারে রেখে দিলে কামড়ে হঠাৎ তীব্র ঝাল লাগে।"
+    ],
+    "has_photos": true,
+    "used_in": [
+      "beef_tehari",
+      "chicken_rezala",
+      "chola_bhuna",
+      "gorur_kalia",
+      "gorur_mangsho_bhuna",
+      "kabab",
+      "kala_bhuna",
+      "khasir_rezala",
+      "kolija_bhuna",
+      "kosha_mangsho",
+      "muri_ghonto",
+      "mutton_leg_roast",
+      "rui_kalia",
+      "shami_kabab",
+      "somucha",
+      "tikka"
+    ]
+  },
+  "black_pepper_powder": {
+    "id": "black_pepper_powder",
+    "name_bn": "কালো মরিচ গুঁড়া",
+    "name_en": "Black Pepper Powder",
+    "category": "গুঁড়া মসলা",
+    "form": "গুঁড়া",
+    "related": [
+      "black_pepper"
+    ],
+    "match": [
+      "গোলমরিচ গুঁড়া"
+    ],
+    "reviewed": false,
+    "aliases": [],
+    "part_of": [],
+    "description": "ধূসর-কালো, দানাদার গুঁড়া।",
+    "taste": "ঝাঁঝালো ঝাল ও সুগন্ধ।",
+    "uses": [
+      "স্যুপ, ডিম ভাজা, স্টিক ও কাবাবে।",
+      "চিকেন রোস্ট ও হালিম মসলায়।"
+    ],
+    "how_much": "৪ জনের রান্নায় ½ চা চামচ।",
+    "substitutes": [
+      "আস্ত গোলমরিচ গুঁড়া করে নিন; সাদা গোলমরিচ গুঁড়া।"
+    ],
+    "storage": "গুঁড়া ৩–৪ মাসে সুবাস হারায়।",
+    "buying_tips": "সম্ভব হলে আস্ত কিনে প্রয়োজনমতো গুঁড়া করুন।",
+    "common_mistakes": [
+      "রান্নার শুরুতে বেশি দিলে সুবাস চলে যায়; শেষে দিন।"
+    ],
+    "has_photos": true,
+    "used_in": [
+      "chicken_rezala",
+      "khasir_rezala"
+    ]
+  },
+  "black_sesame_seed": {
+    "id": "black_sesame_seed",
+    "name_bn": "কালো তিল",
+    "name_en": "Black Sesame Seed",
+    "category": "মসলা",
+    "form": "আস্ত দানা",
+    "related": [
+      "white_sesame_seed"
+    ],
+    "match": [
+      "কালো তিল"
+    ],
+    "reviewed": false,
+    "aliases": [],
+    "part_of": [],
+    "description": "ছোট, চ্যাপ্টা, ডিম্বাকার কালো দানা; খোসা সহ, তেলতেলে চকচকে।",
+    "taste": "সাদা তিলের চেয়ে গাঢ়, হালকা তেতো বাদামি স্বাদ।",
+    "uses": [
+      "তিলের ভর্তা ও তিলের নাড়ুতে।",
+      "পিঠা ও রুটির উপরে ছিটিয়ে।"
+    ],
+    "how_much": "ভর্তায় ¼ কাপ।",
+    "substitutes": [
+      "সাদা তিল।"
+    ],
+    "storage": "তেল থাকে, তাই বায়ুরোধী পাত্রে ঠান্ডা জায়গায়।",
+    "buying_tips": "দানা শুকনো ও গন্ধে বাসি নয় এমন নিন।",
+    "common_mistakes": [
+      "কালোজিরার সাথে গুলিয়ে ফেলা; তিল চ্যাপ্টা, কালোজিরা কোণাকার।"
+    ],
+    "has_photos": true,
+    "used_in": []
+  },
+  "brown_mustard_seed": {
+    "id": "brown_mustard_seed",
+    "name_bn": "সরিষা (কালোবাদামি)",
+    "name_en": "Brown/Black Mustard Seed",
+    "category": "মসলা",
+    "form": "আস্ত দানা",
+    "related": [
+      "yellow_mustard_seed"
+    ],
+    "part_of": [
+      "panch_phoron"
+    ],
+    "match": [
+      "কালো সরিষা",
+      "সরিষা"
+    ],
+    "reviewed": false,
+    "aliases": [],
+    "description": "ছোট গোল, গাঢ় বাদামি থেকে কালচে রঙের দানা; হলুদ সরিষার চেয়ে একটু ছোট।",
+    "taste": "হলুদ সরিষার চেয়ে বেশি ঝাঁঝালো ও তীব্র।",
+    "uses": [
+      "হলুদ সরিষার সাথে মিশিয়ে সরিষা বাটায় ঝাঁঝ বাড়াতে।",
+      "পাঁচফোড়নের একটি উপাদান; ফোড়নে ফাটিয়ে ব্যবহার।",
+      "আচারে।"
+    ],
+    "how_much": "ফোড়নে ¼–½ চা চামচ।",
+    "substitutes": [
+      "হলুদ সরিষা; ঝাঁঝ কম হবে।"
+    ],
+    "storage": "বায়ুরোধী পাত্রে এক বছর।",
+    "buying_tips": "দানা চকচকে ও শুকনো হলে ভালো।",
+    "common_mistakes": [
+      "ফোড়নে দানা ফাটার আগেই অন্য উপকরণ দিলে কাঁচা স্বাদ থাকে।"
+    ],
+    "has_photos": true,
+    "used_in": [
+      "labra",
+      "pui_shak_chorchori",
+      "rui_jhol",
+      "shorshe_ilish",
+      "singara"
+    ]
+  },
+  "ceylon_cinnamon": {
+    "id": "ceylon_cinnamon",
+    "name_bn": "শ্রীলংকা দারুচিনি",
+    "name_en": "Ceylon Cinnamon",
+    "category": "গরম মসলা",
+    "form": "আস্ত ছাল",
+    "related": [
+      "cinnamon"
+    ],
+    "match": [
+      "শ্রীলংকা দারুচিনি",
+      "সিলন দারুচিনি"
+    ],
+    "reviewed": false,
+    "aliases": [],
+    "part_of": [],
+    "description": "খুব পাতলা, কাগজের মতো অনেক স্তরে মোড়ানো হালকা তামাটে-বাদামি লম্বা কাঠি; সহজে ভেঙে যায়।",
+    "taste": "সাধারণ দারুচিনির চেয়ে কোমল, মিষ্টি ও সূক্ষ্ম সুগন্ধ।",
+    "uses": [
+      "মিষ্টি, কেক, পায়েস ও চায়ে।",
+      "হালকা স্বাদের পোলাও ও কোরমায়।"
+    ],
+    "how_much": "সাধারণ দারুচিনির চেয়ে একটু বেশি দিতে পারেন।",
+    "substitutes": [
+      "সাধারণ দারুচিনি (ক্যাসিয়া), কম পরিমাণে।"
+    ],
+    "storage": "বায়ুরোধী পাত্রে।",
+    "buying_tips": "অনেক স্তর ও পাতলা ছাল দেখে চিনুন; দাম বেশি।",
+    "common_mistakes": [
+      "একে সাধারণ পুরু দারুচিনি ভেবে তীব্র স্বাদ আশা করা।"
+    ],
+    "has_photos": true,
+    "used_in": []
+  },
+  "chili_flakes": {
+    "id": "chili_flakes",
+    "name_bn": "লাল মরিচ ভাঙা",
+    "name_en": "Chili Flakes",
+    "category": "মসলা",
+    "form": "ভাঙা",
+    "related": [
+      "dried_red_chili",
+      "red_chili_powder"
+    ],
+    "match": [
+      "মরিচ ভাঙা",
+      "মরিচ কুচি"
+    ],
+    "reviewed": false,
+    "aliases": [],
+    "part_of": [],
+    "description": "শুকনো লাল মরিচ মোটা করে ভাঙা; লাল খোসার টুকরা ও হলুদ বীজ মিশ্রিত।",
+    "taste": "ঝাল, হালকা ধোঁয়াটে।",
+    "uses": [
+      "পিৎজা, পাস্তা ও নুডলসে ছিটিয়ে।",
+      "আচার ও ভর্তায়।"
+    ],
+    "how_much": "প্রতি পরিবেশনে ¼–½ চা চামচ।",
+    "substitutes": [
+      "শুকনো মরিচ হাতে ভেঙে নিন।"
+    ],
+    "storage": "বায়ুরোধী পাত্রে ৬–১২ মাস।",
+    "buying_tips": "উজ্জ্বল লাল রং ও তীব্র গন্ধ থাকলে টাটকা।",
+    "common_mistakes": [
+      "তরকারিতে বেশি দিলে বীজের কারণে অসমান ঝাল লাগে।"
+    ],
+    "has_photos": true,
+    "used_in": [
+      "alu_bhorta",
+      "alur_chop",
+      "begun_bhorta",
+      "dalpuri",
+      "dim_bhaja",
+      "fuchka",
+      "jhalmuri",
+      "kabab",
+      "peyaju",
+      "singara"
+    ]
+  },
+  "chui_jhal": {
+    "id": "chui_jhal",
+    "name_bn": "চুই ঝাল",
+    "name_en": "Chui Jhal (Piper chaba)",
+    "category": "মসলা",
+    "form": "কাণ্ড ও মূল",
+    "related": [
+      "long_pepper"
+    ],
+    "match": [
+      "চুই ঝাল",
+      "চুইঝাল"
+    ],
+    "reviewed": false,
+    "aliases": [],
+    "part_of": [],
+    "description": "লতা জাতীয় গাছের মোটা কাণ্ড ও মূল; বাইরে ধূসর-বাদামি খোসা, ভেতরে সাদাটে আঁশ। রান্নার জন্য খোসা ছাড়িয়ে ছোট টুকরা করা হয়।",
+    "taste": "ঝাঁঝালো ঝাল, কাঁচা মরিচের চেয়ে আলাদা মাটির মতো সুগন্ধ।",
+    "uses": [
+      "খুলনা অঞ্চলের চুই ঝাল দিয়ে খাসি বা গরুর মাংস।",
+      "মাছ ও হাঁসের মাংসে।"
+    ],
+    "how_much": "৪ জনের মাংসে ১০–১৫টি ছোট টুকরা।",
+    "substitutes": [
+      "সঠিক বিকল্প নেই; পিপুল বা গোলমরিচ দিলে ঝাল আসে, সুবাস আসে না।"
+    ],
+    "storage": "কাঁচা চুই কাগজে মুড়ে ফ্রিজে ২–৩ সপ্তাহ।",
+    "buying_tips": "মোটা ও রসালো কাণ্ড বেশি ঝাল ও সুগন্ধি।",
+    "common_mistakes": [
+      "টুকরা খুব বড় রাখলে খেতে কষ্ট হয়; রান্নার পর চুই টুকরা চিবিয়ে খাওয়া হয়।"
+    ],
+    "has_photos": true,
+    "used_in": []
+  },
+  "cinnamon": {
+    "id": "cinnamon",
+    "name_bn": "দারুচিনি",
+    "name_en": "Cinnamon (cassia)",
+    "category": "গরম মসলা",
+    "form": "আস্ত ছাল",
+    "related": [
+      "cinnamon_powder",
+      "ceylon_cinnamon",
+      "garam_masala"
+    ],
+    "part_of": [
+      "garam_masala"
+    ],
+    "match": [
+      "দারুচিনি"
+    ],
+    "reviewed": false,
+    "aliases": [],
+    "description": "গাছের শক্ত, পুরু, লালচে-বাদামি ছাল; সাধারণত এক স্তরে মোড়ানো বা চ্যাপ্টা টুকরা। বাংলাদেশে প্রচলিত দারুচিনি সাধারণত ক্যাসিয়া।",
+    "taste": "মিষ্টি, উষ্ণ ও তীব্র সুগন্ধ।",
+    "uses": [
+      "পোলাও, বিরিয়ানি, কোরমা ও মাংসে আস্ত।",
+      "পায়েস, সেমাই ও চায়ে।",
+      "গরম মসলার একটি উপাদান।"
+    ],
+    "how_much": "৪ জনের রান্নায় ১–২ ইঞ্চির ২টি টুকরা।",
+    "substitutes": [
+      "দারুচিনি গুঁড়া: ১ ইঞ্চির বদলে ¼ চা চামচ।"
+    ],
+    "storage": "বায়ুরোধী পাত্রে এক বছরের বেশি।",
+    "buying_tips": "ভাঙলে তীব্র সুগন্ধ পেলে টাটকা।",
+    "common_mistakes": [
+      "পরিবেশনের আগে টুকরা না তুললে কামড়ে শক্ত লাগে।"
+    ],
+    "has_photos": true,
+    "used_in": [
+      "beef_tehari",
+      "biriyani",
+      "chicken_rezala",
+      "chicken_roast",
+      "chingri_malaikari",
+      "chola_bhuna",
+      "gorur_kalia",
+      "gorur_mangsho_bhuna",
+      "halua",
+      "kabab",
+      "kala_bhuna",
+      "khasir_rezala",
+      "khichuri",
+      "kolija_bhuna",
+      "kosha_mangsho",
+      "morog_polao",
+      "muri_ghonto",
+      "mutton_leg_roast",
+      "rui_kalia",
+      "sada_polao",
+      "shami_kabab",
+      "shemai",
+      "somucha",
+      "tikka"
+    ]
+  },
+  "cinnamon_powder": {
+    "id": "cinnamon_powder",
+    "name_bn": "দারুচিনি গুঁড়া",
+    "name_en": "Cinnamon Powder",
+    "category": "গুঁড়া মসলা",
+    "form": "গুঁড়া",
+    "related": [
+      "cinnamon"
+    ],
+    "match": [
+      "দারুচিনি গুঁড়া"
+    ],
+    "reviewed": false,
+    "check": "Dataset had 80 photos shared with Biryani Masala; verify these images really show cinnamon powder.",
+    "aliases": [],
+    "part_of": [],
+    "description": "লালচে-বাদামি রঙের মিহি গুঁড়া।",
+    "taste": "মিষ্টি, উষ্ণ সুগন্ধ।",
+    "uses": [
+      "কেক, পিঠা, পায়েস ও চায়ে।",
+      "গরম মসলা গুঁড়ার মিশ্রণে।"
+    ],
+    "how_much": "¼–½ চা চামচ।",
+    "substitutes": [
+      "আস্ত দারুচিনি গুঁড়া করে নিন।"
+    ],
+    "storage": "বায়ুরোধী পাত্রে; ৬ মাসের মধ্যে ব্যবহার করুন।",
+    "buying_tips": "অল্প পরিমাণে কিনুন।",
+    "common_mistakes": [
+      "বেশি দিলে খাবার তেতো ও ঝাঁঝালো হয়।"
+    ],
+    "has_photos": true,
+    "used_in": []
+  },
+  "clove": {
+    "id": "clove",
+    "name_bn": "লবঙ্গ",
+    "name_en": "Clove",
+    "category": "গরম মসলা",
+    "form": "আস্ত কুঁড়ি",
+    "related": [
+      "garam_masala"
+    ],
+    "part_of": [
+      "garam_masala"
+    ],
+    "match": [
+      "লবঙ্গ"
+    ],
+    "reviewed": false,
+    "aliases": [],
+    "description": "ছোট পেরেকের মতো আকারের গাঢ় বাদামি শুকনো ফুলের কুঁড়ি; মাথায় গোল কুঁড়ি ও চারটি ছোট পাপড়ি।",
+    "taste": "তীব্র ঝাঁঝালো সুগন্ধ, জিভে হালকা অবশ ভাব।",
+    "uses": [
+      "পোলাও, বিরিয়ানি ও মাংসে আস্ত।",
+      "গরম মসলা গুঁড়ায়।"
+    ],
+    "how_much": "৪ জনের রান্নায় ২–৪টি।",
+    "substitutes": [
+      "অল্প গরম মসলা গুঁড়া।"
+    ],
+    "storage": "বায়ুরোধী পাত্রে এক বছরের বেশি।",
+    "buying_tips": "নখ দিয়ে চাপ দিলে তেল বের হলে টাটকা।",
+    "common_mistakes": [
+      "বেশি দিলে অন্য সব স্বাদ ঢেকে যায় ও তেতো লাগে।"
+    ],
+    "has_photos": true,
+    "used_in": [
+      "beef_tehari",
+      "chicken_rezala",
+      "chola_bhuna",
+      "gorur_kalia",
+      "gorur_mangsho_bhuna",
+      "kabab",
+      "kala_bhuna",
+      "khasir_rezala",
+      "kolija_bhuna",
+      "kosha_mangsho",
+      "muri_ghonto",
+      "mutton_leg_roast",
+      "rui_kalia",
+      "somucha",
+      "tikka"
+    ]
+  },
+  "coriander_powder": {
+    "id": "coriander_powder",
+    "name_bn": "ধনে গুঁড়া",
+    "name_en": "Coriander Powder",
+    "category": "গুঁড়া মসলা",
+    "form": "গুঁড়া",
+    "related": [
+      "coriander_seed"
+    ],
+    "match": [
+      "ধনিয়া গুঁড়া",
+      "ধনে গুঁড়া"
+    ],
+    "reviewed": false,
+    "aliases": [],
+    "part_of": [],
+    "description": "হালকা বাদামি-সবুজাভ রঙের মোটা দানাদার গুঁড়া।",
+    "taste": "হালকা মিষ্টি, লেবুর মতো সুগন্ধ; ঝোল ঘন করতে সাহায্য করে।",
+    "uses": [
+      "মাংস, মাছ ও সবজির তরকারিতে হলুদ-মরিচ-জিরার সাথে কষাতে।"
+    ],
+    "how_much": "৪ জনের তরকারিতে ১ চা চামচ।",
+    "substitutes": [
+      "ধনে দানা ভেজে গুঁড়া করে নিন।"
+    ],
+    "storage": "বায়ুরোধী পাত্রে; ৩–৪ মাসে সুবাস কমে যায়।",
+    "buying_tips": "গন্ধহীন ও ধূসর হলে পুরানো।",
+    "common_mistakes": [
+      "গুঁড়া মসলা সরাসরি গরম তেলে দিলে পুড়ে যায়; একটু পানি দিয়ে গুলে কষান।"
+    ],
+    "has_photos": true,
+    "used_in": [
+      "chola_bhuna",
+      "dim_curry",
+      "gorur_kalia",
+      "gorur_mangsho_bhuna",
+      "kala_bhuna",
+      "murgir_jhol",
+      "nehari",
+      "rui_kalia"
+    ]
+  },
+  "coriander_seed": {
+    "id": "coriander_seed",
+    "name_bn": "ধনে দানা",
+    "name_en": "Coriander Seed",
+    "category": "মসলা",
+    "form": "আস্ত দানা",
+    "related": [
+      "coriander_powder"
+    ],
+    "match": [
+      "ধনিয়া দানা",
+      "ধনে দানা",
+      "ধনিয়া"
+    ],
+    "reviewed": false,
+    "aliases": [],
+    "part_of": [],
+    "description": "ছোট গোল, হালকা বাদামি-হলদে দানা; গায়ে সরু লম্বা দাগ থাকে, চাপ দিলে দুই ভাগ হয়।",
+    "taste": "হালকা মিষ্টি, লেবুর মতো সুগন্ধ।",
+    "uses": [
+      "ভেজে গুঁড়া করে ধনে গুঁড়া বা ভাজা মসলা বানাতে।",
+      "আচার ও কিছু মাংসের রান্নায় আস্ত।"
+    ],
+    "how_much": "ভাজা মসলায় ১–২ টেবিল চামচ।",
+    "substitutes": [
+      "ধনে গুঁড়া।"
+    ],
+    "storage": "বায়ুরোধী পাত্রে এক বছর।",
+    "buying_tips": "গোল, পরিষ্কার ও সুগন্ধি দানা নিন।",
+    "common_mistakes": [
+      "কাঁচা দানা গুঁড়া করলে ভাজা মসলার সুবাস আসে না; আগে শুকনো খোলায় ভাজুন।"
+    ],
+    "has_photos": true,
+    "used_in": [
+      "chotpoti"
+    ]
+  },
+  "cumin": {
+    "id": "cumin",
+    "name_bn": "জিরা",
+    "name_en": "Cumin",
+    "category": "মসলা",
+    "form": "আস্ত দানা",
+    "related": [
+      "cumin_powder",
+      "shahi_jeera"
+    ],
+    "part_of": [
+      "panch_phoron"
+    ],
+    "match": [
+      "জিরা"
+    ],
+    "reviewed": false,
+    "aliases": [],
+    "description": "লম্বাটে, সরু, খাঁজকাটা বাদামি দানা। প্রায় ৪–৫ মিলিমিটার লম্বা, এক মাথায় ছোট লেজ থাকে।",
+    "taste": "উষ্ণ, মাটির মতো সুগন্ধ; ভাজলে বাদামের মতো গন্ধ আসে।",
+    "uses": [
+      "ডাল, ভাজি ও পোলাওয়ে ফোড়ন দিতে।",
+      "শুকনো খোলায় ভেজে গুঁড়া করে ভাজা জিরা গুঁড়া বানানো হয়।",
+      "পাঁচফোড়নের একটি উপাদান।"
+    ],
+    "how_much": "ফোড়নে ½ চা চামচ।",
+    "substitutes": [
+      "জিরা গুঁড়া: শেষে ¼ চা চামচ দিন, তবে ফোড়নের স্বাদ আসবে না।"
+    ],
+    "storage": "বায়ুরোধী পাত্রে এক বছর পর্যন্ত ভালো থাকে।",
+    "buying_tips": "দানা পরিষ্কার, সমান রঙের ও সুগন্ধি হলে ভালো; ধুলা বা কাঠি বেশি থাকলে নেবেন না।",
+    "common_mistakes": [
+      "তেল বেশি গরম হলে জিরা মুহূর্তে পুড়ে কালো ও তেতো হয়।"
+    ],
+    "has_photos": true,
+    "used_in": [
+      "alur_chop",
+      "chingri_bhuna",
+      "chingri_dopeyaja",
+      "chola_bhuna",
+      "chotpoti",
+      "dalpuri",
+      "dim_curry",
+      "fuchka",
+      "gorur_kalia",
+      "gorur_mangsho_bhuna",
+      "kabab",
+      "kala_bhuna",
+      "khichuri",
+      "koi_jhol",
+      "kolija_bhuna",
+      "kosha_mangsho",
+      "labra",
+      "lau_chingri",
+      "mochar_ghonto",
+      "mug_dal",
+      "murgir_jhol",
+      "muri_ghonto",
+      "nehari",
+      "panchmishali_dal",
+      "pui_shak_chorchori",
+      "rui_jhol",
+      "rui_kalia",
+      "singara",
+      "tikka"
+    ]
+  },
+  "cumin_powder": {
+    "id": "cumin_powder",
+    "name_bn": "জিরা গুঁড়া",
+    "name_en": "Cumin Powder",
+    "category": "গুঁড়া মসলা",
+    "form": "গুঁড়া",
+    "related": [
+      "cumin"
+    ],
+    "match": [
+      "জিরা গুঁড়া",
+      "জিরা বাটা"
+    ],
+    "reviewed": false,
+    "aliases": [],
+    "part_of": [],
+    "description": "হালকা থেকে মাঝারি বাদামি রঙের গুঁড়া। ভাজা জিরার গুঁড়া একটু গাঢ় হয়।",
+    "taste": "উষ্ণ, মাটির মতো ও সুগন্ধি।",
+    "uses": [
+      "মাংস ও মাছের ঝোলে অন্য গুঁড়া মসলার সাথে কষাতে।",
+      "ভাজা জিরা গুঁড়া চটপটি, ভর্তা ও আলুর চপে উপরে ছড়াতে।"
+    ],
+    "how_much": "৪ জনের তরকারিতে ½–১ চা চামচ।",
+    "substitutes": [
+      "আস্ত জিরা শুকনো খোলায় ভেজে গুঁড়া করে নিন।"
+    ],
+    "storage": "বায়ুরোধী পাত্রে রাখুন; গুঁড়া ৩–৪ মাসে সুবাস হারায়।",
+    "buying_tips": "অল্প পরিমাণে কিনুন বা নিজে গুঁড়া করুন।",
+    "common_mistakes": [
+      "কাঁচা জিরা গুঁড়া শেষে দিলে কাঁচা গন্ধ থাকে; শেষে দিলে ভাজা জিরা গুঁড়া দিন।"
+    ],
+    "has_photos": true,
+    "used_in": [
+      "alur_chop",
+      "chingri_bhuna",
+      "chingri_dopeyaja",
+      "chola_bhuna",
+      "dalpuri",
+      "dim_curry",
+      "kabab",
+      "kala_bhuna",
+      "khichuri",
+      "koi_jhol",
+      "kolija_bhuna",
+      "kosha_mangsho",
+      "labra",
+      "mochar_ghonto",
+      "mug_dal",
+      "muri_ghonto",
+      "nehari",
+      "rui_jhol",
+      "singara",
+      "tikka"
+    ]
+  },
+  "curry_leaf_powder": {
+    "id": "curry_leaf_powder",
+    "name_bn": "কারিপাতা গুঁড়া",
+    "name_en": "Curry Leaf Powder",
+    "category": "গুঁড়া মসলা",
+    "form": "গুঁড়া",
+    "related": [],
+    "match": [
+      "কারিপাতা"
+    ],
+    "reviewed": false,
+    "aliases": [],
+    "part_of": [],
+    "description": "গাঢ় সবুজ থেকে জলপাই-সবুজ রঙের গুঁড়া; শুকনো কারিপাতা গুঁড়া করে তৈরি।",
+    "taste": "হালকা লেবুর মতো, বাদামি-ঝাঁঝালো সুগন্ধ।",
+    "uses": [
+      "ডাল, সবজি ও মাছের তরকারিতে শেষে।",
+      "ভাতের সাথে মেশানো মসলা পাউডার হিসেবে।"
+    ],
+    "how_much": "৪ জনের রান্নায় ½–১ চা চামচ।",
+    "substitutes": [
+      "তাজা কারিপাতা: ১ চা চামচ গুঁড়ার বদলে ৮–১০টি পাতা।"
+    ],
+    "storage": "বায়ুরোধী পাত্রে আলো থেকে দূরে; রং ধূসর হলে সুবাস কমে গেছে।",
+    "buying_tips": "উজ্জ্বল সবুজ গুঁড়া নিন।",
+    "common_mistakes": [
+      "অনেকক্ষণ রান্না করলে সুবাস চলে যায়; শেষে দিন।"
+    ],
+    "has_photos": true,
+    "used_in": []
+  },
+  "dried_red_chili": {
+    "id": "dried_red_chili",
+    "name_bn": "শুকনা লাল মরিচ",
+    "name_en": "Dried Red Chili",
+    "category": "মসলা",
+    "form": "আস্ত শুকনো",
+    "related": [
+      "red_chili_powder",
+      "chili_flakes"
+    ],
+    "match": [
+      "শুকনো মরিচ",
+      "শুকনা মরিচ"
+    ],
+    "reviewed": false,
+    "aliases": [],
+    "part_of": [],
+    "description": "লাল থেকে গাঢ় লাল, কুঁচকানো, শুকনো আস্ত মরিচ; ভেতরে হালকা হলুদ বীজ।",
+    "taste": "ঝাল ও ধোঁয়াটে; ভাজলে সুবাস বাড়ে।",
+    "uses": [
+      "ডাল, শাক ও ভাজির ফোড়নে।",
+      "ভেজে ভর্তায় ও ভাজা মসলায়।"
+    ],
+    "how_much": "ফোড়নে ১–২টি; শুঁটকি ভর্তায় ৮–১০টি।",
+    "substitutes": [
+      "লাল মরিচ গুঁড়া বা মরিচ ভাঙা।"
+    ],
+    "storage": "বায়ুরোধী পাত্রে ৬–১২ মাস।",
+    "buying_tips": "উজ্জ্বল লাল ও শুকনো মরিচ নিন; ছত্রাক বা কালো দাগ থাকলে নেবেন না।",
+    "common_mistakes": [
+      "ফোড়নে মরিচ পুড়ে কালো হলে ধোঁয়া ও তেতো স্বাদ আসে।"
+    ],
+    "has_photos": true,
+    "used_in": [
+      "chotpoti",
+      "dal",
+      "dal_bhorta",
+      "fuchka",
+      "kala_bhuna",
+      "labra",
+      "lal_shak_bhaji",
+      "panchmishali_dal",
+      "shami_kabab",
+      "shutki_bhorta"
+    ]
+  },
+  "dry_ginger": {
+    "id": "dry_ginger",
+    "name_bn": "শুকনা আদা (শুঁঠ)",
+    "name_en": "Dry Ginger",
+    "category": "মসলা",
+    "form": "শুকনো মূল",
+    "related": [
+      "ginger"
+    ],
+    "match": [
+      "শুঁঠ",
+      "শুকনো আদা"
+    ],
+    "reviewed": false,
+    "aliases": [],
+    "part_of": [],
+    "description": "শুকানো আদার শক্ত, কুঁচকানো, হালকা বাদামি-সাদাটে টুকরা।",
+    "taste": "কাঁচা আদার চেয়ে বেশি ঝাঁঝালো ও উষ্ণ।",
+    "uses": [
+      "গুঁড়া করে চা, পিঠা ও মিষ্টিতে।",
+      "কিছু মসলার মিশ্রণে।"
+    ],
+    "how_much": "গুঁড়া ¼ চা চামচ।",
+    "substitutes": [
+      "কাঁচা আদা বাটা: ¼ চা চামচ গুঁড়ার বদলে ১ চা চামচ বাটা।"
+    ],
+    "storage": "বায়ুরোধী পাত্রে এক বছর।",
+    "buying_tips": "পোকা ধরা বা গুঁড়া হয়ে যাওয়া টুকরা এড়িয়ে চলুন।",
+    "common_mistakes": [
+      "কাঁচা আদার সমান পরিমাণে দিলে খুব ঝাঁঝালো হয়।"
+    ],
+    "has_photos": true,
+    "used_in": []
+  },
+  "fennel_seed": {
+    "id": "fennel_seed",
+    "name_bn": "মৌরি",
+    "name_en": "Fennel Seed",
+    "category": "মসলা",
+    "form": "আস্ত দানা",
+    "related": [
+      "panch_phoron"
+    ],
+    "part_of": [
+      "panch_phoron"
+    ],
+    "match": [
+      "মৌরি"
+    ],
+    "reviewed": false,
+    "aliases": [],
+    "description": "জিরার মতো লম্বাটে, কিন্তু বড় ও মোটা, সবুজাভ-হলদে দানা।",
+    "taste": "মিষ্টি, মৌরির নিজস্ব ঠান্ডা সুগন্ধ।",
+    "uses": [
+      "পাঁচফোড়নের একটি উপাদান।",
+      "টক ও মিষ্টি চাটনিতে।",
+      "খাওয়ার পর মুখশুদ্ধি হিসেবে।"
+    ],
+    "how_much": "ফোড়নে ¼–½ চা চামচ।",
+    "substitutes": [
+      "পাঁচফোড়ন দিলে কাছাকাছি সুবাস আসে।"
+    ],
+    "storage": "বায়ুরোধী পাত্রে এক বছর।",
+    "buying_tips": "সবুজাভ রঙের দানা বেশি সুগন্ধি; ফ্যাকাশে হলে পুরানো।",
+    "common_mistakes": [
+      "জিরার সাথে গুলিয়ে ফেলা; মৌরি বড়, সবুজাভ ও মিষ্টি গন্ধের।"
+    ],
+    "has_photos": true,
+    "used_in": [
+      "labra",
+      "pui_shak_chorchori",
+      "rui_jhol",
+      "singara"
+    ]
+  },
+  "fenugreek_seed": {
+    "id": "fenugreek_seed",
+    "name_bn": "মেথি দানা",
+    "name_en": "Fenugreek Seed",
+    "category": "মসলা",
+    "form": "আস্ত দানা",
+    "related": [
+      "panch_phoron"
+    ],
+    "part_of": [
+      "panch_phoron"
+    ],
+    "match": [
+      "মেথি"
+    ],
+    "reviewed": false,
+    "aliases": [],
+    "description": "ছোট, শক্ত, চারকোনা ধরনের হলদে-বাদামি দানা।",
+    "taste": "তেতো; ভাজলে ম্যাপল বা পোড়া চিনির মতো সুবাস।",
+    "uses": [
+      "পাঁচফোড়নের একটি উপাদান।",
+      "আচার ও কিছু ডাল-তরকারির ফোড়নে খুব অল্প।"
+    ],
+    "how_much": "ফোড়নে কয়েকটি দানা, ¼ চা চামচের বেশি নয়।",
+    "substitutes": [
+      "পাঁচফোড়ন।"
+    ],
+    "storage": "বায়ুরোধী পাত্রে এক বছর।",
+    "buying_tips": "দানা শুকনো ও একরঙা হলে ভালো।",
+    "common_mistakes": [
+      "বেশি দিলে বা পুড়ে গেলে পুরো রান্না তেতো হয়।"
+    ],
+    "has_photos": true,
+    "used_in": [
+      "labra",
+      "pui_shak_chorchori",
+      "rui_jhol",
+      "singara"
+    ]
+  },
+  "garam_masala": {
+    "id": "garam_masala",
+    "name_bn": "গরম মসলা",
+    "name_en": "Garam Masala",
+    "category": "মিশ্র মসলা",
+    "form": "আস্ত বা গুঁড়া মিশ্রণ",
+    "related": [
+      "green_cardamom",
+      "cinnamon",
+      "clove",
+      "black_pepper",
+      "bay_leaf",
+      "black_cardamom"
+    ],
+    "match": [
+      "গরম মসলা"
+    ],
+    "reviewed": false,
+    "aliases": [],
+    "part_of": [],
+    "description": "এলাচ, দারুচিনি, লবঙ্গ ও গোলমরিচের মিশ্রণ; আস্ত অবস্থায় বা গাঢ় বাদামি গুঁড়া হিসেবে পাওয়া যায়। কেউ তেজপাতা, জয়ফল ও জয়ত্রীও মেশান।",
+    "taste": "উষ্ণ, মিষ্টি ও তীব্র সুগন্ধ।",
+    "uses": [
+      "আস্ত গরম মসলা: পোলাও, বিরিয়ানি ও মাংসের শুরুর ফোড়নে।",
+      "গুঁড়া: মাংস, ডাল ও তরকারির শেষে সুবাসের জন্য।"
+    ],
+    "how_much": "৪ জনের রান্নায় ½ চা চামচ গুঁড়া।",
+    "substitutes": [
+      "ঘরে তৈরি: ১০টি এলাচ, ২ ইঞ্চি দারুচিনি, ১০টি লবঙ্গ ও ১ চা চামচ গোলমরিচ শুকনো খোলায় হালকা ভেজে গুঁড়া করুন।"
+    ],
+    "storage": "বায়ুরোধী পাত্রে; গুঁড়া ২–৩ মাসের মধ্যে ব্যবহার করুন।",
+    "buying_tips": "ঘরে অল্প করে বানালে সুবাস সবচেয়ে ভালো।",
+    "common_mistakes": [
+      "গুঁড়া রান্নার শুরুতে দিলে সুবাস চলে যায়; শেষে দিন।"
+    ],
+    "has_photos": true,
+    "used_in": [
+      "beef_tehari",
+      "chicken_rezala",
+      "chola_bhuna",
+      "gorur_kalia",
+      "gorur_mangsho_bhuna",
+      "kabab",
+      "kala_bhuna",
+      "khasir_rezala",
+      "kolija_bhuna",
+      "kosha_mangsho",
+      "muri_ghonto",
+      "mutton_leg_roast",
+      "rui_kalia",
+      "somucha",
+      "tikka"
+    ]
+  },
+  "garlic": {
+    "id": "garlic",
+    "name_bn": "রসুন",
+    "name_en": "Garlic",
+    "category": "কাঁচা মসলা",
+    "form": "কোয়া",
+    "related": [
+      "ginger"
+    ],
+    "match": [
+      "রসুন"
+    ],
+    "reviewed": false,
+    "aliases": [],
+    "part_of": [],
+    "description": "সাদা বা হালকা বেগুনি পাতলা খোসায় ঢাকা গোল কন্দ; ভেতরে কয়েকটি কোয়া। দেশি রসুনের কোয়া ছোট, চীনা রসুনের কোয়া বড়।",
+    "taste": "কাঁচা অবস্থায় তীব্র ঝাঁঝ; ভাজলে মিষ্টি ও সুগন্ধি।",
+    "uses": [
+      "আদা-রসুন বাটা হিসেবে মাংস ও মাছে।",
+      "শাক ভাজি ও ডালের ফোড়নে কুচি করে।",
+      "ভর্তায় পুড়িয়ে বা কাঁচা।"
+    ],
+    "how_much": "৪ জনের মাংসে ১–২ চা চামচ বাটা; শাকে ৩–৪ কোয়া।",
+    "substitutes": [
+      "রসুন গুঁড়া অল্প; সুবাস কম হবে।"
+    ],
+    "storage": "শুকনো বাতাস চলাচল করে এমন জায়গায়, ফ্রিজে নয়।",
+    "buying_tips": "শক্ত, ভারী কন্দ নিন; অঙ্কুর বা নরম কোয়া থাকলে নেবেন না।",
+    "common_mistakes": [
+      "রসুন পুড়ে গেলে তেতো হয়; হালকা সোনালি হলেই পরের উপকরণ দিন।"
+    ],
+    "has_photos": true,
+    "used_in": [
+      "beef_tehari",
+      "begun_bhorta",
+      "biriyani",
+      "chicken_rezala",
+      "chicken_roast",
+      "chingri_bhuna",
+      "chingri_dopeyaja",
+      "chola_bhuna",
+      "dal",
+      "dal_bhorta",
+      "dim_curry",
+      "gorur_kalia",
+      "gorur_mangsho_bhuna",
+      "haleem",
+      "kabab",
+      "kala_bhuna",
+      "khasir_rezala",
+      "khichuri",
+      "koi_jhol",
+      "kolija_bhuna",
+      "kosha_mangsho",
+      "lal_shak_bhaji",
+      "loitta_fry",
+      "morog_polao",
+      "murgir_jhol",
+      "mutton_leg_roast",
+      "nehari",
+      "panchmishali_dal",
+      "rui_kalia",
+      "rupchanda_fry",
+      "shami_kabab",
+      "shutki_bhorta",
+      "shutki_bhuna",
+      "somucha",
+      "tengra_jhol",
+      "tikka",
+      "tomato_bhorta"
+    ]
+  },
+  "ginger": {
+    "id": "ginger",
+    "name_bn": "আদা",
+    "name_en": "Ginger",
+    "category": "কাঁচা মসলা",
+    "form": "কাঁচা মূল",
+    "related": [
+      "dry_ginger"
+    ],
+    "match": [
+      "আদা"
+    ],
+    "reviewed": false,
+    "aliases": [],
+    "part_of": [],
+    "description": "গাঁটওয়ালা, আঙুলের মতো শাখাযুক্ত মূল; বাইরে পাতলা হালকা বাদামি খোসা, ভেতরে ফ্যাকাশে হলুদ আঁশযুক্ত।",
+    "taste": "ঝাঁঝালো, উষ্ণ ও সতেজ।",
+    "uses": [
+      "আদা বাটা বা আদা-রসুন বাটা হিসেবে মাংস, মাছ ও ডালে।",
+      "কুচি করে ভাজি ও স্যুপে।",
+      "চায়ে থেঁতো করে।"
+    ],
+    "how_much": "৪ জনের মাংসে ১–২ চা চামচ আদা বাটা।",
+    "substitutes": [
+      "শুকনো আদা গুঁড়া: ১ চা চামচ বাটার বদলে ¼ চা চামচ।"
+    ],
+    "storage": "খোসা সহ ফ্রিজে ২–৩ সপ্তাহ; বাটা ফ্রিজে এক সপ্তাহ বা ফ্রিজারে বরফের ট্রেতে।",
+    "buying_tips": "শক্ত, মসৃণ খোসার আদা নিন; কুঁচকানো বা নরম হলে পুরানো।",
+    "common_mistakes": [
+      "আদা বাটা কাঁচা অবস্থায় না কষালে তরকারিতে কাঁচা ঝাঁঝ থাকে।"
+    ],
+    "has_photos": true,
+    "used_in": [
+      "alur_chop",
+      "beef_tehari",
+      "biriyani",
+      "cha",
+      "chicken_rezala",
+      "chicken_roast",
+      "chingri_bhuna",
+      "chingri_dopeyaja",
+      "chingri_malaikari",
+      "chola_bhuna",
+      "dim_curry",
+      "gorur_kalia",
+      "gorur_mangsho_bhuna",
+      "haleem",
+      "kabab",
+      "kala_bhuna",
+      "khasir_rezala",
+      "khichuri",
+      "koi_jhol",
+      "kolija_bhuna",
+      "kosha_mangsho",
+      "labra",
+      "lau_chingri",
+      "loitta_fry",
+      "mochar_ghonto",
+      "morog_polao",
+      "mug_dal",
+      "murgir_jhol",
+      "muri_ghonto",
+      "mutton_leg_roast",
+      "nehari",
+      "peyaju",
+      "rui_jhol",
+      "rui_kalia",
+      "rupchanda_fry",
+      "sada_polao",
+      "shami_kabab",
+      "shutki_bhuna",
+      "singara",
+      "somucha",
+      "tikka"
+    ]
+  },
+  "green_cardamom": {
+    "id": "green_cardamom",
+    "name_bn": "সবুজ এলাচ",
+    "name_en": "Green Cardamom",
+    "category": "গরম মসলা",
+    "form": "আস্ত শুঁটি",
+    "related": [
+      "black_cardamom",
+      "yellow_cardamom",
+      "garam_masala"
+    ],
+    "part_of": [
+      "garam_masala"
+    ],
+    "match": [
+      "এলাচ"
+    ],
+    "reviewed": false,
+    "aliases": [],
+    "description": "ছোট, ডিম্বাকার, তিনকোনা সবুজ শুঁটি; ভেতরে কালো-বাদামি আঠালো ছোট বীজ।",
+    "taste": "মিষ্টি, তীব্র ও সতেজ সুগন্ধ।",
+    "uses": [
+      "পোলাও, বিরিয়ানি, কোরমা ও রেজালায় আস্ত।",
+      "পায়েস, সেমাই, হালুয়া ও চায়ে।",
+      "গরম মসলার একটি উপাদান।"
+    ],
+    "how_much": "৪ জনের রান্নায় ২–৪টি।",
+    "substitutes": [
+      "এলাচ গুঁড়া: ৩টি এলাচের বদলে ¼ চা চামচ।"
+    ],
+    "storage": "আস্ত শুঁটি বায়ুরোধী পাত্রে এক বছর।",
+    "buying_tips": "উজ্জ্বল সবুজ, পুরু ও ভরাট শুঁটি নিন; ফ্যাকাশে বা ফাঁপা হলে সুবাস কম।",
+    "common_mistakes": [
+      "মিষ্টিতে আস্ত না থেঁতো করে দিলে সুবাস কম আসে; হালকা থেঁতো করে দিন।"
+    ],
+    "has_photos": true,
+    "used_in": [
+      "beef_tehari",
+      "biriyani",
+      "cha",
+      "chicken_rezala",
+      "chicken_roast",
+      "chingri_malaikari",
+      "chola_bhuna",
+      "chomchom",
+      "gorur_kalia",
+      "gorur_mangsho_bhuna",
+      "halua",
+      "kabab",
+      "kacha_golla",
+      "kala_bhuna",
+      "kalojam",
+      "khasir_rezala",
+      "khichuri",
+      "kolija_bhuna",
+      "kosha_mangsho",
+      "morog_polao",
+      "muri_ghonto",
+      "mutton_leg_roast",
+      "payesh",
+      "puli_pitha",
+      "roshgolla",
+      "roshmalai",
+      "rui_kalia",
+      "sada_polao",
+      "shami_kabab",
+      "shemai",
+      "somucha",
+      "sondesh",
+      "tikka"
+    ]
+  },
+  "jhal_boch": {
+    "id": "jhal_boch",
+    "name_bn": "ঝাল বচ",
+    "name_en": "Jhal Boch",
+    "category": "ভেষজ",
+    "form": "শুকনো মূল",
+    "related": [],
+    "match": [
+      "বচ"
+    ],
+    "reviewed": false,
+    "check": "Unclear identity (বচ is usually sweet flag, Acorus calamus). Verify with photos/seller; not a common cooking spice.",
+    "aliases": [],
+    "part_of": [],
+    "description": "শুকনো, শক্ত, গাঁটওয়ালা মূলের বাদামি টুকরা; ভাঙলে ভেতরটা হালকা রঙের।",
+    "taste": "তীব্র ঝাঁঝালো ও তেতো সুগন্ধ।",
+    "uses": [
+      "সাধারণ রান্নায় প্রচলিত নয়; ঘরোয়া ভেষজ হিসেবে বেশি পরিচিত।"
+    ],
+    "how_much": "রান্নায় ব্যবহারের নির্দিষ্ট মাপ নেই।",
+    "substitutes": [
+      "রান্নার প্রয়োজনে এর বদলে আদা বা শুকনো আদা ব্যবহার করুন।"
+    ],
+    "storage": "বায়ুরোধী পাত্রে।",
+    "buying_tips": "ভেষজের দোকানে নাম নিশ্চিত হয়ে কিনুন।",
+    "common_mistakes": [
+      "পরিচয় নিশ্চিত না হয়ে খাবারে দেওয়া।"
+    ],
+    "has_photos": true,
+    "used_in": []
+  },
+  "licorice_powder": {
+    "id": "licorice_powder",
+    "name_bn": "যষ্টিমধু গুঁড়া",
+    "name_en": "Licorice Powder",
+    "category": "ভেষজ",
+    "form": "গুঁড়া",
+    "related": [
+      "licorice_root"
+    ],
+    "match": [
+      "যষ্টিমধু গুঁড়া"
+    ],
+    "reviewed": false,
+    "aliases": [],
+    "part_of": [],
+    "description": "হালকা হলদে-বাদামি রঙের আঁশযুক্ত গুঁড়া।",
+    "taste": "মিষ্টি, হালকা মৌরির মতো।",
+    "uses": [
+      "ভেষজ চা ও পানীয়তে।"
+    ],
+    "how_much": "এক কাপ পানীয়তে ¼ চা চামচ।",
+    "substitutes": [
+      "যষ্টিমধুর টুকরা পানিতে ফুটিয়ে নিন।"
+    ],
+    "storage": "বায়ুরোধী পাত্রে।",
+    "buying_tips": "অল্প পরিমাণে কিনুন।",
+    "common_mistakes": [
+      "নিয়মিত বেশি পরিমাণে খাওয়া ঠিক নয়; কোনো অসুখ থাকলে ডাক্তারের পরামর্শ নিন।"
+    ],
+    "has_photos": true,
+    "used_in": []
+  },
+  "licorice_root": {
+    "id": "licorice_root",
+    "name_bn": "যষ্টিমধু",
+    "name_en": "Licorice Root",
+    "category": "ভেষজ",
+    "form": "শুকনো মূল",
+    "related": [
+      "licorice_powder"
+    ],
+    "match": [
+      "যষ্টিমধু"
+    ],
+    "reviewed": false,
+    "aliases": [],
+    "part_of": [],
+    "description": "শুকনো, শক্ত, আঁশযুক্ত লম্বা কাঠির মতো মূল; বাইরে বাদামি খোসা, ভেতরে হলদে।",
+    "taste": "প্রাকৃতিকভাবে খুব মিষ্টি, হালকা মৌরির মতো।",
+    "uses": [
+      "ভেষজ চা ও শরবতে।",
+      "রান্নায় খুব কম ব্যবহার হয়।"
+    ],
+    "how_much": "এক কাপ চায়ে ছোট ১ টুকরা।",
+    "substitutes": [
+      "মৌরি; মিষ্টতা কম হবে।"
+    ],
+    "storage": "বায়ুরোধী পাত্রে এক বছর।",
+    "buying_tips": "ভেষজ বা মসলার দোকানে পাওয়া যায়।",
+    "common_mistakes": [
+      "নিয়মিত বেশি পরিমাণে খাওয়া ঠিক নয়; কোনো অসুখ থাকলে ডাক্তারের পরামর্শ নিন।"
+    ],
+    "has_photos": true,
+    "used_in": []
+  },
+  "long_pepper": {
+    "id": "long_pepper",
+    "name_bn": "পিপুল (লম্বা মরিচ)",
+    "name_en": "Long Pepper",
+    "category": "মসলা",
+    "form": "আস্ত শুকনো",
+    "related": [
+      "black_pepper"
+    ],
+    "match": [
+      "পিপুল"
+    ],
+    "reviewed": false,
+    "check": "labels.json calls it লম্বা গোল মরিচ; common BD name is পিপুল.",
+    "aliases": [],
+    "part_of": [],
+    "description": "১–৩ সেন্টিমিটার লম্বা, সরু, কালচে-ধূসর শক্ত শুঁটি; গায়ে ছোট ছোট দানার মতো উঁচু দাগ।",
+    "taste": "গোলমরিচের মতো ঝাল, সাথে মিষ্টি সুগন্ধ।",
+    "uses": [
+      "কিছু মাংসের রান্না ও আচারে।",
+      "ভেষজ চা ও ঘরোয়া পাচনে।"
+    ],
+    "how_much": "৪ জনের রান্নায় ১–২টি।",
+    "substitutes": [
+      "কালো গোলমরিচ।"
+    ],
+    "storage": "বায়ুরোধী পাত্রে এক বছর।",
+    "buying_tips": "মসলা বা ভেষজের দোকানে পাওয়া যায়।",
+    "common_mistakes": [
+      "চুই ঝালের সাথে গুলিয়ে ফেলা; চুই ঝাল লতার কাণ্ড, পিপুল শুঁটি।"
+    ],
+    "has_photos": true,
+    "used_in": []
+  },
+  "mace": {
+    "id": "mace",
+    "name_bn": "জয়ত্রী",
+    "name_en": "Mace",
+    "category": "গরম মসলা",
+    "form": "শুকনো আবরণ",
+    "related": [
+      "nutmeg"
+    ],
+    "part_of": [
+      "garam_masala"
+    ],
+    "match": [
+      "জয়ত্রী",
+      "জৈত্রী"
+    ],
+    "reviewed": false,
+    "aliases": [],
+    "description": "জয়ফলের বীজকে ঘিরে থাকা জালের মতো আবরণ; শুকালে কমলা-লাল থেকে হলদে-কমলা চ্যাপ্টা ফিতার মতো টুকরা।",
+    "taste": "জয়ফলের মতো, কিন্তু আরো কোমল ও সূক্ষ্ম সুগন্ধ।",
+    "uses": [
+      "বিরিয়ানি, কাচ্চি, রেজালা ও কোরমায়।",
+      "জয়ফল-জয়ত্রী গুঁড়া হিসেবে শেষে ছিটিয়ে।"
+    ],
+    "how_much": "৪ জনের রান্নায় ছোট ১–২ টুকরা।",
+    "substitutes": [
+      "জয়ফল খুব অল্প পরিমাণে।"
+    ],
+    "storage": "বায়ুরোধী পাত্রে এক বছর।",
+    "buying_tips": "উজ্জ্বল কমলা রং ও তীব্র সুগন্ধ থাকলে টাটকা।",
+    "common_mistakes": [
+      "বেশি দিলে তেতো ও ওষুধের মতো স্বাদ আসে।"
+    ],
+    "has_photos": true,
+    "used_in": [
+      "beef_tehari",
+      "chicken_rezala",
+      "chola_bhuna",
+      "gorur_kalia",
+      "gorur_mangsho_bhuna",
+      "kabab",
+      "kala_bhuna",
+      "khasir_rezala",
+      "kolija_bhuna",
+      "kosha_mangsho",
+      "muri_ghonto",
+      "mutton_leg_roast",
+      "rui_kalia",
+      "somucha",
+      "tikka"
+    ]
+  },
+  "nigella_seed": {
+    "id": "nigella_seed",
+    "name_bn": "কালোজিরা",
+    "name_en": "Nigella Seed",
+    "category": "মসলা",
+    "form": "আস্ত দানা",
+    "related": [
+      "panch_phoron"
+    ],
+    "part_of": [
+      "panch_phoron"
+    ],
+    "match": [
+      "কালোজিরা",
+      "কালো জিরা"
+    ],
+    "reviewed": false,
+    "aliases": [],
+    "description": "খুব ছোট, তিনকোনা, কুচকুচে কালো দানা; তিলের চেয়েও ছোট ও কোণাকার।",
+    "taste": "হালকা পেঁয়াজের মতো গন্ধ, সামান্য তেতো ও ঝাঁঝালো।",
+    "uses": [
+      "কাঁচা মরিচ দিয়ে মাছের পাতলা ঝোলে (কালোজিরা-ফোড়ন) জনপ্রিয়।",
+      "বেগুনি, ডালপুরি ও নিমকির খামিরে।",
+      "পাঁচফোড়নের একটি উপাদান; ভর্তায় ভেজে ব্যবহার হয়।"
+    ],
+    "how_much": "ফোড়নে ¼–½ চা চামচ।",
+    "substitutes": [
+      "পাঁচফোড়ন দিলে কাছাকাছি স্বাদ আসে।"
+    ],
+    "storage": "বায়ুরোধী পাত্রে এক বছর।",
+    "buying_tips": "দানা কালো ও শুকনো হলে ভালো; বালু মেশানো থাকলে ধুয়ে শুকিয়ে নিন।",
+    "common_mistakes": [
+      "কালো তিলের সাথে গুলিয়ে ফেলা; তিল চ্যাপ্টা ও তেলতেলে, কালোজিরা কোণাকার।"
+    ],
+    "has_photos": true,
+    "used_in": [
+      "bakorkhani",
+      "ilish_jhol",
+      "labra",
+      "pabda_jhol",
+      "pui_shak_chorchori",
+      "rui_jhol",
+      "shorshe_ilish",
+      "singara"
+    ]
+  },
+  "nutmeg": {
+    "id": "nutmeg",
+    "name_bn": "জয়ফল",
+    "name_en": "Nutmeg",
+    "category": "গরম মসলা",
+    "form": "আস্ত বীজ",
+    "related": [
+      "mace",
+      "nutmeg_powder"
+    ],
+    "part_of": [
+      "garam_masala"
+    ],
+    "match": [
+      "জায়ফল",
+      "জয়ফল"
+    ],
+    "reviewed": false,
+    "aliases": [],
+    "description": "ডিম্বাকার, শক্ত, বাদামি বীজ; গায়ে জালের মতো সূক্ষ্ম রেখা।",
+    "taste": "মিষ্টি, উষ্ণ ও তীব্র সুগন্ধ।",
+    "uses": [
+      "বিরিয়ানি, কোরমা, রেজালা ও হালিম মসলায় গ্রেট করে।",
+      "মিষ্টি ও পায়েসে খুব অল্প।"
+    ],
+    "how_much": "৪ জনের রান্নায় এক চিমটি গ্রেট করা জয়ফল।",
+    "substitutes": [
+      "জয়ত্রী বা জয়ফল গুঁড়া।"
+    ],
+    "storage": "আস্ত জয়ফল বায়ুরোধী পাত্রে কয়েক বছর।",
+    "buying_tips": "ভারী, ফাটলহীন জয়ফল নিন।",
+    "common_mistakes": [
+      "বেশি দিলে খাবার তেতো হয়; খুব অল্প পরিমাণই যথেষ্ট।"
+    ],
+    "has_photos": true,
+    "used_in": [
+      "beef_tehari",
+      "chicken_rezala",
+      "chola_bhuna",
+      "gorur_kalia",
+      "gorur_mangsho_bhuna",
+      "kabab",
+      "kala_bhuna",
+      "khasir_rezala",
+      "kolija_bhuna",
+      "kosha_mangsho",
+      "muri_ghonto",
+      "mutton_leg_roast",
+      "rui_kalia",
+      "somucha",
+      "tikka"
+    ]
+  },
+  "nutmeg_powder": {
+    "id": "nutmeg_powder",
+    "name_bn": "জয়ফল গুঁড়া",
+    "name_en": "Nutmeg Powder",
+    "category": "গুঁড়া মসলা",
+    "form": "গুঁড়া",
+    "related": [
+      "nutmeg",
+      "mace"
+    ],
+    "match": [
+      "জয়ফল গুঁড়া",
+      "জায়ফল গুঁড়া"
+    ],
+    "reviewed": false,
+    "aliases": [],
+    "part_of": [],
+    "description": "হালকা বাদামি রঙের মিহি গুঁড়া।",
+    "taste": "মিষ্টি, উষ্ণ সুগন্ধ।",
+    "uses": [
+      "বিরিয়ানি, কোরমা ও রেজালার মসলায়।",
+      "কেক ও মিষ্টিতে।"
+    ],
+    "how_much": "৪ জনের রান্নায় এক চিমটি থেকে ¼ চা চামচ।",
+    "substitutes": [
+      "আস্ত জয়ফল গ্রেট করে নিন।"
+    ],
+    "storage": "গুঁড়া দ্রুত সুবাস হারায়; অল্প করে কিনুন।",
+    "buying_tips": "সম্ভব হলে আস্ত জয়ফল কিনুন।",
+    "common_mistakes": [
+      "বেশি দিলে তেতো স্বাদ আসে।"
+    ],
+    "has_photos": true,
+    "used_in": []
+  },
+  "panch_phoron": {
+    "id": "panch_phoron",
+    "name_bn": "পাঁচফোড়ন",
+    "name_en": "Panch Phoron (five-spice mix)",
+    "category": "মিশ্র মসলা",
+    "form": "আস্ত দানার মিশ্রণ",
+    "related": [
+      "cumin",
+      "nigella_seed",
+      "fenugreek_seed",
+      "fennel_seed",
+      "brown_mustard_seed",
+      "radhuni"
+    ],
+    "match": [
+      "পাঁচফোড়ন"
+    ],
+    "reviewed": false,
+    "aliases": [],
+    "part_of": [],
+    "description": "পাঁচ রকম আস্ত দানার মিশ্রণ: জিরা, কালোজিরা, মেথি, মৌরি ও সরিষা (কোথাও সরিষার বদলে রাঁধুনি)। কালো, বাদামি, সবুজাভ ও হলুদ দানা একসাথে দেখা যায়।",
+    "taste": "মিষ্টি, তেতো ও ঝাঁঝের মিশ্র সুগন্ধ।",
+    "uses": [
+      "লাবড়া, চচ্চড়ি, ডাল ও সবজির ফোড়নে।",
+      "টক ডাল ও চাটনিতে।"
+    ],
+    "how_much": "ফোড়নে ½ চা চামচ।",
+    "substitutes": [
+      "ঘরে সমান ভাগে পাঁচটি দানা মিশিয়ে নিন (মেথি একটু কম)।"
+    ],
+    "storage": "বায়ুরোধী পাত্রে এক বছর।",
+    "buying_tips": "সব দানা সমানভাবে আছে কিনা দেখুন।",
+    "common_mistakes": [
+      "গুঁড়া করে ব্যবহার করা; পাঁচফোড়ন সাধারণত আস্ত ফোড়ন দেওয়া হয়।",
+      "তেল বেশি গরম হলে মেথি পুড়ে তেতো হয়।"
+    ],
+    "has_photos": true,
+    "used_in": [
+      "labra",
+      "pui_shak_chorchori",
+      "rui_jhol",
+      "singara"
+    ]
+  },
+  "paprika": {
+    "id": "paprika",
+    "name_bn": "পাপরিকা",
+    "name_en": "Paprika",
+    "category": "গুঁড়া মসলা",
+    "form": "গুঁড়া",
+    "related": [
+      "red_chili_powder"
+    ],
+    "match": [
+      "পাপরিকা",
+      "কাশ্মীরি মরিচ"
+    ],
+    "reviewed": false,
+    "aliases": [],
+    "part_of": [],
+    "description": "উজ্জ্বল লাল রঙের মিহি গুঁড়া; মিষ্টি জাতের বড় মরিচ থেকে তৈরি।",
+    "taste": "ঝাল খুব কম, মিষ্টি ও কখনো ধোঁয়াটে।",
+    "uses": [
+      "ঝাল না বাড়িয়ে রং আনতে: তান্দুরি, টিক্কা, রোস্ট।"
+    ],
+    "how_much": "৪ জনের রান্নায় ১ চা চামচ।",
+    "substitutes": [
+      "কাশ্মীরি মরিচ গুঁড়া; বা অল্প লাল মরিচ গুঁড়া (ঝাল বাড়বে)।"
+    ],
+    "storage": "বায়ুরোধী পাত্রে আলো থেকে দূরে।",
+    "buying_tips": "মিষ্টি (sweet) ও ধোঁয়াটে (smoked) পাপরিকা আলাদা; রান্না অনুযায়ী বেছে নিন।",
+    "common_mistakes": [
+      "লাল মরিচ গুঁড়ার সমান ঝাল আশা করা।"
+    ],
+    "has_photos": true,
+    "used_in": [
+      "tikka"
+    ]
+  },
+  "pink_salt": {
+    "id": "pink_salt",
+    "name_bn": "লাল লবণ (বিট লবণ)",
+    "name_en": "Pink / Black Salt",
+    "category": "লবণ",
+    "form": "দানা বা গুঁড়া",
+    "related": [],
+    "match": [
+      "বিট লবণ",
+      "লাল লবণ",
+      "বিটলবণ"
+    ],
+    "reviewed": false,
+    "check": "Pink (Himalayan) salt and বিট লবণ (kala namak, sulphur smell) are different; verify photos.",
+    "aliases": [],
+    "part_of": [],
+    "description": "গোলাপি থেকে লালচে-বাদামি রঙের লবণের দানা বা গুঁড়া। বিট লবণ গুঁড়া করলে হালকা গোলাপি-ধূসর দেখায়।",
+    "taste": "লবণাক্ত; বিট লবণে ডিমের মতো গন্ধক গন্ধ থাকে।",
+    "uses": [
+      "চটপটি, ফুচকার টক, ঝালমুড়ি ও কাঁচা আমের ভর্তায়।",
+      "লেবু শরবত ও ফলের চাটে।"
+    ],
+    "how_much": "৪ জনের চটপটিতে ½ চা চামচ।",
+    "substitutes": [
+      "সাধারণ লবণ; গন্ধক গন্ধ আসবে না।"
+    ],
+    "storage": "বায়ুরোধী পাত্রে; আর্দ্রতা থেকে দূরে।",
+    "buying_tips": "টক-ঝাল খাবারের জন্য বিট লবণ, সাধারণ রান্নার জন্য গোলাপি লবণ নিন।",
+    "common_mistakes": [
+      "সাধারণ লবণের সমান পরিমাণে দিলে গন্ধ বেশি হয়।"
+    ],
+    "has_photos": true,
+    "used_in": [
+      "chotpoti",
+      "fuchka",
+      "jhalmuri"
+    ]
+  },
+  "poppy_seed": {
+    "id": "poppy_seed",
+    "name_bn": "পোস্তদানা",
+    "name_en": "Poppy Seed",
+    "category": "মসলা",
+    "form": "আস্ত দানা",
+    "related": [],
+    "match": [
+      "পোস্ত"
+    ],
+    "reviewed": false,
+    "aliases": [],
+    "part_of": [],
+    "description": "খুব ছোট, গোলাকার, ঘিয়া-সাদা দানা; দেখতে প্রায় বালুর কণার মতো।",
+    "taste": "হালকা বাদামের মতো, মিষ্টি ও কোমল।",
+    "uses": [
+      "বেটে আলু পোস্ত, পোস্ত বড়া ও মাছের রান্নায়।",
+      "কোরমা ও রেজালার ঝোল ঘন ও মোলায়েম করতে।"
+    ],
+    "how_much": "৪ জনের রান্নায় ২–৩ টেবিল চামচ বাটা।",
+    "substitutes": [
+      "কাজু বা তিল বাটা দিয়ে ঝোল ঘন করা যায়; স্বাদ আলাদা হবে।"
+    ],
+    "storage": "তেল থাকে তাই সহজে বাসি হয়; বায়ুরোধী পাত্রে ফ্রিজে রাখুন।",
+    "buying_tips": "দানা পরিষ্কার ও গন্ধে বাসি নয় এমন নিন। কিছু দেশে আমদানি সীমিত, তাই স্থানীয় নিয়ম দেখে কিনুন।",
+    "common_mistakes": [
+      "না ভিজিয়ে বাটলে মিহি হয় না; ৩০ মিনিট গরম পানিতে ভিজিয়ে নিন।"
+    ],
+    "has_photos": true,
+    "used_in": [
+      "chicken_rezala",
+      "chicken_roast",
+      "khasir_rezala"
+    ]
+  },
+  "radhuni": {
+    "id": "radhuni",
+    "name_bn": "রাঁধুনি",
+    "name_en": "Radhuni (wild celery seed)",
+    "category": "মসলা",
+    "form": "আস্ত দানা",
+    "related": [
+      "ajwain",
+      "panch_phoron"
+    ],
+    "part_of": [
+      "panch_phoron"
+    ],
+    "match": [
+      "রাঁধুনি",
+      "রাধুনি"
+    ],
+    "reviewed": false,
+    "aliases": [],
+    "description": "খুব ছোট, ধূসর-বাদামি, সরু দানা; দেখতে আজওয়াইনের কাছাকাছি কিন্তু আরো ছোট।",
+    "taste": "তীব্র, সেলারির মতো ঝাঁঝালো সুগন্ধ।",
+    "uses": [
+      "বাংলার কিছু অঞ্চলে পাঁচফোড়নে মেথির বদলে দেওয়া হয়।",
+      "শুক্তো, ডাল ও নিরামিষ তরকারির ফোড়নে।"
+    ],
+    "how_much": "ফোড়নে এক চিমটি থেকে ¼ চা চামচ।",
+    "substitutes": [
+      "আজওয়াইন খুব অল্প পরিমাণে; সুবাস কিছুটা আলাদা হবে।"
+    ],
+    "storage": "বায়ুরোধী পাত্রে এক বছর।",
+    "buying_tips": "সব দোকানে পাওয়া যায় না; মসলার পাইকারি দোকানে খুঁজুন।",
+    "common_mistakes": [
+      "বেশি দিলে অন্য সব স্বাদ ঢেকে যায়।"
+    ],
+    "has_photos": true,
+    "used_in": [
+      "labra",
+      "pui_shak_chorchori",
+      "rui_jhol",
+      "singara"
+    ]
+  },
+  "red_chili_powder": {
+    "id": "red_chili_powder",
+    "name_bn": "লাল মরিচ গুঁড়া",
+    "name_en": "Red Chili Powder",
+    "category": "গুঁড়া মসলা",
+    "form": "গুঁড়া",
+    "related": [
+      "dried_red_chili",
+      "paprika"
+    ],
+    "match": [
+      "মরিচ গুঁড়া"
+    ],
+    "reviewed": false,
+    "aliases": [],
+    "part_of": [],
+    "description": "লাল থেকে কমলা-লাল রঙের মিহি গুঁড়া; শুকনো মরিচ গুঁড়া করে তৈরি।",
+    "taste": "ঝাল; জাত অনুযায়ী ঝাল ও রং কম-বেশি হয়।",
+    "uses": [
+      "প্রায় সব তরকারি, ভুনা ও ঝোলে।",
+      "মাছ ভাজার মসলায়।"
+    ],
+    "how_much": "৪ জনের তরকারিতে ½–১ চা চামচ, ঝাল অনুযায়ী।",
+    "substitutes": [
+      "পাপরিকা দিলে রং আসে, ঝাল কম।",
+      "কাঁচা মরিচ বাটা।"
+    ],
+    "storage": "বায়ুরোধী পাত্রে আলো থেকে দূরে; ৬ মাসের মধ্যে ব্যবহার করুন।",
+    "buying_tips": "রং অস্বাভাবিক উজ্জ্বল হলে কৃত্রিম রং মেশানো থাকতে পারে।",
+    "common_mistakes": [
+      "শুকনো গরম তেলে সরাসরি দিলে পুড়ে কালো হয়।"
+    ],
+    "has_photos": true,
+    "used_in": [
+      "alur_chop",
+      "beef_tehari",
+      "beguni",
+      "biriyani",
+      "chingri_bhuna",
+      "chingri_malaikari",
+      "chola_bhuna",
+      "dim_curry",
+      "fuchka",
+      "gorur_kalia",
+      "gorur_mangsho_bhuna",
+      "haleem",
+      "ilish_bhaja",
+      "ilish_jhol",
+      "kabab",
+      "kala_bhuna",
+      "khichuri",
+      "kolija_bhuna",
+      "kosha_mangsho",
+      "labra",
+      "loitta_fry",
+      "muri_ghonto",
+      "mutton_leg_roast",
+      "nehari",
+      "pabda_jhol",
+      "rui_kalia",
+      "rupchanda_fry",
+      "shutki_bhuna",
+      "singara",
+      "somucha",
+      "tengra_jhol",
+      "tikka"
+    ]
+  },
+  "saffron": {
+    "id": "saffron",
+    "name_bn": "জাফরান",
+    "name_en": "Saffron",
+    "category": "মসলা",
+    "form": "শুকনো সুতা",
+    "related": [],
+    "match": [
+      "জাফরান"
+    ],
+    "reviewed": false,
+    "aliases": [],
+    "part_of": [],
+    "description": "সরু, গাঢ় লাল সুতার মতো শুকনো ফুলের গর্ভমুণ্ড; এক মাথা একটু চওড়া।",
+    "taste": "মধুর মতো মিষ্টি-তেতো সূক্ষ্ম সুগন্ধ, উজ্জ্বল সোনালি রং দেয়।",
+    "uses": [
+      "কাচ্চি বিরিয়ানি, জর্দা ও শাহী মিষ্টিতে।",
+      "রসমালাই, ফিরনি ও পায়েসে।"
+    ],
+    "how_much": "৪ জনের রান্নায় ১০–১৫টি সুতা, ২ টেবিল চামচ গরম দুধে ১৫ মিনিট ভিজিয়ে।",
+    "substitutes": [
+      "কোনো সঠিক বিকল্প নেই; শুধু রঙের জন্য খাবারের রং ব্যবহার করা যায়।"
+    ],
+    "storage": "বায়ুরোধী পাত্রে অন্ধকার জায়গায়।",
+    "buying_tips": "আসল জাফরান পানিতে দিলে ধীরে ধীরে সোনালি রং ছাড়ে, সুতা লাল থাকে; নকল সাথে সাথে রং ছেড়ে ফ্যাকাশে হয়।",
+    "common_mistakes": [
+      "সরাসরি রান্নায় দেওয়া; আগে গরম দুধ বা পানিতে ভিজিয়ে নিন।"
+    ],
+    "has_photos": true,
+    "used_in": [
+      "biriyani",
+      "roshmalai",
+      "sondesh"
+    ]
+  },
+  "shahi_jeera": {
+    "id": "shahi_jeera",
+    "name_bn": "শাহী জিরা",
+    "name_en": "Caraway / Shahi Jeera",
+    "category": "মসলা",
+    "form": "আস্ত দানা",
+    "related": [
+      "cumin"
+    ],
+    "match": [
+      "শাহী জিরা"
+    ],
+    "reviewed": false,
+    "check": "Caraway and shahi jeera (black cumin, Bunium) are different plants that look alike; label means shahi jeera in BD use.",
+    "aliases": [],
+    "part_of": [],
+    "description": "সাধারণ জিরার চেয়ে সরু, লম্বা, বাঁকা ও গাঢ় বাদামি-কালচে দানা।",
+    "taste": "জিরার চেয়ে মিষ্টি ও কোমল সুবাস।",
+    "uses": [
+      "বিরিয়ানি, পোলাও, কোরমা ও রেজালায় সুবাসের জন্য।",
+      "ঘিতে ফোড়ন হিসেবে।"
+    ],
+    "how_much": "৪ জনের পোলাও বা বিরিয়ানিতে ¼–½ চা চামচ।",
+    "substitutes": [
+      "সাধারণ জিরা কম পরিমাণে দেওয়া যায়, তবে সুবাস আলাদা হবে।"
+    ],
+    "storage": "বায়ুরোধী পাত্রে এক বছর।",
+    "buying_tips": "দানা সরু ও একরঙা হলে ভালো; দাম জিরার চেয়ে বেশি।",
+    "common_mistakes": [
+      "সাধারণ জিরার মতো বেশি দিলে সুবাস তীব্র হয়ে যায়।"
+    ],
+    "has_photos": true,
+    "used_in": []
+  },
+  "small_catechu": {
+    "id": "small_catechu",
+    "name_bn": "ছোট কাতিলা",
+    "name_en": "Small Katila (gum tragacanth)",
+    "category": "খাদ্য আঠা",
+    "form": "শুকনো আঠার টুকরা",
+    "related": [
+      "black_catechu"
+    ],
+    "match": [
+      "কাতিলা"
+    ],
+    "reviewed": false,
+    "check": "CONFLICT - কাতিলা is gum tragacanth; catechu is খয়ের. Check photos and rename class.",
+    "aliases": [],
+    "part_of": [],
+    "description": "ছোট, অসমান, সাদা থেকে হালকা হলদে স্বচ্ছাভ শক্ত টুকরা; দেখতে শুকনো আঠা বা স্ফটিকের মতো।",
+    "taste": "নিজস্ব স্বাদ প্রায় নেই।",
+    "uses": [
+      "রাতভর পানিতে ভিজালে ফুলে জেলির মতো হয়; শরবত, ফালুদা ও ঠান্ডা পানীয়তে দেওয়া হয়।"
+    ],
+    "how_much": "এক গ্লাস শরবতে ১ চা চামচ ভেজানো কাতিলা।",
+    "substitutes": [
+      "তোকমা দানা (বেসিল বীজ)।"
+    ],
+    "storage": "বায়ুরোধী পাত্রে কয়েক বছর।",
+    "buying_tips": "পরিষ্কার, হালকা রঙের টুকরা নিন।",
+    "common_mistakes": [
+      "না ভিজিয়ে সরাসরি দেওয়া; ৮–১০ ঘণ্টা ভেজাতে হয়।"
+    ],
+    "has_photos": true,
+    "used_in": []
+  },
+  "star_anise": {
+    "id": "star_anise",
+    "name_bn": "চক্র ফুল (স্টার এলাচ)",
+    "name_en": "Star Anise",
+    "category": "গরম মসলা",
+    "form": "আস্ত শুঁটি",
+    "related": [
+      "garam_masala"
+    ],
+    "match": [
+      "চক্র ফুল",
+      "স্টার এলাচ",
+      "স্টার অ্যানিস"
+    ],
+    "reviewed": false,
+    "check": "labels.json name স্টার এলাচ; চক্র ফুল / বাদিয়ান also common.",
+    "aliases": [],
+    "part_of": [],
+    "description": "তারার মতো আট কোণা লালচে-বাদামি শুঁটি; প্রতিটি কোণে একটি চকচকে বাদামি বীজ।",
+    "taste": "মৌরির মতো মিষ্টি, তীব্র সুগন্ধ।",
+    "uses": [
+      "বিরিয়ানি, পোলাও ও মাংসের ঝোলে আস্ত।",
+      "কিছু গরম মসলা মিশ্রণে।"
+    ],
+    "how_much": "৪ জনের রান্নায় ১টি।",
+    "substitutes": [
+      "মৌরি অল্প পরিমাণে।"
+    ],
+    "storage": "বায়ুরোধী পাত্রে এক বছর।",
+    "buying_tips": "অক্ষত তারা আকৃতির শুঁটি নিন।",
+    "common_mistakes": [
+      "বেশি দিলে মৌরির স্বাদ পুরো খাবারকে ঢেকে দেয়।"
+    ],
+    "has_photos": true,
+    "used_in": []
+  },
+  "turmeric": {
+    "id": "turmeric",
+    "name_bn": "হলুদ",
+    "name_en": "Turmeric",
+    "category": "মসলা",
+    "form": "কাঁচা মূল",
+    "related": [
+      "turmeric_powder"
+    ],
+    "match": [
+      "কাঁচা হলুদ",
+      "হলুদ বাটা"
+    ],
+    "reviewed": false,
+    "aliases": [],
+    "part_of": [],
+    "description": "আদার মতো গাঁটওয়ালা ছোট মূল। বাইরে হালকা বাদামি খোসা, ভেতরটা উজ্জ্বল কমলা-হলুদ। কাটলে হাতে ও কাপড়ে হলুদ দাগ লাগে।",
+    "taste": "মাটির মতো গন্ধ, হালকা তেতো ও ঝাঁঝালো।",
+    "uses": [
+      "বেটে মাছ ও মাংস মাখাতে ব্যবহার হয়।",
+      "তরকারি ও ডালে রং ও সুবাসের জন্য দেওয়া হয়।",
+      "গুঁড়ার চেয়ে কাঁচা হলুদে সুবাস তাজা থাকে।"
+    ],
+    "how_much": "৪ জনের তরকারিতে সাধারণত ১ ইঞ্চি কাঁচা হলুদ বাটা।",
+    "substitutes": [
+      "হলুদ গুঁড়া: ১ ইঞ্চি কাঁচা হলুদের বদলে ½ চা চামচ গুঁড়া।"
+    ],
+    "storage": "কাগজে মুড়ে ফ্রিজে ২–৩ সপ্তাহ ভালো থাকে।",
+    "buying_tips": "শক্ত, ভারী এবং খোসা না কুঁচকানো হলুদ কিনুন।",
+    "common_mistakes": [
+      "বেশি দিলে তরকারি তেতো হয়।"
+    ],
+    "has_photos": true,
+    "used_in": []
+  },
+  "turmeric_powder": {
+    "id": "turmeric_powder",
+    "name_bn": "হলুদ গুঁড়া",
+    "name_en": "Turmeric Powder",
+    "category": "গুঁড়া মসলা",
+    "form": "গুঁড়া",
+    "related": [
+      "turmeric"
+    ],
+    "match": [
+      "হলুদ"
+    ],
+    "reviewed": false,
+    "aliases": [],
+    "part_of": [],
+    "description": "উজ্জ্বল গাঢ় হলুদ রঙের মিহি গুঁড়া। শুকনো হলুদ মূল গুঁড়া করে তৈরি।",
+    "taste": "মাটির মতো গন্ধ, হালকা তেতো।",
+    "uses": [
+      "মাছ ভাজার আগে লবণের সাথে মাখানো হয়।",
+      "প্রায় সব তরকারি, ডাল ও ঝোলের মূল মসলা।",
+      "ভাজি ও ভর্তায় রং আনতে অল্প দেওয়া হয়।"
+    ],
+    "how_much": "৪ জনের তরকারিতে ½ চা চামচ; মাছ মাখাতে ¼–½ চা চামচ।",
+    "substitutes": [
+      "কাঁচা হলুদ বাটা: ½ চা চামচ গুঁড়ার বদলে ১ ইঞ্চি কাঁচা হলুদ।"
+    ],
+    "storage": "বায়ুরোধী পাত্রে আলো থেকে দূরে রাখুন; ৬–৮ মাসের মধ্যে ব্যবহার করুন।",
+    "buying_tips": "রং খুব কৃত্রিম উজ্জ্বল হলে ভেজাল থাকতে পারে; বিশ্বস্ত ব্র্যান্ড বা নিজে ভাঙানো হলুদ নিন।",
+    "common_mistakes": [
+      "গরম তেলে অনেকক্ষণ ভাজলে পুড়ে কালচে ও তেতো হয়।",
+      "বেশি দিলে তরকারির স্বাদ নষ্ট হয়।"
+    ],
+    "has_photos": true,
+    "used_in": [
+      "alur_chop",
+      "beguni",
+      "chingri_bhuna",
+      "chingri_dopeyaja",
+      "chingri_malaikari",
+      "chola_bhuna",
+      "chotpoti",
+      "dal",
+      "dalpuri",
+      "dim_bhaja",
+      "dim_curry",
+      "gorur_kalia",
+      "gorur_mangsho_bhuna",
+      "haleem",
+      "ilish_bhaja",
+      "ilish_jhol",
+      "kala_bhuna",
+      "khichuri",
+      "koi_jhol",
+      "kolija_bhuna",
+      "kosha_mangsho",
+      "labra",
+      "lau_chingri",
+      "loitta_fry",
+      "mochar_ghonto",
+      "mug_dal",
+      "murgir_jhol",
+      "muri_ghonto",
+      "nehari",
+      "pabda_jhol",
+      "panchmishali_dal",
+      "peyaju",
+      "pui_shak_chorchori",
+      "rui_jhol",
+      "rui_kalia",
+      "rupchanda_fry",
+      "shorshe_ilish",
+      "shutki_bhuna",
+      "singara",
+      "tengra_jhol"
+    ]
+  },
+  "white_pepper": {
+    "id": "white_pepper",
+    "name_bn": "সাদা গোলমরিচ",
+    "name_en": "White Pepper",
+    "category": "মসলা",
+    "form": "আস্ত দানা",
+    "related": [
+      "white_pepper_powder",
+      "black_pepper"
+    ],
+    "match": [
+      "সাদা গোলমরিচ"
+    ],
+    "reviewed": false,
+    "aliases": [],
+    "part_of": [],
+    "description": "ছোট গোল, মসৃণ, ঘিয়া-সাদা দানা; কালো গোলমরিচের খোসা ছাড়ানো ভেতরের অংশ।",
+    "taste": "কালো গোলমরিচের চেয়ে ঝাঁঝালো কিন্তু কম সুগন্ধি, মাটির মতো।",
+    "uses": [
+      "সাদা রঙের রান্নায়: রেজালা, কোরমা, সাদা সস ও স্যুপে।"
+    ],
+    "how_much": "৪ জনের রান্নায় ৪–৬টি দানা।",
+    "substitutes": [
+      "কালো গোলমরিচ; রান্নায় কালো দাগ দেখা যাবে।"
+    ],
+    "storage": "বায়ুরোধী পাত্রে।",
+    "buying_tips": "দানা পরিষ্কার সাদা ও সমান আকারের নিন।",
+    "common_mistakes": [
+      "বেশি দিলে খুব ঝাঁঝালো হয়।"
+    ],
+    "has_photos": true,
+    "used_in": [
+      "chicken_rezala",
+      "khasir_rezala"
+    ]
+  },
+  "white_pepper_powder": {
+    "id": "white_pepper_powder",
+    "name_bn": "সাদা মরিচ গুঁড়া",
+    "name_en": "White Pepper Powder",
+    "category": "গুঁড়া মসলা",
+    "form": "গুঁড়া",
+    "related": [
+      "white_pepper"
+    ],
+    "match": [
+      "সাদা গোলমরিচ গুঁড়া",
+      "সাদা মরিচ"
+    ],
+    "reviewed": false,
+    "aliases": [],
+    "part_of": [],
+    "description": "ঘিয়া-সাদা মিহি গুঁড়া।",
+    "taste": "ঝাঁঝালো, মাটির মতো।",
+    "uses": [
+      "স্যুপ, চাইনিজ ধাঁচের রান্না ও সাদা ঝোলে।"
+    ],
+    "how_much": "৪ জনের রান্নায় ¼–½ চা চামচ।",
+    "substitutes": [
+      "কালো গোলমরিচ গুঁড়া।"
+    ],
+    "storage": "বায়ুরোধী পাত্রে; গুঁড়া দ্রুত সুবাস হারায়।",
+    "buying_tips": "অল্প পরিমাণে কিনুন।",
+    "common_mistakes": [
+      "কালো মরিচ গুঁড়ার সমান পরিমাণে দিলে ঝাঁঝ বেশি হয়।"
+    ],
+    "has_photos": true,
+    "used_in": [
+      "chicken_rezala",
+      "khasir_rezala"
+    ]
+  },
+  "white_sesame_seed": {
+    "id": "white_sesame_seed",
+    "name_bn": "সাদা তিল",
+    "name_en": "White Sesame Seed",
+    "category": "মসলা",
+    "form": "আস্ত দানা",
+    "related": [
+      "black_sesame_seed"
+    ],
+    "match": [
+      "সাদা তিল",
+      "তিল"
+    ],
+    "reviewed": false,
+    "aliases": [],
+    "part_of": [],
+    "description": "ছোট, চ্যাপ্টা, ডিম্বাকার ঘিয়া-সাদা দানা।",
+    "taste": "হালকা মিষ্টি বাদামের মতো; ভাজলে সুবাস বাড়ে।",
+    "uses": [
+      "তিলের নাড়ু ও পিঠায়।",
+      "ভর্তা ও চাটনিতে ভেজে বেটে।",
+      "বাকরখানি ও রুটির উপরে।"
+    ],
+    "how_much": "নাড়ুতে ১ কাপ তিলে ¾ কাপ গুড়।",
+    "substitutes": [
+      "কালো তিল।"
+    ],
+    "storage": "বায়ুরোধী পাত্রে ঠান্ডা জায়গায়।",
+    "buying_tips": "দানা পরিষ্কার ও সমান রঙের হলে ভালো।",
+    "common_mistakes": [
+      "বেশি আঁচে ভাজলে মুহূর্তে পুড়ে তেতো হয়।"
+    ],
+    "has_photos": true,
+    "used_in": [
+      "bakorkhani",
+      "kotkoti"
+    ]
+  },
+  "yellow_cardamom": {
+    "id": "yellow_cardamom",
+    "name_bn": "হলুদ এলাচ",
+    "name_en": "Yellow (bleached) Cardamom",
+    "category": "গরম মসলা",
+    "form": "আস্ত শুঁটি",
+    "related": [
+      "green_cardamom"
+    ],
+    "match": [
+      "সাদা এলাচ",
+      "হলুদ এলাচ"
+    ],
+    "reviewed": false,
+    "check": "Likely sun-dried/bleached green cardamom; verify photos.",
+    "aliases": [],
+    "part_of": [],
+    "description": "সবুজ এলাচের মতো আকারের ছোট তিনকোনা শুঁটি, কিন্তু রং ফ্যাকাশে হলুদ বা ঘিয়া; রোদে শুকানো বা ব্লিচ করা এলাচ।",
+    "taste": "সবুজ এলাচের মতো, তবে সুবাস কিছুটা কম।",
+    "uses": [
+      "হালকা রঙের মিষ্টি ও পানীয়তে, যেখানে সবুজ রং চাওয়া হয় না।"
+    ],
+    "how_much": "সবুজ এলাচের মতোই ২–৪টি।",
+    "substitutes": [
+      "সবুজ এলাচ।"
+    ],
+    "storage": "বায়ুরোধী পাত্রে এক বছর।",
+    "buying_tips": "শুঁটি ভরাট ও অক্ষত নিন।",
+    "common_mistakes": [
+      "একে বড় এলাচ ভেবে মাংসে ধোঁয়াটে স্বাদ আশা করা।"
+    ],
+    "has_photos": true,
+    "used_in": []
+  },
+  "yellow_mustard_seed": {
+    "id": "yellow_mustard_seed",
+    "name_bn": "সরিষা (হলুদ)",
+    "name_en": "Yellow Mustard Seed",
+    "category": "মসলা",
+    "form": "আস্ত দানা",
+    "related": [
+      "brown_mustard_seed"
+    ],
+    "match": [
+      "সরিষা",
+      "সরিষা বাটা",
+      "সর্ষে বাটা",
+      "হলুদ সরিষা"
+    ],
+    "reviewed": false,
+    "aliases": [],
+    "part_of": [],
+    "description": "ছোট গোল, হালকা হলুদ রঙের মসৃণ দানা।",
+    "taste": "বাটলে তীব্র ঝাঁঝ; কালো সরিষার চেয়ে কোমল।",
+    "uses": [
+      "সরিষা বাটার মূল উপাদান: সর্ষে ইলিশ, সর্ষে চিংড়ি, পুঁই শাক চচ্চড়ি।",
+      "কাসুন্দি তৈরিতে।"
+    ],
+    "how_much": "৪ জনের সর্ষে মাছে ৩ টেবিল চামচ দানা বাটা।",
+    "substitutes": [
+      "কালো সরিষার সাথে মিশিয়ে বাটলে ঝাঁঝ বাড়ে।",
+      "তৈরি সরিষা পেস্ট বা কাসুন্দি অল্প দেওয়া যায়।"
+    ],
+    "storage": "বায়ুরোধী পাত্রে এক বছর; বাটা সরিষা ফ্রিজে ২–৩ দিন।",
+    "buying_tips": "দানা সমান আকারের ও শুকনো হলে ভালো।",
+    "common_mistakes": [
+      "অনেকক্ষণ বাটলে বা বীজসহ গরম পানিতে বাটলে তেতো হয়; ঠান্ডা পানি ও এক চিমটি লবণ দিন।"
+    ],
+    "has_photos": true,
+    "used_in": [
+      "pui_shak_chorchori",
+      "shorshe_ilish"
+    ]
+  }
+}
