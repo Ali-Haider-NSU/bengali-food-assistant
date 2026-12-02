@@ -18,7 +18,8 @@ from .photos import local_photos
 
 DIGITS = str.maketrans("০১২৩৪৫৬৭৮৯", "0123456789")
 YES = {"হ্যাঁ", "হ্যা", "হুম", "জি", "জ্বি", "ঠিক", "hya", "ha", "haa", "yes", "ji", "jii", "hum"}
-NEED_DISH = {"get_recipe", "ingredients", "scale_servings", "substitute", "show_video", "cooking_help"}
+NEED_DISH = {"get_recipe", "ingredients", "scale_servings", "substitute", "show_video", "cooking_help", "show_image"}
+SHORT_WORDS = 3          # "khichuri", "alu bhorta", "শুঁটকি ভর্তা দাও": a bare name, not a question
 
 
 @dataclass
@@ -27,6 +28,8 @@ class Session:
     ingredient_id: str | None = None
     servings: int | None = None
     pending: dict | None = None          # waiting for the user to pick one of several matches
+    awaiting: str | None = None          # intent we asked a dish for ("কোন খাবারের ছবি?")
+    focus: str | None = None             # "dish" | "ingredient": what the last answer was about
     history: list = field(default_factory=list)
 
 
@@ -45,11 +48,57 @@ def _default_canonicalize(text):
 
 
 class Router:
-    def __init__(self, canonicalize=None, resolver=None, engine=None, photos=local_photos):
+    def __init__(self, canonicalize=None, resolver=None, engine=None, photos=local_photos, perceive=None):
         self.canonicalize = canonicalize or _default_canonicalize
         self.resolver = resolver or Resolver()
         self.engine = engine or AnswerEngine()
         self.photos = photos
+        self._perceive = perceive                    # photo -> {task, id, confidence}; Gemini by default
+
+    @property
+    def perceive(self):
+        if self._perceive is None:
+            from food_assistant.perceive import GeminiPerceiver
+            self._perceive = GeminiPerceiver()
+        return self._perceive
+
+    # ------------------------------------------------------------ buttons (no canonicalizer call)
+    def handle_intent(self, intent: str, s: Session, label: str = "") -> Reply:
+        """Quick-action buttons: recipe / ingredients / substitutes / photo for the current dish."""
+        s.pending = None
+        q = SimpleNamespace(intent=intent, standard_bn="", dish=None, ingredient=None, servings=None)
+        return self._finish(label or intent, q, s, None, None, {"button": intent})
+
+    # ------------------------------------------------------------ uploaded photo
+    def handle_image(self, path: str, text: str, s: Session) -> Reply:
+        s.pending = None
+        p = self.perceive(path)
+        debug = {"perceive": p}
+        task, item = p.get("task"), p.get("id")
+        if task == "dish" and kb.get_dish(item):
+            s.dish_id, s.ingredient_id, s.servings, s.focus = item, None, None, "dish"
+            name = kb.get_dish(item)["name_bn"]
+        elif task == "ingredient" and kb.get_ingredient(item):
+            s.ingredient_id, s.focus = item, "ingredient"
+            name = kb.get_ingredient(item)["name_bn"]
+        else:
+            return self._log(text or "[ছবি]", s, Reply(
+                "ছবিতে আমার জানা কোনো বাংলা খাবার বা মসলা চিনতে পারিনি। আরেকটা পরিষ্কার ছবি পাঠাতে পারেন, "
+                "অথবা খাবারের নাম লিখে দিন।", "identify", debug=debug))
+
+        sure = "এটা" if p.get("confidence") == "high" else "নিশ্চিত নই, তবে সম্ভবত এটা"
+        head = f"{sure} **{name}**।"
+        if text:                                    # photo + question: answer about the recognised item
+            r = self.handle(text, s)
+            r.text = f"{head}\n\n{r.text}"
+            r.debug.update(debug)
+            return r
+        if task == "dish":
+            body = kb.get_dish(item).get("intro", "")
+            tail = "রেসিপি, উপকরণ বা কতজনের জন্য রান্না করবেন জানালে সেভাবে বলে দেব।"
+            return self._log("[ছবি]", s, Reply(f"{head}\n\n{body}\n\n{tail}", "identify", debug=debug))
+        info = kb.format_ingredient_info(kb.get_ingredient(item))
+        return self._log("[ছবি]", s, Reply(f"{head}\n\n{info}", "identify", debug=debug))
 
     # ------------------------------------------------------------ main entry
     def handle(self, text: str, s: Session) -> Reply:
@@ -99,9 +148,27 @@ class Router:
 
     def _finish(self, text, q, s: Session, dish_id, ing_id, debug) -> Reply:
         intent = q.intent
+        bare_name = len(text.split()) <= SHORT_WORDS and intent in {"other", "get_recipe", "identify"}
+
+        # we asked "which dish?" last turn and got a bare name: finish that request
+        awaiting, s.awaiting = s.awaiting, None
+        if awaiting and (dish_id or ing_id) and bare_name:
+            intent = awaiting
+            debug["answers_question"] = awaiting
+        elif bare_name and intent == "other" and dish_id:
+            intent = "get_recipe"                 # just a dish name: show its recipe
+
+        # photo of the thing we were just talking about (dish or ingredient)
+        if intent == "show_image" and not dish_id and not ing_id:
+            if s.focus == "ingredient" and s.ingredient_id:
+                ing_id = s.ingredient_id
+            elif s.dish_id:
+                dish_id = s.dish_id
+            debug["from_session"] = bool(dish_id or ing_id)
 
         # follow-up: no dish in this message -> keep talking about the last one
-        if not dish_id and s.dish_id and (intent in NEED_DISH or q.servings) and not (ing_id and intent == "ingredient_info"):
+        if not dish_id and s.dish_id and intent != "show_image" and (intent in NEED_DISH or q.servings) \
+                and not (ing_id and intent == "ingredient_info"):
             dish_id = s.dish_id
             debug["from_session"] = True
         if q.servings and intent in {"other", "cooking_help", "ingredients"} and dish_id and not ing_id:
@@ -116,10 +183,17 @@ class Router:
 
         ans = self.engine.answer(intent, dish_id, ing_id, servings, question=q.standard_bn or text)
         s.dish_id = ans.dish_id or dish_id or s.dish_id
-        s.ingredient_id = ans.ingredient_id or ing_id
+        s.ingredient_id = ans.ingredient_id or ing_id or s.ingredient_id
+        if ans.kind in {"ask_dish", "ask_servings"}:
+            s.awaiting = intent
+        if dish_id or ing_id:
+            s.focus = "dish" if dish_id else "ingredient"
 
         if ans.kind == "photo":
-            return self._log(text, s, self._photo_reply(dish_id, ing_id, debug))
+            reply = self._photo_reply(dish_id, ing_id, debug)
+            if reply.kind == "ask_dish":
+                s.awaiting = "show_image"
+            return self._log(text, s, reply)
         if ans.kind == "identify":
             return self._log(text, s, Reply("ছবি পাঠান, আমি চেনার চেষ্টা করব।", "identify", debug=debug))
         debug.update(used_llm=ans.used_llm, sources=ans.sources)

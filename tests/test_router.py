@@ -132,3 +132,77 @@ def test_history_kept(router):
     router.handle("khichuri recipe dao", s)
     router.handle("৮ জনের জন্য হলে?", s)
     assert [h["kind"] for h in s.history] == ["recipe", "ingredients"]
+
+
+# ---------------------------------------------------------------- buttons and uploaded photos
+def test_quick_button_uses_current_dish(router):
+    s = Session()
+    router.handle("khichuri recipe dao", s)
+    r = router.handle_intent("ingredients", s, "উপকরণ")
+    assert r.kind == "ingredients" and "খিচুড়ি" in r.text
+
+
+def test_quick_button_without_dish_asks(router):
+    assert router.handle_intent("get_recipe", Session()).kind == "ask_dish"
+
+
+def _photo_router(llm, result):
+    return Router(canonicalize=lambda t: (CANON.get(t) or Q("other", t), "fake"),
+                  engine=AnswerEngine(llm=llm), photos=lambda i, t: [], perceive=lambda path: result)
+
+
+def test_photo_identifies_dish_and_sets_session(llm):
+    r = _photo_router(llm, {"task": "dish", "id": "alu_bhorta", "confidence": "high"})
+    s = Session()
+    rep = r.handle_image("x.jpg", "", s)
+    assert rep.kind == "identify" and "আলু ভর্তা" in rep.text and s.dish_id == "alu_bhorta"
+    assert r.handle_intent("get_recipe", s).kind == "recipe"          # follow-up on the photo's dish
+
+
+def test_photo_with_question(llm):
+    r = _photo_router(llm, {"task": "dish", "id": "khichuri", "confidence": "medium"})
+    rep = r.handle_image("x.jpg", "কতক্ষণ রান্না করব?", Session())
+    assert rep.text.startswith("নিশ্চিত নই") and "খিচুড়ি" in llm.calls[-1]
+
+
+def test_photo_ingredient(llm):
+    r = _photo_router(llm, {"task": "ingredient", "id": "bay_leaf", "confidence": "high"})
+    rep = r.handle_image("x.jpg", "", Session())
+    assert "তেজপাতা" in rep.text and "দেখতে কেমন" in rep.text
+
+
+def test_photo_not_recognised(llm):
+    r = _photo_router(llm, {"task": "none", "id": None, "confidence": "low"})
+    assert "চিনতে পারিনি" in r.handle_image("x.jpg", "", Session()).text
+
+
+# ---------------------------------------------------------------- photo button follow-ups (bug from first UI test)
+def test_photo_button_uses_current_dish(router):
+    s = Session()
+    router.handle("alu bhorta chobi dekhao", s)                   # sets the dish
+    s2 = Session(dish_id="alu_bhorta", focus="dish")
+    r = router.handle_intent("show_image", s2, "ছবি")
+    assert r.kind == "photo" and r.images == ["alu_bhorta_1.jpg"]
+
+
+def test_photo_button_after_ingredient_shows_ingredient(router):
+    s = Session()
+    router.handle("khichuri recipe dao", s)
+    router.handle("তেজপাতা দেখতে কেমন", s)
+    calls = []
+    router.photos = lambda item, task: calls.append((item, task)) or []
+    router.handle_intent("show_image", s, "ছবি")
+    assert calls == [("bay_leaf", "ingredient")]
+
+
+def test_photo_button_without_dish_then_name(router):
+    s = Session()
+    r = router.handle_intent("show_image", s, "ছবি")
+    assert r.kind == "ask_dish" and s.awaiting == "show_image"
+    r = router.handle("alu bhorta", s)                           # bare name answers the question
+    assert r.kind == "photo" and r.images == ["alu_bhorta_1.jpg"]
+
+
+def test_bare_dish_name_shows_recipe(router):
+    r = router.handle("luchi", Session())
+    assert r.kind == "recipe"
