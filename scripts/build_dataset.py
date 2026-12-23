@@ -12,7 +12,7 @@ from pathlib import Path
 DATA = Path("data")
 IMAGES = DATA / "images"
 TASK_DIR = {"dish": "dishes", "ingredient": "ingredients", "ood": "ood"}
-DATASET_TASK = {"all_recipe": "dish", "ingredients": "ingredient"}
+DATASET_TASK = {"new_dishes": "dish", "all_recipe": "dish", "ingredients": "ingredient"}
 ACTIONS = {"keep", "drop", "ood", "check"}
 MIN_PHOTOS = 25
 

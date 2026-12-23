@@ -7,7 +7,6 @@ servings: 4
 prep_time_min: 20
 cook_time_min: 20
 difficulty: সহজ
-has_photos: false
 aliases: tengra, ট্যাংরা, tangra
 youtube:
 reviewed: false

@@ -7,7 +7,6 @@ servings: 4
 prep_time_min: 15
 cook_time_min: 40
 difficulty: সহজ
-has_photos: false
 aliases: chicken curry, murgir mangsho, murgir torkari, মুরগির মাংস, মুরগির তরকারি
 youtube:
 reviewed: false

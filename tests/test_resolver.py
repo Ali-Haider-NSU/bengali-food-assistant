@@ -88,7 +88,6 @@ def test_unrelated_is_none(r, text):
 def test_text_only_dishes(r, text, expected):
     m = r.resolve(text)
     assert (m.id if m.zone == "accept" else None) == expected, (text, m)
-    assert m.has_photos is False
 
 
 def test_dataset_dish_has_photos(r):

@@ -237,3 +237,7 @@ data/images/
 data/*.zip
 data/dedup_review.html
 data/mixed_groups.txt
+data/rejected_raw/
+data/review_*.html
+data/rejected_*.txt
+data/class_map_v1.csv

@@ -13,8 +13,8 @@
       "জোয়ান"
     ],
     "reviewed": false,
-    "aliases": [],
     "part_of": [],
+    "aliases": [],
     "description": "ছোট, ডিম্বাকার, খাঁজকাটা ধূসর-বাদামি দানা; জিরার চেয়ে অনেক ছোট।",
     "taste": "থাইমের মতো তীব্র সুগন্ধ, জিভে হালকা ঝাঁঝ।",
     "uses": [
@@ -46,8 +46,8 @@
     ],
     "reviewed": false,
     "check": "labels.json name আকাঙ্গি; usual name আকরকরা. Verify.",
-    "aliases": [],
     "part_of": [],
+    "aliases": [],
     "description": "শুকনো, শক্ত, বাদামি রঙের মূলের টুকরা; গায়ে লম্বা খাঁজ। কিছু ক্ষেত্রে শুকনো ফুলের মাথাও বিক্রি হয়।",
     "taste": "চিবালে জিভে ঝিনঝিন ও অবশ ভাব হয়, ঝাঁঝালো।",
     "uses": [
@@ -82,8 +82,8 @@
     ],
     "reviewed": false,
     "check": "CONFLICT - কাবাব চিনি is usually cubeb (tailed pepper), not allspice (smooth brown berry). Check photos: tail = cubeb, no tail = allspice; rename class accordingly.",
-    "aliases": [],
     "part_of": [],
+    "aliases": [],
     "description": "গোলমরিচের চেয়ে একটু বড়, গোল, বাদামি দানা। কাবাব চিনি হলে দানার গায়ে ছোট লেজের মতো বোঁটা থাকে।",
     "taste": "লবঙ্গ, দারুচিনি ও গোলমরিচের মিশ্র সুগন্ধ; হালকা ঝাল।",
     "uses": [
@@ -113,8 +113,8 @@
       "আলুবোখারা"
     ],
     "reviewed": false,
-    "aliases": [],
     "part_of": [],
+    "aliases": [],
     "description": "ছোট, কুঁচকানো, গাঢ় লালচে-বাদামি থেকে কালচে শুকনো বরই জাতীয় ফল; ভেতরে বিচি থাকে।",
     "taste": "টক-মিষ্টি।",
     "uses": [
@@ -262,8 +262,8 @@
     ],
     "reviewed": false,
     "check": "CONFLICT - label says Black Catechu (খয়ের, dark brown blocks used with paan) but Bengali says কাতিলা. Check photos and rename.",
-    "aliases": [],
     "part_of": [],
+    "aliases": [],
     "description": "ছোট কাতিলার চেয়ে বড়, চ্যাপ্টা বা অসমান শক্ত টুকরা; রং হলদে থেকে বাদামি।",
     "taste": "নিজস্ব স্বাদ প্রায় নেই।",
     "uses": [
@@ -348,8 +348,8 @@
       "গোলমরিচ গুঁড়া"
     ],
     "reviewed": false,
-    "aliases": [],
     "part_of": [],
+    "aliases": [],
     "description": "ধূসর-কালো, দানাদার গুঁড়া।",
     "taste": "ঝাঁঝালো ঝাল ও সুগন্ধ।",
     "uses": [
@@ -384,8 +384,8 @@
       "কালো তিল"
     ],
     "reviewed": false,
-    "aliases": [],
     "part_of": [],
+    "aliases": [],
     "description": "ছোট, চ্যাপ্টা, ডিম্বাকার কালো দানা; খোসা সহ, তেলতেলে চকচকে।",
     "taste": "সাদা তিলের চেয়ে গাঢ়, হালকা তেতো বাদামি স্বাদ।",
     "uses": [
@@ -461,8 +461,8 @@
       "সিলন দারুচিনি"
     ],
     "reviewed": false,
-    "aliases": [],
     "part_of": [],
+    "aliases": [],
     "description": "খুব পাতলা, কাগজের মতো অনেক স্তরে মোড়ানো হালকা তামাটে-বাদামি লম্বা কাঠি; সহজে ভেঙে যায়।",
     "taste": "সাধারণ দারুচিনির চেয়ে কোমল, মিষ্টি ও সূক্ষ্ম সুগন্ধ।",
     "uses": [
@@ -496,8 +496,8 @@
       "মরিচ কুচি"
     ],
     "reviewed": false,
-    "aliases": [],
     "part_of": [],
+    "aliases": [],
     "description": "শুকনো লাল মরিচ মোটা করে ভাঙা; লাল খোসার টুকরা ও হলুদ বীজ মিশ্রিত।",
     "taste": "ঝাল, হালকা ধোঁয়াটে।",
     "uses": [
@@ -541,8 +541,8 @@
       "চুইঝাল"
     ],
     "reviewed": false,
-    "aliases": [],
     "part_of": [],
+    "aliases": [],
     "description": "লতা জাতীয় গাছের মোটা কাণ্ড ও মূল; বাইরে ধূসর-বাদামি খোসা, ভেতরে সাদাটে আঁশ। রান্নার জন্য খোসা ছাড়িয়ে ছোট টুকরা করা হয়।",
     "taste": "ঝাঁঝালো ঝাল, কাঁচা মরিচের চেয়ে আলাদা মাটির মতো সুগন্ধ।",
     "uses": [
@@ -638,8 +638,8 @@
     ],
     "reviewed": false,
     "check": "Dataset had 80 photos shared with Biryani Masala; verify these images really show cinnamon powder.",
-    "aliases": [],
     "part_of": [],
+    "aliases": [],
     "description": "লালচে-বাদামি রঙের মিহি গুঁড়া।",
     "taste": "মিষ্টি, উষ্ণ সুগন্ধ।",
     "uses": [
@@ -723,8 +723,8 @@
       "ধনে গুঁড়া"
     ],
     "reviewed": false,
-    "aliases": [],
     "part_of": [],
+    "aliases": [],
     "description": "হালকা বাদামি-সবুজাভ রঙের মোটা দানাদার গুঁড়া।",
     "taste": "হালকা মিষ্টি, লেবুর মতো সুগন্ধ; ঝোল ঘন করতে সাহায্য করে।",
     "uses": [
@@ -766,8 +766,8 @@
       "ধনিয়া"
     ],
     "reviewed": false,
-    "aliases": [],
     "part_of": [],
+    "aliases": [],
     "description": "ছোট গোল, হালকা বাদামি-হলদে দানা; গায়ে সরু লম্বা দাগ থাকে, চাপ দিলে দুই ভাগ হয়।",
     "taste": "হালকা মিষ্টি, লেবুর মতো সুগন্ধ।",
     "uses": [
@@ -869,8 +869,8 @@
       "জিরা বাটা"
     ],
     "reviewed": false,
-    "aliases": [],
     "part_of": [],
+    "aliases": [],
     "description": "হালকা থেকে মাঝারি বাদামি রঙের গুঁড়া। ভাজা জিরার গুঁড়া একটু গাঢ় হয়।",
     "taste": "উষ্ণ, মাটির মতো ও সুগন্ধি।",
     "uses": [
@@ -921,8 +921,8 @@
       "কারিপাতা"
     ],
     "reviewed": false,
-    "aliases": [],
     "part_of": [],
+    "aliases": [],
     "description": "গাঢ় সবুজ থেকে জলপাই-সবুজ রঙের গুঁড়া; শুকনো কারিপাতা গুঁড়া করে তৈরি।",
     "taste": "হালকা লেবুর মতো, বাদামি-ঝাঁঝালো সুগন্ধ।",
     "uses": [
@@ -956,8 +956,8 @@
       "শুকনা মরিচ"
     ],
     "reviewed": false,
-    "aliases": [],
     "part_of": [],
+    "aliases": [],
     "description": "লাল থেকে গাঢ় লাল, কুঁচকানো, শুকনো আস্ত মরিচ; ভেতরে হালকা হলুদ বীজ।",
     "taste": "ঝাল ও ধোঁয়াটে; ভাজলে সুবাস বাড়ে।",
     "uses": [
@@ -1001,8 +1001,8 @@
       "শুকনো আদা"
     ],
     "reviewed": false,
-    "aliases": [],
     "part_of": [],
+    "aliases": [],
     "description": "শুকানো আদার শক্ত, কুঁচকানো, হালকা বাদামি-সাদাটে টুকরা।",
     "taste": "কাঁচা আদার চেয়ে বেশি ঝাঁঝালো ও উষ্ণ।",
     "uses": [
@@ -1120,8 +1120,8 @@
       "গরম মসলা"
     ],
     "reviewed": false,
-    "aliases": [],
     "part_of": [],
+    "aliases": [],
     "description": "এলাচ, দারুচিনি, লবঙ্গ ও গোলমরিচের মিশ্রণ; আস্ত অবস্থায় বা গাঢ় বাদামি গুঁড়া হিসেবে পাওয়া যায়। কেউ তেজপাতা, জয়ফল ও জয়ত্রীও মেশান।",
     "taste": "উষ্ণ, মিষ্টি ও তীব্র সুগন্ধ।",
     "uses": [
@@ -1169,8 +1169,8 @@
       "রসুন"
     ],
     "reviewed": false,
-    "aliases": [],
     "part_of": [],
+    "aliases": [],
     "description": "সাদা বা হালকা বেগুনি পাতলা খোসায় ঢাকা গোল কন্দ; ভেতরে কয়েকটি কোয়া। দেশি রসুনের কোয়া ছোট, চীনা রসুনের কোয়া বড়।",
     "taste": "কাঁচা অবস্থায় তীব্র ঝাঁঝ; ভাজলে মিষ্টি ও সুগন্ধি।",
     "uses": [
@@ -1241,8 +1241,8 @@
       "আদা"
     ],
     "reviewed": false,
-    "aliases": [],
     "part_of": [],
+    "aliases": [],
     "description": "গাঁটওয়ালা, আঙুলের মতো শাখাযুক্ত মূল; বাইরে পাতলা হালকা বাদামি খোসা, ভেতরে ফ্যাকাশে হলুদ আঁশযুক্ত।",
     "taste": "ঝাঁঝালো, উষ্ণ ও সতেজ।",
     "uses": [
@@ -1388,8 +1388,8 @@
     ],
     "reviewed": false,
     "check": "Unclear identity (বচ is usually sweet flag, Acorus calamus). Verify with photos/seller; not a common cooking spice.",
-    "aliases": [],
     "part_of": [],
+    "aliases": [],
     "description": "শুকনো, শক্ত, গাঁটওয়ালা মূলের বাদামি টুকরা; ভাঙলে ভেতরটা হালকা রঙের।",
     "taste": "তীব্র ঝাঁঝালো ও তেতো সুগন্ধ।",
     "uses": [
@@ -1420,8 +1420,8 @@
       "যষ্টিমধু গুঁড়া"
     ],
     "reviewed": false,
-    "aliases": [],
     "part_of": [],
+    "aliases": [],
     "description": "হালকা হলদে-বাদামি রঙের আঁশযুক্ত গুঁড়া।",
     "taste": "মিষ্টি, হালকা মৌরির মতো।",
     "uses": [
@@ -1452,8 +1452,8 @@
       "যষ্টিমধু"
     ],
     "reviewed": false,
-    "aliases": [],
     "part_of": [],
+    "aliases": [],
     "description": "শুকনো, শক্ত, আঁশযুক্ত লম্বা কাঠির মতো মূল; বাইরে বাদামি খোসা, ভেতরে হলদে।",
     "taste": "প্রাকৃতিকভাবে খুব মিষ্টি, হালকা মৌরির মতো।",
     "uses": [
@@ -1486,8 +1486,8 @@
     ],
     "reviewed": false,
     "check": "labels.json calls it লম্বা গোল মরিচ; common BD name is পিপুল.",
-    "aliases": [],
     "part_of": [],
+    "aliases": [],
     "description": "১–৩ সেন্টিমিটার লম্বা, সরু, কালচে-ধূসর শক্ত শুঁটি; গায়ে ছোট ছোট দানার মতো উঁচু দাগ।",
     "taste": "গোলমরিচের মতো ঝাল, সাথে মিষ্টি সুগন্ধ।",
     "uses": [
@@ -1672,8 +1672,8 @@
       "জায়ফল গুঁড়া"
     ],
     "reviewed": false,
-    "aliases": [],
     "part_of": [],
+    "aliases": [],
     "description": "হালকা বাদামি রঙের মিহি গুঁড়া।",
     "taste": "মিষ্টি, উষ্ণ সুগন্ধ।",
     "uses": [
@@ -1710,8 +1710,8 @@
       "পাঁচফোড়ন"
     ],
     "reviewed": false,
-    "aliases": [],
     "part_of": [],
+    "aliases": [],
     "description": "পাঁচ রকম আস্ত দানার মিশ্রণ: জিরা, কালোজিরা, মেথি, মৌরি ও সরিষা (কোথাও সরিষার বদলে রাঁধুনি)। কালো, বাদামি, সবুজাভ ও হলুদ দানা একসাথে দেখা যায়।",
     "taste": "মিষ্টি, তেতো ও ঝাঁঝের মিশ্র সুগন্ধ।",
     "uses": [
@@ -1750,8 +1750,8 @@
       "কাশ্মীরি মরিচ"
     ],
     "reviewed": false,
-    "aliases": [],
     "part_of": [],
+    "aliases": [],
     "description": "উজ্জ্বল লাল রঙের মিহি গুঁড়া; মিষ্টি জাতের বড় মরিচ থেকে তৈরি।",
     "taste": "ঝাল খুব কম, মিষ্টি ও কখনো ধোঁয়াটে।",
     "uses": [
@@ -1785,8 +1785,8 @@
     ],
     "reviewed": false,
     "check": "Pink (Himalayan) salt and বিট লবণ (kala namak, sulphur smell) are different; verify photos.",
-    "aliases": [],
     "part_of": [],
+    "aliases": [],
     "description": "গোলাপি থেকে লালচে-বাদামি রঙের লবণের দানা বা গুঁড়া। বিট লবণ গুঁড়া করলে হালকা গোলাপি-ধূসর দেখায়।",
     "taste": "লবণাক্ত; বিট লবণে ডিমের মতো গন্ধক গন্ধ থাকে।",
     "uses": [
@@ -1820,8 +1820,8 @@
       "পোস্ত"
     ],
     "reviewed": false,
-    "aliases": [],
     "part_of": [],
+    "aliases": [],
     "description": "খুব ছোট, গোলাকার, ঘিয়া-সাদা দানা; দেখতে প্রায় বালুর কণার মতো।",
     "taste": "হালকা বাদামের মতো, মিষ্টি ও কোমল।",
     "uses": [
@@ -1900,8 +1900,8 @@
       "মরিচ গুঁড়া"
     ],
     "reviewed": false,
-    "aliases": [],
     "part_of": [],
+    "aliases": [],
     "description": "লাল থেকে কমলা-লাল রঙের মিহি গুঁড়া; শুকনো মরিচ গুঁড়া করে তৈরি।",
     "taste": "ঝাল; জাত অনুযায়ী ঝাল ও রং কম-বেশি হয়।",
     "uses": [
@@ -1965,8 +1965,8 @@
       "জাফরান"
     ],
     "reviewed": false,
-    "aliases": [],
     "part_of": [],
+    "aliases": [],
     "description": "সরু, গাঢ় লাল সুতার মতো শুকনো ফুলের গর্ভমুণ্ড; এক মাথা একটু চওড়া।",
     "taste": "মধুর মতো মিষ্টি-তেতো সূক্ষ্ম সুগন্ধ, উজ্জ্বল সোনালি রং দেয়।",
     "uses": [
@@ -2003,8 +2003,8 @@
     ],
     "reviewed": false,
     "check": "Caraway and shahi jeera (black cumin, Bunium) are different plants that look alike; label means shahi jeera in BD use.",
-    "aliases": [],
     "part_of": [],
+    "aliases": [],
     "description": "সাধারণ জিরার চেয়ে সরু, লম্বা, বাঁকা ও গাঢ় বাদামি-কালচে দানা।",
     "taste": "জিরার চেয়ে মিষ্টি ও কোমল সুবাস।",
     "uses": [
@@ -2037,8 +2037,8 @@
     ],
     "reviewed": false,
     "check": "CONFLICT - কাতিলা is gum tragacanth; catechu is খয়ের. Check photos and rename class.",
-    "aliases": [],
     "part_of": [],
+    "aliases": [],
     "description": "ছোট, অসমান, সাদা থেকে হালকা হলদে স্বচ্ছাভ শক্ত টুকরা; দেখতে শুকনো আঠা বা স্ফটিকের মতো।",
     "taste": "নিজস্ব স্বাদ প্রায় নেই।",
     "uses": [
@@ -2072,8 +2072,8 @@
     ],
     "reviewed": false,
     "check": "labels.json name স্টার এলাচ; চক্র ফুল / বাদিয়ান also common.",
-    "aliases": [],
     "part_of": [],
+    "aliases": [],
     "description": "তারার মতো আট কোণা লালচে-বাদামি শুঁটি; প্রতিটি কোণে একটি চকচকে বাদামি বীজ।",
     "taste": "মৌরির মতো মিষ্টি, তীব্র সুগন্ধ।",
     "uses": [
@@ -2106,8 +2106,8 @@
       "হলুদ বাটা"
     ],
     "reviewed": false,
-    "aliases": [],
     "part_of": [],
+    "aliases": [],
     "description": "আদার মতো গাঁটওয়ালা ছোট মূল। বাইরে হালকা বাদামি খোসা, ভেতরটা উজ্জ্বল কমলা-হলুদ। কাটলে হাতে ও কাপড়ে হলুদ দাগ লাগে।",
     "taste": "মাটির মতো গন্ধ, হালকা তেতো ও ঝাঁঝালো।",
     "uses": [
@@ -2140,8 +2140,8 @@
       "হলুদ"
     ],
     "reviewed": false,
-    "aliases": [],
     "part_of": [],
+    "aliases": [],
     "description": "উজ্জ্বল গাঢ় হলুদ রঙের মিহি গুঁড়া। শুকনো হলুদ মূল গুঁড়া করে তৈরি।",
     "taste": "মাটির মতো গন্ধ, হালকা তেতো।",
     "uses": [
@@ -2217,8 +2217,8 @@
       "সাদা গোলমরিচ"
     ],
     "reviewed": false,
-    "aliases": [],
     "part_of": [],
+    "aliases": [],
     "description": "ছোট গোল, মসৃণ, ঘিয়া-সাদা দানা; কালো গোলমরিচের খোসা ছাড়ানো ভেতরের অংশ।",
     "taste": "কালো গোলমরিচের চেয়ে ঝাঁঝালো কিন্তু কম সুগন্ধি, মাটির মতো।",
     "uses": [
@@ -2253,8 +2253,8 @@
       "সাদা মরিচ"
     ],
     "reviewed": false,
-    "aliases": [],
     "part_of": [],
+    "aliases": [],
     "description": "ঘিয়া-সাদা মিহি গুঁড়া।",
     "taste": "ঝাঁঝালো, মাটির মতো।",
     "uses": [
@@ -2289,8 +2289,8 @@
       "তিল"
     ],
     "reviewed": false,
-    "aliases": [],
     "part_of": [],
+    "aliases": [],
     "description": "ছোট, চ্যাপ্টা, ডিম্বাকার ঘিয়া-সাদা দানা।",
     "taste": "হালকা মিষ্টি বাদামের মতো; ভাজলে সুবাস বাড়ে।",
     "uses": [
@@ -2328,8 +2328,8 @@
     ],
     "reviewed": false,
     "check": "Likely sun-dried/bleached green cardamom; verify photos.",
-    "aliases": [],
     "part_of": [],
+    "aliases": [],
     "description": "সবুজ এলাচের মতো আকারের ছোট তিনকোনা শুঁটি, কিন্তু রং ফ্যাকাশে হলুদ বা ঘিয়া; রোদে শুকানো বা ব্লিচ করা এলাচ।",
     "taste": "সবুজ এলাচের মতো, তবে সুবাস কিছুটা কম।",
     "uses": [
@@ -2363,8 +2363,8 @@
       "হলুদ সরিষা"
     ],
     "reviewed": false,
-    "aliases": [],
     "part_of": [],
+    "aliases": [],
     "description": "ছোট গোল, হালকা হলুদ রঙের মসৃণ দানা।",
     "taste": "বাটলে তীব্র ঝাঁঝ; কালো সরিষার চেয়ে কোমল।",
     "uses": [

@@ -91,7 +91,6 @@
     "prep_time_min": 25,
     "cook_time_min": 20,
     "difficulty": "সহজ",
-    "has_photos": false,
     "youtube": null,
     "reviewed": false,
     "aliases": [],
@@ -201,7 +200,8 @@
     "common_mistakes": [
       "গোলা পাতলা হলে চপের গায়ে লেগে থাকে না।"
     ],
-    "reference_photos": []
+    "reference_photos": [],
+    "has_photos": true
   },
   "bakorkhani": {
     "id": "bakorkhani",
@@ -294,7 +294,6 @@
     "prep_time_min": 40,
     "cook_time_min": 90,
     "difficulty": "মাঝারি",
-    "has_photos": false,
     "aliases": [
       "tehari",
       "তেহারি",
@@ -409,7 +408,8 @@
     "common_mistakes": [
       "মাংস পুরো নরম না হলে চাল দেবেন না; পরে আর নরম হবে না।"
     ],
-    "reference_photos": []
+    "reference_photos": [],
+    "has_photos": true
   },
   "begun_bhorta": {
     "id": "begun_bhorta",
@@ -420,7 +420,6 @@
     "prep_time_min": 10,
     "cook_time_min": 20,
     "difficulty": "সহজ",
-    "has_photos": false,
     "youtube": null,
     "reviewed": false,
     "aliases": [],
@@ -498,7 +497,8 @@
     "common_mistakes": [
       "খোসার পোড়া অংশ রয়ে গেলে ভর্তা তেতো লাগে।"
     ],
-    "reference_photos": []
+    "reference_photos": [],
+    "has_photos": true
   },
   "beguni": {
     "id": "beguni",
@@ -985,7 +985,6 @@
     "prep_time_min": 40,
     "cook_time_min": 40,
     "difficulty": "মাঝারি",
-    "has_photos": false,
     "aliases": [
       "rezala",
       "রেজালা",
@@ -1108,7 +1107,8 @@
     "common_mistakes": [
       "পেঁয়াজ বাটা পুড়িয়ে ফেললে রেজালার রং নষ্ট হয়।"
     ],
-    "reference_photos": []
+    "reference_photos": [],
+    "has_photos": true
   },
   "chicken_roast": {
     "id": "chicken_roast",
@@ -1389,7 +1389,6 @@
     "prep_time_min": 20,
     "cook_time_min": 20,
     "difficulty": "সহজ",
-    "has_photos": false,
     "youtube": null,
     "reviewed": false,
     "aliases": [],
@@ -1484,7 +1483,8 @@
     "common_mistakes": [
       "শেষের পেঁয়াজ বেশিক্ষণ রান্না করলে দোপেয়াজার বৈশিষ্ট্য হারায়।"
     ],
-    "reference_photos": []
+    "reference_photos": [],
+    "has_photos": true
   },
   "chingri_malaikari": {
     "id": "chingri_malaikari",
@@ -1495,7 +1495,6 @@
     "prep_time_min": 20,
     "cook_time_min": 20,
     "difficulty": "মাঝারি",
-    "has_photos": false,
     "youtube": null,
     "reviewed": false,
     "aliases": [],
@@ -1614,7 +1613,8 @@
     "common_mistakes": [
       "চিংড়ি বেশিক্ষণ রান্না করলে শক্ত হয়ে যায়।"
     ],
-    "reference_photos": []
+    "reference_photos": [],
+    "has_photos": true
   },
   "chola_bhuna": {
     "id": "chola_bhuna",
@@ -1863,7 +1863,6 @@
     "prep_time_min": 20,
     "cook_time_min": 40,
     "difficulty": "সহজ",
-    "has_photos": false,
     "youtube": null,
     "reviewed": false,
     "aliases": [],
@@ -1965,7 +1964,8 @@
     "common_mistakes": [
       "মটর না ভেজালে সেদ্ধ হতে অনেক সময় লাগে ও শক্ত থাকে।"
     ],
-    "reference_photos": []
+    "reference_photos": [],
+    "has_photos": true
   },
   "dal": {
     "id": "dal",
@@ -2091,7 +2091,6 @@
     "prep_time_min": 10,
     "cook_time_min": 25,
     "difficulty": "সহজ",
-    "has_photos": false,
     "youtube": null,
     "reviewed": false,
     "aliases": [],
@@ -2169,7 +2168,8 @@
     "common_mistakes": [
       "ডালে পানি থাকলে ভর্তা দলা না হয়ে পাতলা হয়।"
     ],
-    "reference_photos": []
+    "reference_photos": [],
+    "has_photos": true
   },
   "dalpuri": {
     "id": "dalpuri",
@@ -2180,7 +2180,6 @@
     "prep_time_min": 40,
     "cook_time_min": 25,
     "difficulty": "মাঝারি",
-    "has_photos": false,
     "youtube": null,
     "reviewed": false,
     "aliases": [],
@@ -2283,7 +2282,8 @@
     "common_mistakes": [
       "জোরে বেললে পুর বেরিয়ে তেল ছিটকায়।"
     ],
-    "reference_photos": []
+    "reference_photos": [],
+    "has_photos": true
   },
   "dim_bhaja": {
     "id": "dim_bhaja",
@@ -2719,7 +2719,6 @@
     "prep_time_min": 30,
     "cook_time_min": 90,
     "difficulty": "মাঝারি",
-    "has_photos": false,
     "youtube": null,
     "reviewed": false,
     "aliases": [],
@@ -2830,7 +2829,8 @@
     "common_mistakes": [
       "কম কষালে ঝোলের রং ফ্যাকাশে হয়।"
     ],
-    "reference_photos": []
+    "reference_photos": [],
+    "has_photos": true
   },
   "gorur_mangsho_bhuna": {
     "id": "gorur_mangsho_bhuna",
@@ -2841,7 +2841,6 @@
     "prep_time_min": 30,
     "cook_time_min": 90,
     "difficulty": "মাঝারি",
-    "has_photos": false,
     "youtube": null,
     "reviewed": false,
     "aliases": [],
@@ -2952,7 +2951,8 @@
     "common_mistakes": [
       "একবারে অনেক পানি দিলে ভুনা না হয়ে ঝোল হয়ে যায়।"
     ],
-    "reference_photos": []
+    "reference_photos": [],
+    "has_photos": true
   },
   "haleem": {
     "id": "haleem",
@@ -3094,7 +3094,6 @@
     "prep_time_min": 5,
     "cook_time_min": 20,
     "difficulty": "সহজ",
-    "has_photos": false,
     "aliases": [
       "suji halua",
       "suji",
@@ -3176,7 +3175,8 @@
     "common_mistakes": [
       "ঠান্ডা দুধ দিলে সুজি দলা বাঁধে।"
     ],
-    "reference_photos": []
+    "reference_photos": [],
+    "has_photos": true
   },
   "ilish_bhaja": {
     "id": "ilish_bhaja",
@@ -3187,7 +3187,6 @@
     "prep_time_min": 20,
     "cook_time_min": 15,
     "difficulty": "সহজ",
-    "has_photos": false,
     "youtube": null,
     "reviewed": false,
     "aliases": [],
@@ -3257,7 +3256,8 @@
     "common_mistakes": [
       "বেশিক্ষণ ভাজলে ইলিশ শুকিয়ে শক্ত হয়ে যায়।"
     ],
-    "reference_photos": []
+    "reference_photos": [],
+    "has_photos": true
   },
   "ilish_jhol": {
     "id": "ilish_jhol",
@@ -3268,7 +3268,6 @@
     "prep_time_min": 15,
     "cook_time_min": 20,
     "difficulty": "সহজ",
-    "has_photos": false,
     "aliases": [
       "ilish macher jhol",
       "ইলিশ মাছের ঝোল"
@@ -3366,7 +3365,8 @@
     "common_mistakes": [
       "ঝোল বেশি ফোটালে ইলিশ ভেঙে যায়।"
     ],
-    "reference_photos": []
+    "reference_photos": [],
+    "has_photos": true
   },
   "jhalmuri": {
     "id": "jhalmuri",
@@ -4019,7 +4019,6 @@
     "prep_time_min": 60,
     "cook_time_min": 75,
     "difficulty": "মাঝারি",
-    "has_photos": false,
     "aliases": [
       "mutton rezala",
       "খাসির রেজালা"
@@ -4141,7 +4140,8 @@
     "common_mistakes": [
       "দই ফেটে গেলে ঝোল দানাদার হয়; দই ফেটিয়ে কম আঁচে দিন।"
     ],
-    "reference_photos": []
+    "reference_photos": [],
+    "has_photos": true
   },
   "khichuri": {
     "id": "khichuri",
@@ -4310,7 +4310,6 @@
     "prep_time_min": 20,
     "cook_time_min": 25,
     "difficulty": "মাঝারি",
-    "has_photos": false,
     "aliases": [
       "koi mach",
       "কৈ মাছ"
@@ -4400,7 +4399,8 @@
     "common_mistakes": [
       "কৈ মাছ জীবন্ত অবস্থায় শক্ত; পরিষ্কার করতে সাবধান থাকুন।"
     ],
-    "reference_photos": []
+    "reference_photos": [],
+    "has_photos": true
   },
   "kolija_bhuna": {
     "id": "kolija_bhuna",
@@ -4411,7 +4411,6 @@
     "prep_time_min": 15,
     "cook_time_min": 25,
     "difficulty": "সহজ",
-    "has_photos": false,
     "aliases": [
       "kolija",
       "কলিজা",
@@ -4519,7 +4518,8 @@
     "common_mistakes": [
       "বেশিক্ষণ রান্না করলে কলিজা শক্ত ও রবারের মতো হয়।"
     ],
-    "reference_photos": []
+    "reference_photos": [],
+    "has_photos": true
   },
   "kosha_mangsho": {
     "id": "kosha_mangsho",
@@ -4530,7 +4530,6 @@
     "prep_time_min": 120,
     "cook_time_min": 90,
     "difficulty": "মাঝারি",
-    "has_photos": false,
     "youtube": null,
     "reviewed": false,
     "aliases": [],
@@ -4641,7 +4640,8 @@
     "common_mistakes": [
       "তাড়াহুড়ো করে পানি দিলে কষা স্বাদ ও রং আসে না।"
     ],
-    "reference_photos": []
+    "reference_photos": [],
+    "has_photos": true
   },
   "kotkoti": {
     "id": "kotkoti",
@@ -4750,7 +4750,6 @@
     "prep_time_min": 25,
     "cook_time_min": 30,
     "difficulty": "সহজ",
-    "has_photos": false,
     "youtube": null,
     "reviewed": false,
     "aliases": [],
@@ -4853,7 +4852,8 @@
     "common_mistakes": [
       "বেশি পানি দিলে লাবড়া ঝোলের মতো হয়ে যায়।"
     ],
-    "reference_photos": []
+    "reference_photos": [],
+    "has_photos": true
   },
   "lal_shak_bhaji": {
     "id": "lal_shak_bhaji",
@@ -4864,7 +4864,6 @@
     "prep_time_min": 15,
     "cook_time_min": 10,
     "difficulty": "সহজ",
-    "has_photos": false,
     "aliases": [
       "lal shak",
       "লাল শাক",
@@ -4938,7 +4937,8 @@
     "common_mistakes": [
       "ভালো করে না ধুলে শাকে বালু থাকে।"
     ],
-    "reference_photos": []
+    "reference_photos": [],
+    "has_photos": true
   },
   "lau_chingri": {
     "id": "lau_chingri",
@@ -4949,7 +4949,6 @@
     "prep_time_min": 20,
     "cook_time_min": 25,
     "difficulty": "সহজ",
-    "has_photos": false,
     "aliases": [
       "lau diye chingri",
       "লাউ দিয়ে চিংড়ি"
@@ -5055,7 +5054,8 @@
     "common_mistakes": [
       "পুরানো লাউ শক্ত ও তেতো হতে পারে; কচি লাউ নিন।"
     ],
-    "reference_photos": []
+    "reference_photos": [],
+    "has_photos": true
   },
   "loitta_fry": {
     "id": "loitta_fry",
@@ -5066,7 +5066,6 @@
     "prep_time_min": 30,
     "cook_time_min": 15,
     "difficulty": "সহজ",
-    "has_photos": false,
     "youtube": null,
     "reviewed": false,
     "aliases": [],
@@ -5161,7 +5160,8 @@
     "common_mistakes": [
       "একসাথে অনেক টুকরা দিলে তেল ঠান্ডা হয়ে মাছ নরম থাকে।"
     ],
-    "reference_photos": []
+    "reference_photos": [],
+    "has_photos": true
   },
   "luchi": {
     "id": "luchi",
@@ -5172,7 +5172,6 @@
     "prep_time_min": 20,
     "cook_time_min": 20,
     "difficulty": "মাঝারি",
-    "has_photos": false,
     "youtube": null,
     "reviewed": false,
     "aliases": [],
@@ -5235,7 +5234,8 @@
     "common_mistakes": [
       "তেল যথেষ্ট গরম না হলে লুচি ফোলে না এবং তেল চুষে নেয়।"
     ],
-    "reference_photos": []
+    "reference_photos": [],
+    "has_photos": true
   },
   "mochar_ghonto": {
     "id": "mochar_ghonto",
@@ -5246,7 +5246,6 @@
     "prep_time_min": 45,
     "cook_time_min": 30,
     "difficulty": "কঠিন",
-    "has_photos": false,
     "aliases": [
       "mocha",
       "মোচা"
@@ -5352,7 +5351,8 @@
     "common_mistakes": [
       "কাঠি ও পাপড়ি না ফেললে ঘণ্ট শক্ত ও তেতো হয়।"
     ],
-    "reference_photos": []
+    "reference_photos": [],
+    "has_photos": true
   },
   "morog_polao": {
     "id": "morog_polao",
@@ -5528,7 +5528,6 @@
     "prep_time_min": 15,
     "cook_time_min": 35,
     "difficulty": "মাঝারি",
-    "has_photos": false,
     "youtube": null,
     "reviewed": false,
     "aliases": [],
@@ -5631,7 +5630,8 @@
     "common_mistakes": [
       "মাথা কম ভাজলে ডালে আঁশটে গন্ধ আসে।"
     ],
-    "reference_photos": []
+    "reference_photos": [],
+    "has_photos": true
   },
   "murgir_jhol": {
     "id": "murgir_jhol",
@@ -5642,7 +5642,6 @@
     "prep_time_min": 15,
     "cook_time_min": 40,
     "difficulty": "সহজ",
-    "has_photos": false,
     "aliases": [
       "chicken curry",
       "murgir mangsho",
@@ -5744,7 +5743,8 @@
     "common_mistakes": [
       "মসলা না কষিয়ে পানি দিলে কাঁচা গন্ধ থাকে।"
     ],
-    "reference_photos": []
+    "reference_photos": [],
+    "has_photos": true
   },
   "muri_ghonto": {
     "id": "muri_ghonto",
@@ -5755,7 +5755,6 @@
     "prep_time_min": 20,
     "cook_time_min": 35,
     "difficulty": "মাঝারি",
-    "has_photos": false,
     "youtube": null,
     "reviewed": false,
     "aliases": [],
@@ -5866,7 +5865,8 @@
     "common_mistakes": [
       "পানি বেশি হলে ঘণ্ট নরম খিচুড়ির মতো হয়ে যায়।"
     ],
-    "reference_photos": []
+    "reference_photos": [],
+    "has_photos": true
   },
   "mutton_leg_roast": {
     "id": "mutton_leg_roast",
@@ -6000,7 +6000,6 @@
     "prep_time_min": 90,
     "cook_time_min": 20,
     "difficulty": "মাঝারি",
-    "has_photos": false,
     "youtube": null,
     "reviewed": false,
     "aliases": [],
@@ -6096,7 +6095,8 @@
     "common_mistakes": [
       "খামির ঠিকমতো না ফুললে নান শক্ত হয়।"
     ],
-    "reference_photos": []
+    "reference_photos": [],
+    "has_photos": true
   },
   "nehari": {
     "id": "nehari",
@@ -6336,7 +6336,6 @@
     "prep_time_min": 15,
     "cook_time_min": 20,
     "difficulty": "সহজ",
-    "has_photos": false,
     "aliases": [
       "pabda",
       "পাবদা",
@@ -6435,7 +6434,8 @@
     "common_mistakes": [
       "বেশিক্ষণ রান্না করলে মাছ ভেঙে যায়।"
     ],
-    "reference_photos": []
+    "reference_photos": [],
+    "has_photos": true
   },
   "panchmishali_dal": {
     "id": "panchmishali_dal",
@@ -6446,7 +6446,6 @@
     "prep_time_min": 15,
     "cook_time_min": 40,
     "difficulty": "সহজ",
-    "has_photos": false,
     "youtube": null,
     "reviewed": false,
     "aliases": [],
@@ -6541,7 +6540,8 @@
     "common_mistakes": [
       "না ভিজিয়ে রান্না করলে কিছু ডাল শক্ত থেকে যায়।"
     ],
-    "reference_photos": []
+    "reference_photos": [],
+    "has_photos": true
   },
   "panta_bhat": {
     "id": "panta_bhat",
@@ -6552,7 +6552,6 @@
     "prep_time_min": 10,
     "cook_time_min": 0,
     "difficulty": "সহজ",
-    "has_photos": false,
     "youtube": null,
     "reviewed": false,
     "aliases": [],
@@ -6622,7 +6621,8 @@
     "common_mistakes": [
       "অনেক বেশি সময় রেখে দিলে ভাত বেশি টক ও নষ্ট হয়ে যেতে পারে।"
     ],
-    "reference_photos": []
+    "reference_photos": [],
+    "has_photos": true
   },
   "payesh": {
     "id": "payesh",
@@ -6896,7 +6896,6 @@
     "prep_time_min": 20,
     "cook_time_min": 25,
     "difficulty": "সহজ",
-    "has_photos": false,
     "aliases": [
       "pui shak",
       "পুঁই শাক",
@@ -6995,7 +6994,8 @@
     "common_mistakes": [
       "শাক আগে দিলে আলু সেদ্ধ হওয়ার আগেই শাক গলে যায়।"
     ],
-    "reference_photos": []
+    "reference_photos": [],
+    "has_photos": true
   },
   "puli_pitha": {
     "id": "puli_pitha",
@@ -7290,7 +7290,6 @@
     "prep_time_min": 15,
     "cook_time_min": 25,
     "difficulty": "সহজ",
-    "has_photos": false,
     "youtube": null,
     "reviewed": false,
     "aliases": [],
@@ -7393,7 +7392,8 @@
     "common_mistakes": [
       "মাছ না ভেজে দিলে আঁশটে গন্ধ থাকতে পারে।"
     ],
-    "reference_photos": []
+    "reference_photos": [],
+    "has_photos": true
   },
   "rui_kalia": {
     "id": "rui_kalia",
@@ -7404,7 +7404,6 @@
     "prep_time_min": 20,
     "cook_time_min": 30,
     "difficulty": "মাঝারি",
-    "has_photos": false,
     "youtube": null,
     "reviewed": false,
     "aliases": [],
@@ -7524,7 +7523,8 @@
     "common_mistakes": [
       "দই বেশি আঁচে দিলে ফেটে যায়।"
     ],
-    "reference_photos": []
+    "reference_photos": [],
+    "has_photos": true
   },
   "rupchanda_fry": {
     "id": "rupchanda_fry",
@@ -7633,7 +7633,6 @@
     "prep_time_min": 20,
     "cook_time_min": 20,
     "difficulty": "মাঝারি",
-    "has_photos": false,
     "youtube": null,
     "reviewed": false,
     "aliases": [],
@@ -7688,7 +7687,8 @@
     "common_mistakes": [
       "খামির শক্ত হলে রুটি শক্ত ও ফাটা হয়।"
     ],
-    "reference_photos": []
+    "reference_photos": [],
+    "has_photos": true
   },
   "sada_polao": {
     "id": "sada_polao",
@@ -7699,7 +7699,6 @@
     "prep_time_min": 15,
     "cook_time_min": 30,
     "difficulty": "মাঝারি",
-    "has_photos": false,
     "youtube": null,
     "reviewed": false,
     "aliases": [],
@@ -7810,7 +7809,8 @@
     "common_mistakes": [
       "দমের সময় বারবার ঢাকনা খুললে চাল আধাসেদ্ধ থাকে।"
     ],
-    "reference_photos": []
+    "reference_photos": [],
+    "has_photos": true
   },
   "sajer_pitha": {
     "id": "sajer_pitha",
@@ -8216,7 +8216,6 @@
     "prep_time_min": 15,
     "cook_time_min": 15,
     "difficulty": "সহজ",
-    "has_photos": false,
     "youtube": null,
     "reviewed": false,
     "aliases": [],
@@ -8286,7 +8285,8 @@
     "common_mistakes": [
       "শুঁটকি ঠিকমতো না ধুলে ভর্তায় বালু কিচকিচ করে।"
     ],
-    "reference_photos": []
+    "reference_photos": [],
+    "has_photos": true
   },
   "shutki_bhuna": {
     "id": "shutki_bhuna",
@@ -8297,7 +8297,6 @@
     "prep_time_min": 30,
     "cook_time_min": 30,
     "difficulty": "মাঝারি",
-    "has_photos": false,
     "youtube": null,
     "reviewed": false,
     "aliases": [],
@@ -8400,7 +8399,8 @@
     "common_mistakes": [
       "লবণ আগে চেখে দিন; শুঁটকিতে আগে থেকেই লবণ থাকে।"
     ],
-    "reference_photos": []
+    "reference_photos": [],
+    "has_photos": true
   },
   "singara": {
     "id": "singara",
@@ -8549,7 +8549,6 @@
     "prep_time_min": 40,
     "cook_time_min": 25,
     "difficulty": "মাঝারি",
-    "has_photos": false,
     "youtube": null,
     "reviewed": false,
     "aliases": [],
@@ -8652,7 +8651,8 @@
     "common_mistakes": [
       "বেশি আঁচে ভাজলে বাইরে পোড়ে, ভেতরের পাত কাঁচা থাকে।"
     ],
-    "reference_photos": []
+    "reference_photos": [],
+    "has_photos": true
   },
   "sondesh": {
     "id": "sondesh",
@@ -8737,7 +8737,6 @@
     "prep_time_min": 20,
     "cook_time_min": 20,
     "difficulty": "সহজ",
-    "has_photos": false,
     "aliases": [
       "tengra",
       "ট্যাংরা",
@@ -8844,7 +8843,8 @@
     "common_mistakes": [
       "পিচ্ছিল ভাব না তুললে ঝোলে আঁশটে গন্ধ থাকে।"
     ],
-    "reference_photos": []
+    "reference_photos": [],
+    "has_photos": true
   },
   "tikka": {
     "id": "tikka",
@@ -8969,7 +8969,6 @@
     "prep_time_min": 10,
     "cook_time_min": 10,
     "difficulty": "সহজ",
-    "has_photos": false,
     "youtube": null,
     "reviewed": false,
     "aliases": [],
@@ -9047,6 +9046,7 @@
     "common_mistakes": [
       "কাঁচা টমেটো দিলে বেশি টক হয়; পাকা টমেটো নিন।"
     ],
-    "reference_photos": []
+    "reference_photos": [],
+    "has_photos": true
   }
 }

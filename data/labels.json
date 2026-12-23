@@ -3,12 +3,27 @@
     "alu_bhorta": {
       "name_en": "Alu Bhorta",
       "name_bn": "আলু ভর্তা",
-      "photos": 90
+      "photos": 89
+    },
+    "alur_chop": {
+      "name_en": "Alur Chop",
+      "name_bn": "আলুর চপ",
+      "photos": 27
     },
     "bakorkhani": {
       "name_en": "Bakorkhani",
       "name_bn": "বাকরখানি",
       "photos": 93
+    },
+    "beef_tehari": {
+      "name_en": "Beef Tehari",
+      "name_bn": "বিফ তেহারি",
+      "photos": 61
+    },
+    "begun_bhorta": {
+      "name_en": "Begun Bhorta",
+      "name_bn": "বেগুন ভর্তা",
+      "photos": 60
     },
     "beguni": {
       "name_en": "Beguni",
@@ -35,6 +50,11 @@
       "name_bn": "চা",
       "photos": 32
     },
+    "chicken_rezala": {
+      "name_en": "Chicken Rezala",
+      "name_bn": "চিকেন রেজালা",
+      "photos": 63
+    },
     "chicken_roast": {
       "name_en": "Chicken Roast",
       "name_bn": "চিকেন রোস্ট",
@@ -44,6 +64,16 @@
       "name_en": "Chingri Bhuna",
       "name_bn": "চিংড়ি ভুনা",
       "photos": 30
+    },
+    "chingri_dopeyaja": {
+      "name_en": "Chingri Dopeyaja",
+      "name_bn": "চিংড়ির দোপেয়াজা",
+      "photos": 49
+    },
+    "chingri_malaikari": {
+      "name_en": "Chingri Malai Curry",
+      "name_bn": "চিংড়ি মালাইকারি",
+      "photos": 72
     },
     "chola_bhuna": {
       "name_en": "Chola Bhuna",
@@ -55,10 +85,25 @@
       "name_bn": "চমচম",
       "photos": 63
     },
+    "chotpoti": {
+      "name_en": "Chotpoti",
+      "name_bn": "চটপটি",
+      "photos": 52
+    },
     "dal": {
       "name_en": "Dal",
       "name_bn": "ডাল",
       "photos": 45
+    },
+    "dal_bhorta": {
+      "name_en": "Dal Bhorta",
+      "name_bn": "ডাল ভর্তা",
+      "photos": 104
+    },
+    "dalpuri": {
+      "name_en": "Dalpuri",
+      "name_bn": "ডালপুরি",
+      "photos": 46
     },
     "dim_bhaja": {
       "name_en": "Dim Bhaja (omelette)",
@@ -80,10 +125,35 @@
       "name_bn": "ফুচকা",
       "photos": 109
     },
+    "gorur_kalia": {
+      "name_en": "Gorur Kalia",
+      "name_bn": "গরুর মাংসের কালিয়া",
+      "photos": 80
+    },
+    "gorur_mangsho_bhuna": {
+      "name_en": "Gorur Mangsho Bhuna",
+      "name_bn": "গরুর মাংস ভুনা",
+      "photos": 74
+    },
     "haleem": {
       "name_en": "Haleem",
       "name_bn": "হালিম",
       "photos": 248
+    },
+    "halua": {
+      "name_en": "Suji Halua",
+      "name_bn": "সুজির হালুয়া",
+      "photos": 58
+    },
+    "ilish_bhaja": {
+      "name_en": "Ilish Bhaja",
+      "name_bn": "ইলিশ ভাজা",
+      "photos": 71
+    },
+    "ilish_jhol": {
+      "name_en": "Ilish Macher Jhol",
+      "name_bn": "ইলিশ মাছের ঝোল",
+      "photos": 64
     },
     "jhalmuri": {
       "name_en": "Jhalmuri",
@@ -115,25 +185,95 @@
       "name_bn": "কালোজাম / গোলাপজাম",
       "photos": 18
     },
+    "khasir_rezala": {
+      "name_en": "Khasir Rezala",
+      "name_bn": "খাসির রেজালা",
+      "photos": 54
+    },
     "khichuri": {
       "name_en": "Khichuri",
       "name_bn": "খিচুড়ি",
       "photos": 189
+    },
+    "koi_jhol": {
+      "name_en": "Koi Macher Jhol",
+      "name_bn": "কৈ মাছের ঝোল",
+      "photos": 60
+    },
+    "kolija_bhuna": {
+      "name_en": "Kolija Bhuna",
+      "name_bn": "কলিজা ভুনা",
+      "photos": 52
+    },
+    "kosha_mangsho": {
+      "name_en": "Kosha Mangsho",
+      "name_bn": "কষা মাংস",
+      "photos": 72
     },
     "kotkoti": {
       "name_en": "Kotkoti",
       "name_bn": "কটকটি",
       "photos": 34
     },
+    "labra": {
+      "name_en": "Labra (mixed vegetables)",
+      "name_bn": "লাবড়া",
+      "photos": 45
+    },
+    "lal_shak_bhaji": {
+      "name_en": "Lal Shak Bhaji",
+      "name_bn": "লাল শাক ভাজি",
+      "photos": 51
+    },
+    "lau_chingri": {
+      "name_en": "Lau Chingri",
+      "name_bn": "লাউ চিংড়ি",
+      "photos": 52
+    },
+    "loitta_fry": {
+      "name_en": "Loitta Fry",
+      "name_bn": "লইট্টা ফ্রাই",
+      "photos": 55
+    },
+    "luchi": {
+      "name_en": "Luchi",
+      "name_bn": "লুচি",
+      "photos": 35
+    },
+    "mochar_ghonto": {
+      "name_en": "Mochar Ghonto",
+      "name_bn": "মোচার ঘণ্ট",
+      "photos": 59
+    },
     "morog_polao": {
       "name_en": "Morog Polao",
       "name_bn": "মোরগ পোলাও",
       "photos": 110
     },
+    "mug_dal": {
+      "name_en": "Mug Dal with Fish Head",
+      "name_bn": "মাছের মাথা দিয়ে মুগ ডাল",
+      "photos": 22
+    },
+    "murgir_jhol": {
+      "name_en": "Murgir Jhol",
+      "name_bn": "মুরগির ঝোল",
+      "photos": 73
+    },
+    "muri_ghonto": {
+      "name_en": "Muri Ghonto",
+      "name_bn": "মুড়িঘণ্ট",
+      "photos": 67
+    },
     "mutton_leg_roast": {
       "name_en": "Mutton Leg Roast",
       "name_bn": "খাসির রান রোস্ট",
       "photos": 49
+    },
+    "naan": {
+      "name_en": "Naan",
+      "name_bn": "নান রুটি",
+      "photos": 85
     },
     "nehari": {
       "name_en": "Nehari",
@@ -144,6 +284,21 @@
       "name_en": "Nokshi Pitha",
       "name_bn": "নকশি পিঠা",
       "photos": 44
+    },
+    "pabda_jhol": {
+      "name_en": "Pabda Macher Jhol",
+      "name_bn": "পাবদা মাছের ঝোল",
+      "photos": 60
+    },
+    "panchmishali_dal": {
+      "name_en": "Panchmishali Dal",
+      "name_bn": "পাঁচমিশালি ডাল",
+      "photos": 29
+    },
+    "panta_bhat": {
+      "name_en": "Panta Bhat",
+      "name_bn": "পান্তা ভাত",
+      "photos": 56
     },
     "payesh": {
       "name_en": "Payesh",
@@ -160,6 +315,11 @@
       "name_bn": "পরোটা",
       "photos": 140
     },
+    "pui_shak_chorchori": {
+      "name_en": "Pui Shak Chorchori",
+      "name_bn": "পুঁই শাক চচ্চড়ি",
+      "photos": 23
+    },
     "puli_pitha": {
       "name_en": "Puli Pitha",
       "name_bn": "পুলি পিঠা",
@@ -175,10 +335,30 @@
       "name_bn": "রসমালাই",
       "photos": 108
     },
+    "rui_jhol": {
+      "name_en": "Rui / Katla Macher Jhol",
+      "name_bn": "রুই মাছের ঝোল",
+      "photos": 73
+    },
+    "rui_kalia": {
+      "name_en": "Rui Macher Kalia",
+      "name_bn": "রুই মাছের কালিয়া",
+      "photos": 64
+    },
     "rupchanda_fry": {
       "name_en": "Rupchanda Fry",
       "name_bn": "রূপচাঁদা ভাজা",
       "photos": 39
+    },
+    "ruti": {
+      "name_en": "Ruti / Chapati",
+      "name_bn": "চাপাটি / রুটি",
+      "photos": 37
+    },
+    "sada_polao": {
+      "name_en": "Sada Polao",
+      "name_bn": "সাদা পোলাও",
+      "photos": 58
     },
     "sajer_pitha": {
       "name_en": "Sajer Pitha",
@@ -200,20 +380,45 @@
       "name_bn": "সরষে ইলিশ",
       "photos": 31
     },
+    "shutki_bhorta": {
+      "name_en": "Shutki Bhorta",
+      "name_bn": "শুঁটকি ভর্তা",
+      "photos": 49
+    },
+    "shutki_bhuna": {
+      "name_en": "Shutki Bhuna",
+      "name_bn": "শুঁটকি ভুনা",
+      "photos": 49
+    },
     "singara": {
       "name_en": "Singara",
       "name_bn": "সিঙ্গারা",
       "photos": 30
+    },
+    "somucha": {
+      "name_en": "Somucha",
+      "name_bn": "সমুচা",
+      "photos": 57
     },
     "sondesh": {
       "name_en": "Sondesh",
       "name_bn": "সন্দেশ",
       "photos": 37
     },
+    "tengra_jhol": {
+      "name_en": "Tengra Macher Jhol",
+      "name_bn": "টেংরা মাছের ঝোল",
+      "photos": 65
+    },
     "tikka": {
       "name_en": "Tikka Kabab",
       "name_bn": "টিক্কা কাবাব",
       "photos": 47
+    },
+    "tomato_bhorta": {
+      "name_en": "Tomato Bhorta",
+      "name_bn": "টমেটো ভর্তা",
+      "photos": 51
     }
   },
   "ingredient": {

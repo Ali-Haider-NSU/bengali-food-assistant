@@ -7,7 +7,6 @@ servings: 4
 prep_time_min: 20
 cook_time_min: 25
 difficulty: মাঝারি
-has_photos: false
 aliases: koi mach, কৈ মাছ
 youtube:
 reviewed: false

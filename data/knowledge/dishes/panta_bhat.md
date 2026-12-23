@@ -7,7 +7,6 @@ servings: 2
 prep_time_min: 10
 cook_time_min: 0
 difficulty: সহজ
-has_photos: false
 youtube:
 reviewed: false
 ---

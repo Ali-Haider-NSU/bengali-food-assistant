@@ -7,7 +7,6 @@ servings: 4
 prep_time_min: 30
 cook_time_min: 30
 difficulty: মাঝারি
-has_photos: false
 youtube:
 reviewed: false
 ---

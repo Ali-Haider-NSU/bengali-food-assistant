@@ -7,7 +7,6 @@ servings: 4
 prep_time_min: 15
 cook_time_min: 25
 difficulty: সহজ
-has_photos: false
 aliases: kolija, কলিজা, kolija fry, liver bhuna
 youtube:
 reviewed: false
