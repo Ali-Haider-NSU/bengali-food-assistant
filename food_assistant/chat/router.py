@@ -58,8 +58,8 @@ class Router:
     @property
     def perceive(self):
         if self._perceive is None:
-            from food_assistant.perceive import GeminiPerceiver
-            self._perceive = GeminiPerceiver()
+            from food_assistant.perceive import make_perceiver
+            self._perceive = make_perceiver()
         return self._perceive
 
     # ------------------------------------------------------------ buttons (no canonicalizer call)
@@ -70,24 +70,48 @@ class Router:
         return self._finish(label or intent, q, s, None, None, {"button": intent})
 
     # ------------------------------------------------------------ uploaded photo
+    ASK_BELOW = 0.45          # top guess under this (and a real runner-up): ask the user to pick
+
     def handle_image(self, path: str, text: str, s: Session) -> Reply:
         s.pending = None
         p = self.perceive(path)
         debug = {"perceive": p}
         task, item = p.get("task"), p.get("id")
-        if task == "dish" and kb.get_dish(item):
-            s.dish_id, s.ingredient_id, s.servings, s.focus = item, None, None, "dish"
-            name = kb.get_dish(item)["name_bn"]
-        elif task == "ingredient" and kb.get_ingredient(item):
-            s.ingredient_id, s.focus = item, "ingredient"
-            name = kb.get_ingredient(item)["name_bn"]
-        else:
+
+        if task == "ood":                                  # pizza, burger...: recognised, but not our cuisine
+            name = self.resolver.info("ood", item).get("name_bn", item)
+            return self._log(text or "[ছবি]", s, Reply(
+                f"এটা দেখতে **{name}**-এর মতো, যা বাংলা খাবার নয়। আমি বাংলা রান্না ও মসলা নিয়ে সাহায্য করতে পারি; "
+                "বাংলা কোনো খাবারের ছবি দিন বা নাম লিখুন।", "identify", debug=debug))
+
+        cands = [c for c in p.get("candidates", []) if self._known(c["task"], c["id"])]
+        if cands and p.get("prob", 1.0) < self.ASK_BELOW and len(cands) > 1 and cands[1]["prob"] >= 0.10:
+            options = [{"id": c["id"], "task": c["task"], "name_bn": self._name(c["task"], c["id"])} for c in cands[:3]]
+            s.pending = {"photo": True, "options": options, "text": text, "debug": debug}
+            lines = ["ছবিটা নিশ্চিতভাবে চিনতে পারছি না। কোনটা?"] + [
+                f"{kb.bn_int(k)}. {o['name_bn']} ({kb.bn_int(round(c['prob'] * 100))}%)"
+                for k, (o, c) in enumerate(zip(options, cands), 1)]
+            return self._log(text or "[ছবি]", s, Reply("\n".join(lines), "clarify", options=options, debug=debug))
+
+        if not self._known(task, item):
             return self._log(text or "[ছবি]", s, Reply(
                 "ছবিতে আমার জানা কোনো বাংলা খাবার বা মসলা চিনতে পারিনি। আরেকটা পরিষ্কার ছবি পাঠাতে পারেন, "
                 "অথবা খাবারের নাম লিখে দিন।", "identify", debug=debug))
+        return self._identified(task, item, p.get("confidence") == "high", text, s, debug)
 
-        sure = "এটা" if p.get("confidence") == "high" else "নিশ্চিত নই, তবে সম্ভবত এটা"
-        head = f"{sure} **{name}**।"
+    def _known(self, task, item) -> bool:
+        return bool((task == "dish" and kb.get_dish(item)) or (task == "ingredient" and kb.get_ingredient(item)))
+
+    def _name(self, task, item) -> str:
+        return (kb.get_dish(item) if task == "dish" else kb.get_ingredient(item))["name_bn"]
+
+    def _identified(self, task, item, sure: bool, text: str, s: Session, debug: dict) -> Reply:
+        if task == "dish":
+            s.dish_id, s.ingredient_id, s.servings, s.focus = item, None, None, "dish"
+        else:
+            s.ingredient_id, s.focus = item, "ingredient"
+        name = self._name(task, item)
+        head = f"{'এটা' if sure else 'নিশ্চিত নই, তবে সম্ভবত এটা'} **{name}**।"
         if text:                                    # photo + question: answer about the recognised item
             r = self.handle(text, s)
             r.text = f"{head}\n\n{r.text}"
@@ -106,6 +130,10 @@ class Router:
         if s.pending:
             choice = self._read_choice(text, s.pending)
             pending, s.pending = s.pending, None
+            if choice and pending.get("photo"):
+                task = next(o["task"] for o in pending["options"] if o["id"] == choice)
+                debug = {**pending.get("debug", {}), "chosen": choice}
+                return self._identified(task, choice, True, pending.get("text", ""), s, debug)
             if choice:
                 q = pending["query"]
                 return self._finish(text, q, s, dish_id=choice, ing_id=pending.get("ingredient_id"),
@@ -225,7 +253,7 @@ class Router:
             return options[int(t) - 1]["id"]
         if t in YES and len(options) == 1:
             return options[0]["id"]
-        m = self.resolver.resolve(text, tasks={"dish"})
+        m = self.resolver.resolve(text, tasks={o.get("task", "dish") for o in options})
         ids = [o["id"] for o in options]
         return m.id if m.id in ids and m.zone in {"accept", "ask"} else None
 

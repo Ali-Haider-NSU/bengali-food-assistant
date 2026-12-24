@@ -206,3 +206,44 @@ def test_photo_button_without_dish_then_name(router):
 def test_bare_dish_name_shows_recipe(router):
     r = router.handle("luchi", Session())
     assert r.kind == "recipe"
+
+
+# ---------------------------------------------------------------- own-model perceiver: candidates, ood
+def test_photo_unsure_asks_then_choice(llm):
+    p = {"task": "dish", "id": "rui_kalia", "prob": 0.38, "confidence": "medium",
+         "candidates": [{"task": "dish", "id": "rui_kalia", "prob": 0.38},
+                        {"task": "dish", "id": "gorur_kalia", "prob": 0.31},
+                        {"task": "dish", "id": "kala_bhuna", "prob": 0.12}]}
+    r = _photo_router(llm, p)
+    s = Session()
+    rep = r.handle_image("x.jpg", "", s)
+    assert rep.kind == "clarify" and [o["id"] for o in rep.options] == ["rui_kalia", "gorur_kalia", "kala_bhuna"]
+    assert "৩৮%" in rep.text
+    rep = r.handle("২", s)
+    assert rep.kind == "identify" and s.dish_id == "gorur_kalia" and "গরুর" in rep.text
+
+
+def test_photo_confident_no_question(llm):
+    p = {"task": "dish", "id": "khichuri", "prob": 0.91, "confidence": "high",
+         "candidates": [{"task": "dish", "id": "khichuri", "prob": 0.91},
+                        {"task": "dish", "id": "labra", "prob": 0.04}]}
+    rep = _photo_router(llm, p).handle_image("x.jpg", "", Session())
+    assert rep.kind == "identify" and rep.text.startswith("এটা **")
+
+
+def test_photo_ood(llm):
+    p = {"task": "ood", "id": "pizza", "prob": 0.95, "confidence": "high",
+         "candidates": [{"task": "ood", "id": "pizza", "prob": 0.95}]}
+    rep = _photo_router(llm, p).handle_image("x.jpg", "", Session())
+    assert "বাংলা খাবার নয়" in rep.text
+
+
+def test_photo_unsure_ingredients_choice_by_name(llm):
+    p = {"task": "ingredient", "id": "ajwain", "prob": 0.4, "confidence": "medium",
+         "candidates": [{"task": "ingredient", "id": "ajwain", "prob": 0.4},
+                        {"task": "ingredient", "id": "radhuni", "prob": 0.35}]}
+    r = _photo_router(llm, p)
+    s = Session()
+    assert r.handle_image("x.jpg", "", s).kind == "clarify"
+    rep = r.handle("radhuni", s)
+    assert s.ingredient_id == "radhuni" and "রাঁধুনি" in rep.text

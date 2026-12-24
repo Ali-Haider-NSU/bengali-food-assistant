@@ -241,3 +241,4 @@ data/rejected_raw/
 data/review_*.html
 data/rejected_*.txt
 data/class_map_v1.csv
+models/
